@@ -1,34 +1,34 @@
 {
   "method": "m3_cmdr_plus_beqi_rules",
-  "created_at_utc": "2026-08-03T16:30:29.725315+00:00",
-  "input_path": "C:\\Users\\thioy\\Desktop\\School\\PFE\\data\\translation data\\train-00000-of-00001.parquet",
+  "created_at_utc": "2026-12-10T13:04:31.460542+00:00",
+  "input_path": "C:\\Users\\ibthio\\Desktop\\github\\wolof_synthetic_data_generation\\data\\translation data\\train-00000-of-00001.parquet",
   "input_sha256": "bd4910104fc121ff6924ca9a8b1a0d6bdaa6f28601108703cc9b29b2dc9eb27e",
-  "output_path": "C:\\Users\\thioy\\Desktop\\School\\PFE\\data\\synthetic\\m3_cmdr_rules_pairs.csv",
-  "output_sha256": "169b85e1184b4d0ca5f418c00beec2f1f7e178e68af92bf8fb77d47fd82f3f54",
+  "output_path": "C:\\Users\\ibthio\\Desktop\\github\\wolof_synthetic_data_generation\\data\\synthetic\\m3_cmdr_rules_pairs.csv",
+  "output_sha256": "17bd8f898490af6e1b417f4bfbea0bd9fb70c09f0591be4a243483357d67701a",
   "rows": 17777,
   "changed_rows": 17102,
   "unchanged_rows": 675,
-  "rows_with_alignment_edits": 6176,
-  "alignment_edits": 9548,
-  "spelling_edits": 317451,
+  "rows_with_alignment_edits": 6307,
+  "alignment_edits": 9785,
+  "spelling_edits": 316835,
   "artifacts": {
     "cmdr_word2vec": {
-      "path": "C:\\Users\\thioy\\Desktop\\School\\PFE\\artifacts\\cmdr_word2vec.model",
-      "sha256": "4eff54f30c5c57858c957732a07f1d262cd4d3539deccf761c7d722ae8227067",
+      "path": "C:\\Users\\ibthio\\Desktop\\github\\wolof_synthetic_data_generation\\artifacts\\cmdr_word2vec.model",
+      "sha256": "70a39e09ce398393d5c34d7e50a2c05ac7d3c5ee955e97dfdf0ad900b349d941",
       "sidecars": [
         {
-          "path": "C:\\Users\\thioy\\Desktop\\School\\PFE\\artifacts\\cmdr_word2vec.model.syn1neg.npy",
-          "sha256": "26d35922c4c131503697dc0558c35cd9d7e1f5daec19617664d711e8b4ec7ead"
+          "path": "C:\\Users\\ibthio\\Desktop\\github\\wolof_synthetic_data_generation\\artifacts\\cmdr_word2vec.model.syn1neg.npy",
+          "sha256": "c7c7b3a9ddb6899db2142e8d290506afabc26d5feb5428bf2c56028bd82a64ec"
         },
         {
-          "path": "C:\\Users\\thioy\\Desktop\\School\\PFE\\artifacts\\cmdr_word2vec.model.wv.vectors.npy",
-          "sha256": "461b46eba01d54d24f68d8f6b361bae8cfabcfa9e77fce9b3f1218cbc8ee2cec"
+          "path": "C:\\Users\\ibthio\\Desktop\\github\\wolof_synthetic_data_generation\\artifacts\\cmdr_word2vec.model.wv.vectors.npy",
+          "sha256": "a03a82eb3f0d3db3751301b699b4fc840c5207044e7e75628f7337c5ab348370"
         }
       ]
     },
     "cmdr_alignment_table": {
-      "path": "C:\\Users\\thioy\\Desktop\\School\\PFE\\artifacts\\cmdr_alignment_table.pkl",
-      "sha256": "730b6e066ba32ab804a179e27d03d0c551ded7e6d8e86ed5eba1df280c485aaf"
+      "path": "C:\\Users\\ibthio\\Desktop\\github\\wolof_synthetic_data_generation\\artifacts\\cmdr_alignment_table.pkl",
+      "sha256": "9a433b53b795cd869cc845cf4680c188d95ee5b05336c8aa805d1f0c4322b29f"
     }
   },
   "parameters": {

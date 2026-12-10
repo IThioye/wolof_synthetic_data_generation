@@ -109,7 +109,7 @@ if __name__ == "__main__":
     dataset_paths = [
         TRAIN_PARQUET_PATH,
         WOLOF_TRANSLATIONS_PATH,
-        DICTIONARY_TRANSLATIONS_PATH,
+        # DICTIONARY_TRANSLATIONS_PATH,
     ]
 
     list_of_dfs = [load_dataframe(file_path) for file_path in dataset_paths]
