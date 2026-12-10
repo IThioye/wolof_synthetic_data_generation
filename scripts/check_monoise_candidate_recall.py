@@ -7,9 +7,14 @@ selectable.
 
 Settings compared on the same shared ``FormalResources``:
 
-* ``lexicon_only``       vocabulary/skeleton/split/merge candidates only;
-* ``gold_train_lookup``  adds the Gold-train lookup list;
-* ``<method>``           adds that method's synthetic lookup plus Gold-train.
+* ``lexicon_only``       vocabulary/skeleton/fold/split/merge candidates only;
+* ``gold_rules_only``    adds character rewrite rules learned from Gold-train;
+* ``gold_train_lookup``  adds the Gold-train word lookup as well;
+* ``<method>_no_lookup`` rewrite rules from that method plus Gold-train;
+* ``<method>``           adds that method's word lookup too.
+
+Comparing ``<method>_no_lookup`` across methods isolates the spelling
+knowledge a generator teaches; the gap to ``<method>`` is word memorization.
 
 Outputs (default ``results/monoise_candidate_recall/``): ``summary.csv``,
 ``hit_sources.csv`` and ``missed_spans_<setting>.csv``.
@@ -34,6 +39,7 @@ from src.modeling.monoise_normalizer import (  # noqa: E402
     LookupList,
     MoNoiseConfig,
     MoNoiseNormalizer,
+    build_lookups,
     prepare_sentence,
 )
 
@@ -73,9 +79,9 @@ def load_formal_inputs(
     return sentences, extra_words, used
 
 
-def lookup_from(frame: pd.DataFrame) -> LookupList:
-    return LookupList.from_sentences(
-        prepare_sentence(s, t) for s, t in zip(frame["source_text"], frame["target_text"])
+def lookups_from(frame: pd.DataFrame) -> tuple[LookupList, LookupList]:
+    return build_lookups(
+        [prepare_sentence(s, t) for s, t in zip(frame["source_text"], frame["target_text"])]
     )
 
 
@@ -97,25 +103,36 @@ def main() -> None:
 
     gold = load_locked_gold()
     evaluation = gold[args.split]
-    gold_lookup = lookup_from(gold["train"])
+    gold_lookup, gold_rules = lookups_from(gold["train"])
     print(f"Evaluating on Gold-{args.split}: {len(evaluation)} sentences")
 
-    settings: dict[str, MoNoiseNormalizer] = {}
-    lexicon_only = MoNoiseNormalizer(resources, MoNoiseConfig(use_lookup=False))
-    settings["lexicon_only"] = lexicon_only
-    gold_only = MoNoiseNormalizer(resources, MoNoiseConfig())
-    gold_only.gold_lookup = gold_lookup
-    settings["gold_train_lookup"] = gold_only
+    def make(
+        *, use_lookup: bool, use_rewrites: bool, synthetic: tuple[LookupList, LookupList] | None = None,
+        with_gold: bool = True,
+    ) -> MoNoiseNormalizer:
+        normalizer = MoNoiseNormalizer(
+            resources, MoNoiseConfig(use_lookup=use_lookup, use_rewrites=use_rewrites)
+        )
+        if with_gold:
+            normalizer.gold_lookup, normalizer.gold_rules = gold_lookup, gold_rules
+        if synthetic is not None:
+            normalizer.syn_lookup, normalizer.syn_rules = synthetic
+        return normalizer
+
+    settings: dict[str, MoNoiseNormalizer] = {
+        "lexicon_only": make(use_lookup=False, use_rewrites=False, with_gold=False),
+        "gold_rules_only": make(use_lookup=False, use_rewrites=True),
+        "gold_train_lookup": make(use_lookup=True, use_rewrites=True),
+    }
     for method in args.methods:
         try:
             synthetic = load_synthetic_pairs(method, max_rows=args.synthetic_rows, seed=args.seed)
         except (FileNotFoundError, ValueError) as error:
             print(f"[skip] {method}: {error}")
             continue
-        normalizer = MoNoiseNormalizer(resources, MoNoiseConfig())
-        normalizer.syn_lookup = lookup_from(synthetic)
-        normalizer.gold_lookup = gold_lookup
-        settings[method] = normalizer
+        learned = lookups_from(synthetic)
+        settings[f"{method}_no_lookup"] = make(use_lookup=False, use_rewrites=True, synthetic=learned)
+        settings[method] = make(use_lookup=True, use_rewrites=True, synthetic=learned)
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
     summary_rows = []
