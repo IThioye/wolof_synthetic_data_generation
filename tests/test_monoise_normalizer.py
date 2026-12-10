@@ -4,16 +4,23 @@ import pytest
 from src.modeling.monoise_normalizer import (
     FEATURE_NAMES,
     N_BASE,
+    NO_EXCLUSION,
+    SRC_FOLD,
+    SRC_GOLD,
     SRC_MERGE,
+    SRC_REWRITE,
     SRC_SPLIT,
     SRC_SYN,
+    Exclusion,
     FormalResources,
     LookupList,
     MoNoiseConfig,
     MoNoiseNormalizer,
     align_tokens,
     consonant_key,
+    extract_rewrites,
     fold_key,
+    load_formal_resources,
     prepare_sentence,
     split_units,
     transfer_case,
@@ -160,6 +167,80 @@ def test_candidate_recall_on_toy_pairs():
     recall = normalizer.candidate_recall(pairs)
     assert recall["candidate_recall"] == 1.0
     assert recall["candidate_recall_changed"] == 1.0
+
+
+def test_zero_width_characters_are_ignored_by_tokenizer():
+    assert [u.key for u in split_units("\u200b té")] == ["té"]
+    assert [u.key for u in split_units("may\u200bko")] == ["mayko"]
+
+
+def test_symbol_only_tokens_align_as_cheap_deletions():
+    sentence = prepare_sentence("rek ?", "rek")
+    assert [(s.start, s.end, s.target) for s in sentence.spans] == [(0, 1, "rek"), (1, 2, "")]
+    assert sentence.own[("?", "")] == 1
+
+
+def test_symbol_only_token_can_be_deleted_via_lookup():
+    normalizer = MoNoiseNormalizer(make_resources(), MoNoiseConfig())
+    normalizer.gold_lookup.add("?", "", 3)
+    keys = {c.key: c for c in candidates_for(normalizer, "rek ?", index=1)}
+    assert ("", 1) in keys and SRC_GOLD in keys[("", 1)].sources
+
+
+def test_extract_rewrites_adds_context_variants():
+    rules = extract_rewrites("loula", "lula")
+    assert ("o", "") in rules and ("ou", "u") in rules
+    assert extract_rewrites("am na", "amna") == {}
+
+
+def test_segmentations_split_fused_clitics():
+    resources = FormalResources.build(["ni ma ko"])
+    assert resources.segmentations("nimako") == ["ni ma ko"]
+    assert resources.segmentations("ni") == []
+
+
+def test_fold_index_recovers_diacritic_variants():
+    normalizer = MoNoiseNormalizer(make_resources(), MoNoiseConfig())
+    by_key = {c.key: c for c in candidates_for(normalizer, "là")}
+    assert SRC_FOLD in by_key[("la", 1)].sources
+
+
+def test_learned_rewrite_rules_generate_candidates_and_respect_exclusion():
+    resources = FormalResources.build(["ku fi la", "man bi"])
+    normalizer = MoNoiseNormalizer(resources, MoNoiseConfig())
+    normalizer.syn_rules.add("ou", "u", 5)
+    by_key = {c.key: c for c in candidates_for(normalizer, "koufi")}
+    candidate = by_key[("ku fi", 1)]
+    assert {SRC_REWRITE, SRC_SPLIT} <= candidate.sources
+    assert candidate.rewrite_depth == 1 and candidate.rewrite_strength > 0
+
+    units = split_units("koufi")
+    keys = [u.key for u in units]
+    excluded = normalizer._candidates(units, keys, 0, Exclusion(syn_rules={("ou", "u"): 5}))
+    assert ("ku fi", 1) not in {c.key for c in excluded}
+
+    disabled = MoNoiseNormalizer(resources, MoNoiseConfig(use_rewrites=False))
+    disabled.syn_rules.add("ou", "u", 5)
+    assert ("ku fi", 1) not in {c.key for c in candidates_for(disabled, "koufi")}
+
+
+def test_rule_options_keep_gold_rules_when_synthetic_counts_dominate():
+    normalizer = MoNoiseNormalizer(make_resources(), MoNoiseConfig(rewrite_options=2))
+    for target, count in (("x", 100), ("y", 90), ("z", 80)):
+        normalizer.syn_rules.add("a", target, count)
+    normalizer.gold_rules.add("a", "w", 1)
+    options = dict(normalizer._rule_options("a", NO_EXCLUSION))
+    assert set(options) == {"x", "y", "w"} and options["w"] == 1
+
+
+def test_load_formal_resources_requires_some_source(tmp_path):
+    missing = tmp_path / "missing"
+    with pytest.raises(FileNotFoundError):
+        load_formal_resources(missing, missing, missing)
+    vocabulary = tmp_path / "vocabulary.txt"
+    vocabulary.write_text("baax\nman\n", encoding="utf-8")
+    resources, used = load_formal_resources(missing, missing, vocabulary)
+    assert resources.in_vocab("baax") and used == ["vocabulary:vocabulary.txt"]
 
 
 def test_span_diagnostics_report_hit_sources_and_misses():
