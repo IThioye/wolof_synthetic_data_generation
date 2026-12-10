@@ -31,6 +31,7 @@ import unicodedata
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field, replace
 from difflib import SequenceMatcher
+from pathlib import Path
 from typing import Callable, Iterable, Mapping, Sequence
 
 import numpy as np
@@ -552,10 +553,13 @@ class MoNoiseNormalizer:
         gold = self.gold_rules.get(segment, exclude.gold_rules)
         if not synthetic and not gold:
             return []
+        # Top options are taken per source so large synthetic counts can not crowd out
+        # the (much smaller) Gold-train rules; the score is the combined evidence.
         options: Counter = Counter()
-        options.update(synthetic)
-        options.update(gold)
-        return options.most_common(self.config.rewrite_options)
+        for source in (synthetic, gold):
+            for target, _ in source.most_common(self.config.rewrite_options):
+                options[target] = synthetic.get(target, 0) + gold.get(target, 0)
+        return options.most_common()
 
     def _rewrite_variants(self, key: str, exclude: Exclusion) -> list[tuple[str, int, float]]:
         """Apply learned character rewrite rules up to ``rewrite_depth`` times (beam-limited)."""
@@ -929,6 +933,39 @@ class MoNoiseNormalizer:
         return best_bias
 
 
+def load_formal_resources(
+    parallel: Path, news: Path, vocabulary: Path
+) -> tuple[FormalResources, list[str]]:
+    """Build the shared ``FormalResources`` from whichever formal-Wolof sources exist locally."""
+    sentences: list[str] = []
+    extra_words: list[str] = []
+    used: list[str] = []
+    if parallel.is_file():
+        sentences += pd.read_parquet(parallel)["wolof"].dropna().astype(str).tolist()
+        used.append(f"parallel:{parallel.name}")
+    else:
+        print(f"[skip] parallel corpus not found: {parallel}")
+    if news.is_file():
+        frame = pd.read_parquet(news)
+        if "domain" in frame.columns:
+            frame = frame[frame["domain"] == "formal_news"]
+        sentences += frame["text"].dropna().astype(str).tolist()
+        used.append(f"news:{news.name}")
+    else:
+        print(f"[skip] formal news corpus not found: {news}")
+    if vocabulary.is_file():
+        extra_words = [w for w in vocabulary.read_text(encoding="utf-8").splitlines() if w.strip()]
+        used.append(f"vocabulary:{vocabulary.name}")
+    else:
+        print(f"[skip] vocabulary file not found: {vocabulary}")
+    if not sentences and not extra_words:
+        raise FileNotFoundError(
+            "No formal-Wolof source found. Run scripts/download_external_data.py --all "
+            "and src/pipelines/build_vocabulary.py, or pass explicit paths."
+        )
+    return FormalResources.build(sentences, extra_words), used
+
+
 def run_condition(
     method: str | None,
     resources: FormalResources,
@@ -940,16 +977,20 @@ def run_condition(
     protection_fn: ProtectionFn | None = None,
     keep_bias_grid: Sequence[float] = (-0.2, -0.1, 0.0, 0.1, 0.2, 0.3, 0.5),
     evaluate_test: bool = False,
+    allow_provisional: bool = False,
 ) -> tuple[MoNoiseNormalizer, dict]:
     """Run one benchmark condition (``method=None`` is the Gold-only control).
 
     Gold-test is evaluated only after selection and only when ``evaluate_test``
-    is explicitly True.
+    is explicitly True. ``allow_provisional`` admits a dataset whose manifest is
+    still provisional (for example M6 before its manual review is finalized).
     """
     gold = load_locked_gold()
     synthetic = None
     if method is not None:
-        synthetic = load_synthetic_pairs(method, max_rows=synthetic_rows, seed=seed)
+        synthetic = load_synthetic_pairs(
+            method, max_rows=synthetic_rows, seed=seed, allow_provisional=allow_provisional
+        )
         require_no_held_out_leakage(synthetic, gold["dev"])
         require_no_held_out_leakage(synthetic, gold["test"])
     model = MoNoiseNormalizer(
@@ -960,7 +1001,7 @@ def run_condition(
     )
     model.fit(synthetic, gold["train"])
     model.tune_keep_bias(gold["dev"], keep_bias_grid)
-    dev_metrics, _ = model.evaluate(gold["dev"])
+    dev_metrics, dev_predictions = model.evaluate(gold["dev"])
     result: dict = {
         "condition": method or "gold",
         "seed": seed,
@@ -968,7 +1009,8 @@ def run_condition(
         "use_rewrites": model.config.use_rewrites,
         "keep_bias": model.config.keep_bias,
         "dev": dev_metrics,
+        "dev_predictions": dev_predictions,
     }
     if evaluate_test:
-        result["test"] = model.evaluate(gold["test"])[0]
+        result["test"], result["test_predictions"] = model.evaluate(gold["test"])
     return model, result

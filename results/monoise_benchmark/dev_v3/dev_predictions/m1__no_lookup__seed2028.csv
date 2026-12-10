@@ -1,0 +1,31 @@
+source_id,source_text,target_text,prediction
+gold:dev:10000,​ té dou wakhé dank,té du waxee ndànk,te du waxe dank
+gold:dev:10003,cachet wam mo wara diekh. sokhna ak salimata legui niou diepiko,cachet wam moo wara jeex sokhna ak salimata léegi ñu jéppi ko,cachet wam moo wara diekh. soxna ak salemata leegi niou diepiko
+gold:dev:10005,nimako diépé sakh da eupeu,ni ma ko jéppe sax da ëpp,ni ma ko diépé sax daa eupeu
+gold:dev:10007,maman oumy mome rk lay bagna guis,maman oumy moom rek laay baña gis,maman oumy moom rek lay baña gis
+gold:dev:10008,mére bi mo sof ba paré reuy lamign,mère bi moo soof ba pare réy làmmiñ,mer bi moo soof ba pare rëy lammign
+gold:dev:10013,franchement khady thiam nak dafa eupeul fi kouy seuy dégg nga loula métti danga gueune awa cheikh wala,franchement khady thiam nak dafa ëppal fi kuy séy dégg nga lu la metti da nga gën awa cheikh wala,franchement khady thiam nak dafa eupeul fi koy sëy dëgg nga lu la metti danga gueune awa cheikh wala
+gold:dev:10014,loutakh pere ndiouga di raamal vieux?alors que gnoo bokk daara rek ?,lu tax pere ndiouga di raamal vieux alors que ñoo bokk daara rek,lutax pere ndiouga di ragal vieux?alors que ñu bokk daara rek ?
+gold:dev:10020,ki di way baabel voix bi nèx na deh kanla,ki di woy baabel voix bi neex na de kan la,ki di way baabel voix bi neex na deh kanla
+gold:dev:10021,maman omou kiye rayé si série douko ray,maman omou kuy reye ci série du ko rey,maman omou kiy rayé si série du ko ray
+gold:dev:10026,le meilleurs séries kou d'accord lalal j'aime ️,les meilleurs séries ku d'accord laalal j'aime,le meilleurs séries ku d'accord lalal j'aime ️
+gold:dev:10031,dafay beug rew soff la deff,dafay bëgg reew soof lay def,dafay bëgg réew suuf la def
+gold:dev:10032,bako ba tidiane nop boy bou khess bi,ba ko ba tidiane nob boy bu xees bi,ba ko ba tidiane nopp booy bu khess bi
+gold:dev:10034,wakh nako facebook néna kouy seuy rék meusseu ngua dégue louka métti téé aduna koufi nékk dii ngua dégue loula nékh dii ngua dégue loula nakari meuna baal dieukeureum mais meunoul baal badiènam,wax naa ko facebook ne naa kuy séy rek mës nga dégg lu ko metti te àdduna ku fi nekk di nga dégg lu la neex di nga dégg lu la naqari mëna baal jëkkëram mais mënul baal bàjjenam,wax naa ko facebook neena koy sëy rek meusseu nga dégue louka metti te aduna koufi nekk di nga dégue lu la nékh di nga dégue lu la nakkari mëna baal dieukeureum mais mënul baal badiènam
+gold:dev:10036,djickom bu besss bii sakh diapout koo,jikkom bu bees bii sax jàppu ko,djickom bu bees bi sax diapout ko
+gold:dev:10037,moma diaxal deh mane miii,mooma jaaxal de man mii,moom jaaxal deh man mi
+gold:dev:10038,khana yaya dou mere,xanaa yaya du mer,xanaa yaya du mer
+gold:dev:10040,bly ndax niou nopalou,bilay ndax ñu noppalu,bly ndax niou noppalu
+gold:dev:10042,​ mayko lolou,may ko loolu,may ko loolu
+gold:dev:10043,kou masoul sétane publicité comme mane rk lale j'aime,ku masul seetaan publicité comme man rek lale j'aime,ku masoul seetaan publicité comme man rek lale j'aime
+gold:dev:10044,kou beugeu papa diouga take niarel lalal j'aime,ku bëgg papa diouga takk ñaarel laalal j'aime,ku beugeu papa diouga take ñaareel lalal j'aime
+gold:dev:10045,ibnou thiam ma diwal la sa mourou bi café wala,ibnou caam ma diwal la sa mburu bi café wala,ibnou thiam ma diwal la sa mourou bi café wala
+gold:dev:10048,mere bi nenako inou ma diwal la sa mbourou bi café,mere bi ne na ko inou ma diwal la sa mburu bi café,mer bi ne naa ko inou ma diwal la sa mbourou bi café
+gold:dev:10049,l'i mo nekhe way,lii moo neex waay,l'i moo neex waay
+gold:dev:10050,khady thiam diépinako,khady thiam jéppi na ko,khady thiam diépinako
+gold:dev:10051,wa khana nekoul salimata mo aye thiéré bi,waa xanaa nekkul salimata moo ay cere bi,waa xanaa nekkul salemata moo ay thiéré bi
+gold:dev:10052,"wa khalil mi wérna, mounane ay deuk ak dialika, ki doumako heut . mais nak médusa titna gnaww",waa khalil mi wér na mu naan ay dëkk ak dialika ki du ma ko xët mais nak médusa tiit na ñaw,"waa khalil mi wérna, mu na ne ay dëkk ak dialika, ki du ma ko heut . mais nak médusa titna ginnaaw"
+gold:dev:10055,ana niou dieupyy mame oumy comme mane topou là mais je l aime pas,ana ñu jéppi mame oumy comme man topp la mais je l aime pas,ana niou dieupyy maam oumy comme man topou la mais je l ame pas
+gold:dev:10060,naniou ko may yayou amina si lady diama femme bobou aka féroce,na ñu ko may yaayu amina ci lady diama femme boobu aka féroce,nañu ko may ya yu amna si lay dama femme boobu aka féroce
+gold:dev:10061,dafka waronna wakh waw bakham foumoukoy diw,daf ka waroona wax waw ba xam fu mu koy diw,dafka waroon wax waaw ba xam foumoukoy diw
+gold:dev:10062,moma diakhal nakk,mooma jaaxal nak,moom jaaxal ñàkk

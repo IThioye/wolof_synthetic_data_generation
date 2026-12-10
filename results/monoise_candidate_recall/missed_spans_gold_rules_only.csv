@@ -1,0 +1,48 @@
+sentence,source_text,target_text,changed,found,hit_sources,n_candidates
+0,dank,ndànk,True,False,,13
+1,legui niou,léegi,True,False,,13
+1,diepiko,ñu jéppi ko,True,False,,3
+2,diépé,jéppe sax da,True,False,,9
+2,sakh da eupeu,ëpp,True,False,,10
+4,mére,mère,True,False,,11
+4,paré,pare réy,True,False,,14
+4,reuy lamign,làmmiñ,True,False,,8
+5,eupeul,ëppal,True,False,,7
+5,seuy,séy,True,False,,9
+6,vieux?alors,vieux alors,True,False,,1
+6,?,,True,False,,1
+7,way,woy,True,False,,15
+8,kiye,kuy reye ci,True,False,,10
+8,rayé si série,série,True,False,,9
+9,le,les,True,False,,8
+9,lalal,laalal,True,False,,23
+9,️,,True,False,,1
+10,la,lay,True,False,,7
+11,khess,xees,True,False,,11
+12,seuy,séy rek mës,True,False,,9
+12,rék meusseu ngua,nga,True,False,,13
+12,louka,lu ko,True,False,,22
+12,métti,metti te,True,False,,19
+12,téé aduna,àdduna,True,False,,11
+12,nékh,neex,True,False,,7
+12,dieukeureum,jëkkëram,True,False,,3
+12,badiènam,bàjjenam,True,False,,1
+13,djickom,jikkom,True,False,,1
+13,diapout,jàppu,True,False,,10
+16,bly,bilay,True,False,,13
+16,ndax,ndax ñu,True,False,,14
+16,niou nopalou,noppalu,True,False,,13
+19,lalal,laalal,True,False,,23
+23,diépinako,jéppi na ko,True,False,,1
+24,salimata,salimata moo ay,True,False,,10
+24,mo aye thiéré,cere,True,False,,8
+25,mounane,mu naan,True,False,,14
+25,.,,True,False,,1
+25,titna,tiit na,True,False,,15
+25,gnaww,ñaw,True,False,,12
+26,ana,ana ñu,True,False,,18
+26,niou dieupyy,jéppi,True,False,,13
+27,naniou,na ñu,True,False,,17
+27,si,ci,True,False,,7
+28,bakham,ba xam,True,False,,11
+29,diakhal,jaaxal,True,False,,4

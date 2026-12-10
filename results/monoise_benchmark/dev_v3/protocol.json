@@ -1,0 +1,44 @@
+{
+  "run_name": "dev_v3",
+  "synthetic_rows": 3330,
+  "keep_bias_grid": [
+    -0.6,
+    -0.4,
+    -0.3,
+    -0.2,
+    -0.1,
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "parallel": "C:\\Users\\ibthio\\Desktop\\github\\wolof_synthetic_data_generation\\data\\translation data\\train-00000-of-00001.parquet",
+  "news": "C:\\Users\\ibthio\\Desktop\\github\\wolof_synthetic_data_generation\\data\\pretraining\\wolof_pretraining_train.parquet",
+  "vocabulary": "C:\\Users\\ibthio\\Desktop\\github\\wolof_synthetic_data_generation\\data\\vocabulary.txt",
+  "formal_sources_used": [
+    "parallel:train-00000-of-00001.parquet",
+    "vocabulary:vocabulary.txt"
+  ],
+  "vocabulary_types": 29376,
+  "conditions": [
+    "gold",
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m6"
+  ],
+  "ablations": [
+    "full",
+    "no_lookup"
+  ],
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "allow_provisional": false,
+  "evaluate_frozen_test": false,
+  "last_started_utc": "2026-12-10T13:05:21.597332+00:00"
+}

@@ -4,6 +4,7 @@ import pytest
 from src.modeling.monoise_normalizer import (
     FEATURE_NAMES,
     N_BASE,
+    NO_EXCLUSION,
     SRC_FOLD,
     SRC_GOLD,
     SRC_MERGE,
@@ -19,6 +20,7 @@ from src.modeling.monoise_normalizer import (
     consonant_key,
     extract_rewrites,
     fold_key,
+    load_formal_resources,
     prepare_sentence,
     split_units,
     transfer_case,
@@ -220,6 +222,25 @@ def test_learned_rewrite_rules_generate_candidates_and_respect_exclusion():
     disabled = MoNoiseNormalizer(resources, MoNoiseConfig(use_rewrites=False))
     disabled.syn_rules.add("ou", "u", 5)
     assert ("ku fi", 1) not in {c.key for c in candidates_for(disabled, "koufi")}
+
+
+def test_rule_options_keep_gold_rules_when_synthetic_counts_dominate():
+    normalizer = MoNoiseNormalizer(make_resources(), MoNoiseConfig(rewrite_options=2))
+    for target, count in (("x", 100), ("y", 90), ("z", 80)):
+        normalizer.syn_rules.add("a", target, count)
+    normalizer.gold_rules.add("a", "w", 1)
+    options = dict(normalizer._rule_options("a", NO_EXCLUSION))
+    assert set(options) == {"x", "y", "w"} and options["w"] == 1
+
+
+def test_load_formal_resources_requires_some_source(tmp_path):
+    missing = tmp_path / "missing"
+    with pytest.raises(FileNotFoundError):
+        load_formal_resources(missing, missing, missing)
+    vocabulary = tmp_path / "vocabulary.txt"
+    vocabulary.write_text("baax\nman\n", encoding="utf-8")
+    resources, used = load_formal_resources(missing, missing, vocabulary)
+    assert resources.in_vocab("baax") and used == ["vocabulary:vocabulary.txt"]
 
 
 def test_span_diagnostics_report_hit_sources_and_misses():

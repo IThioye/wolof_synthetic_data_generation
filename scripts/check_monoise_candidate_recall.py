@@ -35,48 +35,15 @@ if str(ROOT) not in sys.path:
 from src.config import PRETRAINING_TRAIN_PATH, TRAIN_PARQUET_PATH, WOLOF_VOCAB_PATH  # noqa: E402
 from src.modeling.benchmark_data import load_locked_gold, load_synthetic_pairs  # noqa: E402
 from src.modeling.monoise_normalizer import (  # noqa: E402
-    FormalResources,
     LookupList,
     MoNoiseConfig,
     MoNoiseNormalizer,
     build_lookups,
+    load_formal_resources,
     prepare_sentence,
 )
 
 METHODS = ("m1", "m2", "m3", "m4", "m6")
-
-
-def load_formal_inputs(
-    parallel: Path, news: Path, vocabulary: Path
-) -> tuple[list[str], list[str], list[str]]:
-    sentences: list[str] = []
-    extra_words: list[str] = []
-    used: list[str] = []
-    if parallel.is_file():
-        frame = pd.read_parquet(parallel)
-        sentences += frame["wolof"].dropna().astype(str).tolist()
-        used.append(f"parallel:{parallel.name}")
-    else:
-        print(f"[skip] parallel corpus not found: {parallel}")
-    if news.is_file():
-        frame = pd.read_parquet(news)
-        if "domain" in frame.columns:
-            frame = frame[frame["domain"] == "formal_news"]
-        sentences += frame["text"].dropna().astype(str).tolist()
-        used.append(f"news:{news.name}")
-    else:
-        print(f"[skip] formal news corpus not found: {news}")
-    if vocabulary.is_file():
-        extra_words = [w for w in vocabulary.read_text(encoding="utf-8").splitlines() if w.strip()]
-        used.append(f"vocabulary:{vocabulary.name}")
-    else:
-        print(f"[skip] vocabulary file not found: {vocabulary}")
-    if not sentences and not extra_words:
-        raise SystemExit(
-            "No formal-Wolof source found. Run scripts/download_external_data.py --all "
-            "and src/pipelines/build_vocabulary.py, or pass --parallel/--news/--vocabulary."
-        )
-    return sentences, extra_words, used
 
 
 def lookups_from(frame: pd.DataFrame) -> tuple[LookupList, LookupList]:
@@ -90,6 +57,8 @@ def main() -> None:
     parser.add_argument("--split", choices=("dev", "train"), default="dev")
     parser.add_argument("--methods", nargs="*", default=list(METHODS))
     parser.add_argument("--synthetic-rows", type=int, default=3330)
+    parser.add_argument("--allow-provisional", action="store_true",
+                        help="admit datasets with provisional manifests (M6 before review is finalized)")
     parser.add_argument("--seed", type=int, default=2026)
     parser.add_argument("--parallel", type=Path, default=TRAIN_PARQUET_PATH)
     parser.add_argument("--news", type=Path, default=PRETRAINING_TRAIN_PATH)
@@ -97,8 +66,7 @@ def main() -> None:
     parser.add_argument("--output-dir", type=Path, default=ROOT / "results" / "monoise_candidate_recall")
     args = parser.parse_args()
 
-    sentences, extra_words, used = load_formal_inputs(args.parallel, args.news, args.vocabulary)
-    resources = FormalResources.build(sentences, extra_words)
+    resources, used = load_formal_resources(args.parallel, args.news, args.vocabulary)
     print(f"Formal resources: {len(resources.vocab_list):,} word types from {', '.join(used)}")
 
     gold = load_locked_gold()
@@ -126,7 +94,10 @@ def main() -> None:
     }
     for method in args.methods:
         try:
-            synthetic = load_synthetic_pairs(method, max_rows=args.synthetic_rows, seed=args.seed)
+            synthetic = load_synthetic_pairs(
+                method, max_rows=args.synthetic_rows, seed=args.seed,
+                allow_provisional=args.allow_provisional,
+            )
         except (FileNotFoundError, ValueError) as error:
             print(f"[skip] {method}: {error}")
             continue

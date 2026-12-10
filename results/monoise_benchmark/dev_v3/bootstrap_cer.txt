@@ -1,0 +1,38 @@
+run=dev_v3 sentences=30 reference_chars=1342 resamples=20000
+(per-sentence edits are averaged over seeds; CIs reflect dev-sentence sampling)
+
+gold_full          CER 0.1557
+gold_no_lookup     CER 0.1721
+identity           CER 0.2332
+m1_full            CER 0.1336
+m1_no_lookup       CER 0.1575
+m2_full            CER 0.1396
+m2_no_lookup       CER 0.1776
+m3_full            CER 0.1344
+m3_no_lookup       CER 0.1555
+m4_full            CER 0.1259
+m4_no_lookup       CER 0.1669
+
+CER difference a - b (negative = a better)
+gold_full        - identity        : -0.0775  95% CI [-0.1180, -0.0362]  P(a better)=1.000
+m1_full          - identity        : -0.0996  95% CI [-0.1257, -0.0736]  P(a better)=1.000
+m2_full          - identity        : -0.0936  95% CI [-0.1234, -0.0651]  P(a better)=1.000
+m3_full          - identity        : -0.0989  95% CI [-0.1259, -0.0723]  P(a better)=1.000
+m4_full          - identity        : -0.1073  95% CI [-0.1357, -0.0789]  P(a better)=1.000
+m1_full          - gold_full       : -0.0221  95% CI [-0.0489, -0.0004]  P(a better)=0.977
+m2_full          - gold_full       : -0.0161  95% CI [-0.0429, +0.0047]  P(a better)=0.927
+m3_full          - gold_full       : -0.0214  95% CI [-0.0475, -0.0002]  P(a better)=0.975
+m4_full          - gold_full       : -0.0298  95% CI [-0.0555, -0.0094]  P(a better)=0.999
+m4_full          - m1_full         : -0.0077  95% CI [-0.0166, +0.0035]  P(a better)=0.912
+m4_full          - m3_full         : -0.0084  95% CI [-0.0162, +0.0017]  P(a better)=0.947
+m3_full          - m1_full         : +0.0007  95% CI [-0.0042, +0.0052]  P(a better)=0.354
+m2_full          - m1_full         : +0.0060  95% CI [+0.0000, +0.0121]  P(a better)=0.022
+m1_no_lookup     - gold_no_lookup  : -0.0147  95% CI [-0.0295, -0.0040]  P(a better)=0.998
+m2_no_lookup     - gold_no_lookup  : +0.0055  95% CI [-0.0091, +0.0207]  P(a better)=0.228
+m3_no_lookup     - gold_no_lookup  : -0.0166  95% CI [-0.0347, -0.0031]  P(a better)=0.993
+m4_no_lookup     - gold_no_lookup  : -0.0052  95% CI [-0.0204, +0.0104]  P(a better)=0.749
+gold_full        - gold_no_lookup  : -0.0164  95% CI [-0.0411, +0.0130]  P(a better)=0.860
+m1_full          - m1_no_lookup    : -0.0238  95% CI [-0.0394, -0.0078]  P(a better)=0.998
+m2_full          - m2_no_lookup    : -0.0380  95% CI [-0.0573, -0.0219]  P(a better)=1.000
+m3_full          - m3_no_lookup    : -0.0211  95% CI [-0.0374, -0.0048]  P(a better)=0.994
+m4_full          - m4_no_lookup    : -0.0410  95% CI [-0.0607, -0.0216]  P(a better)=1.000

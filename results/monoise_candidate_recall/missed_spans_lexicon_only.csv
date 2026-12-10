@@ -1,0 +1,71 @@
+sentence,source_text,target_text,changed,found,hit_sources,n_candidates
+0,wakhé,waxee,True,False,,9
+0,dank,ndànk,True,False,,11
+1,diekh,jeex,True,False,,9
+1,legui niou,léegi,True,False,,11
+1,diepiko,ñu jéppi ko,True,False,,3
+2,diépé,jéppe sax da,True,False,,8
+2,sakh da eupeu,ëpp,True,False,,6
+4,mére,mère,True,False,,9
+4,paré,pare réy,True,False,,12
+4,reuy lamign,làmmiñ,True,False,,4
+5,eupeul,ëppal,True,False,,5
+5,seuy,séy,True,False,,5
+5,loula,lu la,True,False,,11
+6,loutakh,lu tax,True,False,,1
+6,vieux?alors,vieux alors,True,False,,1
+6,gnoo,ñoo,True,False,,8
+6,?,,True,False,,1
+7,way,woy,True,False,,10
+8,kiye,kuy reye ci,True,False,,6
+8,rayé si série,série,True,False,,7
+8,douko,du ko,True,False,,12
+8,ray,rey,True,False,,11
+9,le,les,True,False,,3
+9,lalal,laalal,True,False,,15
+9,️,,True,False,,1
+10,la,lay,True,False,,2
+11,khess,xees,True,False,,9
+12,wakh,wax,True,False,,1
+12,nako,naa ko,True,False,,13
+12,néna,ne naa,True,False,,11
+12,seuy,séy rek mës,True,False,,5
+12,rék meusseu ngua,nga,True,False,,12
+12,louka,lu ko,True,False,,14
+12,métti,metti te,True,False,,13
+12,téé aduna,àdduna,True,False,,11
+12,koufi,ku fi,True,False,,12
+12,loula,lu la,True,False,,11
+12,nékh,neex,True,False,,3
+12,loula,lu la,True,False,,11
+12,dieukeureum,jëkkëram,True,False,,1
+12,badiènam,bàjjenam,True,False,,1
+13,djickom,jikkom,True,False,,1
+13,sakh,sax,True,False,,6
+13,diapout,jàppu,True,False,,4
+15,khana,xanaa,True,False,,10
+16,bly,bilay,True,False,,12
+16,ndax,ndax ñu,True,False,,11
+16,niou nopalou,noppalu,True,False,,9
+19,lalal,laalal,True,False,,15
+20,thiam,caam,True,False,,9
+22,nekhe,neex,True,False,,10
+23,diépinako,jéppi na ko,True,False,,1
+24,khana,xanaa,True,False,,10
+24,salimata,salimata moo ay,True,False,,5
+24,mo aye thiéré,cere,True,False,,3
+25,mounane,mu naan,True,False,,8
+25,doumako,du ma ko,True,False,,3
+25,heut,xët,True,False,,6
+25,.,,True,False,,1
+25,titna,tiit na,True,False,,13
+25,gnaww,ñaw,True,False,,11
+26,ana,ana ñu,True,False,,11
+26,niou dieupyy,jéppi,True,False,,9
+27,naniou,na ñu,True,False,,13
+27,yayou,yaayu,True,False,,10
+27,si,ci,True,False,,2
+28,wakh,wax,True,False,,1
+28,bakham,ba xam,True,False,,9
+28,foumoukoy,fu mu koy,True,False,,1
+29,diakhal,jaaxal,True,False,,3
