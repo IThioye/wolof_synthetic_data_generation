@@ -1,0 +1,5 @@
+# Review prepared batches without installing the Oolel model or training stack.
+Flask==3.1.2
+pandas==3.1.0
+rapidfuzz==3.14.1
+requests==2.34.2

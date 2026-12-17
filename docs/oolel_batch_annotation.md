@@ -33,31 +33,41 @@ The interface loads up to twenty pending sentences in each batch. Launch the
 interface from the repository root:
 
 ```powershell
-python -m pip install pandas rapidfuzz "Flask>=3.1,<4"
+python -m pip install -r requirements-oolel-annotation.txt
+python scripts/download_external_data.py lexique4
 python scripts/run_oolel_batch_annotation.py
 ```
 
 Then open <http://127.0.0.1:5002>.
 
-The portable campaign uses its prepared candidate CSV, prediction caches,
-annotation history and correction memory. It does not need the full YouTube
-comment pool or the Oolel model to review these rows. Work on one copy of the
-campaign at a time: its review files are append-only and do not synchronize
-between clones automatically.
+The annotation branch tracks the prepared candidate CSV, prediction caches,
+annotation history, correction memory, and both Wolof lookup tables. The pinned
+Lexique4 download above restores the same French wordlist used on the original
+machine; it is not redistributed in the repository. You don't need the larger
+YouTube comment pool or the Oolel model to review prepared rows.
 
-The original external dictionaries are not included. To restore dictionary
-assistance, copy your local `data/lookup_table_wolof.csv` (and optionally
-`data/annotations/formal_token_lookup.csv`) to the same paths in the new clone.
-Restore the French dictionary from its registered source:
+### Sync review progress between computers
+
+Clone or check out `experiment/oolel-batch-annotation-v2` on both computers.
+Review from one checkout at a time. Stop Flask before pulling or switching
+computers so that the app reloads the updated history and correction memory.
 
 ```powershell
-python -m pip install requests
-python scripts/download_external_data.py lexique4
+# Before reviewing on a computer
+git pull --ff-only
+python scripts/run_oolel_batch_annotation.py
+
+# After saving reviews and stopping Flask
+$campaign = 'data/annotations/campaigns/oolel_assisted_v1'
+git add -- "$campaign/gold_annotations.csv" "$campaign/token_corrections.csv" "$campaign/oolel_token_correction_memory.csv"
+git commit -m "Save Oolel batch annotation progress"
+git push
 ```
 
-Without those dictionaries, the prepared Oolel suggestions, correction
-memory and manual review still work, but dictionary coverage and French-word
-checks are reduced.
+Only stage these review files unless you intentionally want to publish newly
+prepared candidates. The local timing/event log is not part of the shared
+campaign. If fast-forward pull reports a divergence, stop rather than merging
+the append-only CSVs automatically: two reviews may update the same source ID.
 
 The interface has three mandatory stages:
 

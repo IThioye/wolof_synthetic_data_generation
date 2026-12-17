@@ -1,0 +1,308 @@
+formal_token,lemma,pos,target_language,entity_type,protected,review_status,source,source_index,updated_utc
+man,man,PRON,wo,UNKNOWN,no,reviewed,manual_occurrence,250,2026-08-08T16:56:41.567444+00:00
+bu ne,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,250,2026-08-08T16:58:06.573105+00:00
+rek,rek,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,250,2026-08-08T17:19:34.610948+00:00
+xol,xol,NOUN,wo,UNKNOWN,no,reviewed,manual_occurrence,250,2026-08-08T17:32:37.263229+00:00
+bi,bi,DET,wo,UNKNOWN,no,reviewed,manual_occurrence,250,2026-08-08T17:33:07.727515+00:00
+tidiane,tidiane,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,253,2026-08-08T17:40:52.014835+00:00
+aka,aka,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,253,2026-08-09T14:09:20.040652+00:00
+maman,maman,NOUN,fr,UNKNOWN,yes,reviewed,manual_occurrence,254,2026-08-09T14:10:47.802617+00:00
+oumy,oumy,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,254,2026-08-09T14:11:03.169549+00:00
+moom,moom,PRON,wo,UNKNOWN,no,reviewed,manual_occurrence,254,2026-08-09T14:18:31.173245+00:00
+ban,ban,DET,wo,UNKNOWN,no,reviewed,manual_occurrence,254,2026-08-09T14:18:57.017398+00:00
+lay,lay,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,254,2026-08-09T14:32:52.130450+00:00
+dee,dee,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,254,2026-08-09T14:33:34.854207+00:00
+laalal ma,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,255,2026-08-09T14:38:23.033539+00:00
+may,may,NOUN,wo,UNKNOWN,no,reviewed,manual_occurrence,256,2026-08-09T14:40:20.571050+00:00
+mor,mor,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,257,2026-08-09T14:41:45.596307+00:00
+ak,ak,CCONJ,wo,UNKNOWN,no,reviewed,manual_occurrence,257,2026-08-09T15:17:53.332191+00:00
+bakir,bakir,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,257,2026-08-09T15:18:05.234655+00:00
+ñoo,ñoo,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,257,2026-08-09T15:18:48.765973+00:00
+gëna,gëna,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,257,2026-08-09T15:19:42.117871+00:00
+série,série,NOUN,fr,UNKNOWN,yes,reviewed,manual_occurrence,257,2026-08-09T15:19:48.221250+00:00
+bi,bi,DET,wo,UNKNOWN,no,reviewed,manual_occurrence,257,2026-08-09T15:20:04.411412+00:00
+thiam,thiam,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,258,2026-08-09T15:20:17.444998+00:00
+yaa ngi,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,258,2026-08-09T15:20:52.562337+00:00
+nekko,nekko,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,258,2026-08-09T15:21:27.615494+00:00
+dëgg,dëgg,NOUN,wo,UNKNOWN,no,reviewed,manual_occurrence,258,2026-08-09T15:21:51.544487+00:00
+mareme,mareme,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,258,2026-08-09T15:22:02.526441+00:00
+sa,sa,DET,wo,UNKNOWN,no,reviewed,manual_occurrence,258,2026-08-09T15:22:20.919628+00:00
+bàjjen,bàjjen,NOUN,wo,UNKNOWN,no,reviewed,manual_occurrence,258,2026-08-09T15:23:33.361810+00:00
+avant,avant,ADV,fr,UNKNOWN,yes,reviewed,manual_occurrence,258,2026-08-09T15:23:46.748260+00:00
+donc,donc,CCONJ,fr,UNKNOWN,yes,reviewed,manual_occurrence,258,2026-08-09T15:26:16.002543+00:00
+wara,wara,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,258,2026-08-09T15:27:12.299240+00:00
+baalu,baalu,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,258,2026-08-09T15:27:39.909646+00:00
+rek,rek,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,258,2026-08-09T15:28:16.453617+00:00
+jaarat,jaarat,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,258,2026-08-09T15:29:54.394304+00:00
+lu,lu,DET,wo,UNKNOWN,no,reviewed,manual_occurrence,258,2026-08-09T15:30:07.863648+00:00
+__protected_0__,__protected_0__,UNKNOWN,unknown,UNKNOWN,uncertain,reviewed,manual_occurrence,258,2026-08-09T15:30:18.310822+00:00
+elle,elle,NOUN,fr,UNKNOWN,yes,reviewed,manual_occurrence,259,2026-08-09T15:30:23.653752+00:00
+en,en,PRON,fr,UNKNOWN,yes,reviewed,manual_occurrence,259,2026-08-09T15:30:34.261210+00:00
+demande,demande,VERB,fr,UNKNOWN,yes,reviewed,manual_occurrence,259,2026-08-09T15:30:44.514776+00:00
+comment,comment,ADV,fr,UNKNOWN,yes,reviewed,manual_occurrence,259,2026-08-09T15:30:49.449538+00:00
+tu,tu,PRON,fr,UNKNOWN,yes,reviewed,manual_occurrence,259,2026-08-09T15:30:56.986499+00:00
+l,l,DET,fr,UNKNOWN,yes,reviewed,manual_occurrence,259,2026-08-09T15:31:05.739479+00:00
+de,de,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,259,2026-08-09T15:31:22.443216+00:00
+sa,sa,DET,wo,UNKNOWN,no,reviewed,manual_occurrence,259,2026-08-09T15:32:11.399693+00:00
+am na,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,259,2026-08-09T15:34:41.873644+00:00
+waxtaan lene ko,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,259,2026-08-09T15:35:06.224839+00:00
+déjà,déjà,ADV,fr,UNKNOWN,yes,reviewed,manual_occurrence,259,2026-08-09T15:35:10.251704+00:00
+marieme,marieme,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,259,2026-08-09T15:37:22.764191+00:00
+xolu,xolu,NOUN,wo,UNKNOWN,no,reviewed,manual_occurrence,259,2026-08-09T15:37:49.273659+00:00
+wax,wax,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,259,2026-08-09T15:41:36.233520+00:00
+mais,mais,ADV,fr,UNKNOWN,yes,reviewed,manual_occurrence,259,2026-08-09T15:41:40.492587+00:00
+bonul,bonul,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,259,2026-08-09T15:41:54.304242+00:00
+dafa,dafa,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,259,2026-08-09T15:42:10.467494+00:00
+rek,rek,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,259,2026-08-09T15:42:35.747875+00:00
+sénégal,sénégal,NOUN,unknown,LOCATION,contextual,reviewed,manual_occurrence,261,2026-08-09T15:51:18.152586+00:00
+ngay,ngay,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,261,2026-08-09T15:51:40.217121+00:00
+gis,gis,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,261,2026-08-09T15:51:55.513546+00:00
+am,am,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,261,2026-08-09T15:52:14.069203+00:00
+ñàkk,ñàkk,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,261,2026-08-09T15:54:18.675664+00:00
+ndax,ndax,CCONJ,wo,UNKNOWN,no,reviewed,manual_occurrence,261,2026-08-09T15:54:47.230974+00:00
+jigéen,jigéen,NOUN,wo,UNKNOWN,no,reviewed,manual_occurrence,261,2026-08-09T15:54:53.117439+00:00
+doomu,doomu,NOUN,wo,UNKNOWN,no,reviewed,manual_occurrence,261,2026-08-09T15:55:34.236367+00:00
+bb,bb,NOUN,fr,UNKNOWN,uncertain,reviewed,manual_occurrence,261,2026-08-09T15:56:04.270738+00:00
+maréme,maréme,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,261,2026-08-09T15:56:14.479806+00:00
+tamit,tamit,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,261,2026-08-09T15:56:33.960921+00:00
+léegi,léegi,ADV,wo,UNKNOWN,no,reviewed,manual_occurrence,261,2026-08-09T15:56:45.982956+00:00
+dañu ko,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,261,2026-08-09T15:57:02.336167+00:00
+yilif,yilif,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,261,2026-08-09T15:57:15.704205+00:00
+sim,sim,UNKNOWN,unknown,UNKNOWN,uncertain,reviewed,manual_occurrence,261,2026-08-09T15:57:25.328779+00:00
+fin,fin,NOUN,fr,UNKNOWN,yes,reviewed,manual_occurrence,262,2026-08-09T15:57:33.065675+00:00
+lan nga,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,262,2026-08-09T15:57:50.711810+00:00
+moomay,moomay,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,263,2026-08-09T15:58:44.510034+00:00
+d'accord,d'accord,UNKNOWN,fr,UNKNOWN,yes,reviewed,manual_occurrence,265,2026-08-09T16:00:21.080591+00:00
+laa,laa,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,267,2026-08-09T16:00:52.091894+00:00
+quoi,quoi,PRON,fr,UNKNOWN,yes,reviewed,manual_occurrence,267,2026-08-09T16:01:07.055833+00:00
+khalika,khalika,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,268,2026-08-09T16:01:14.410859+00:00
+mooy,mooy,INTJ,wo,UNKNOWN,no,reviewed,manual_occurrence,268,2026-08-09T16:02:02.347072+00:00
+jigéenu,jigéenu,NOUN,wo,UNKNOWN,uncertain,reviewed,manual_occurrence,268,2026-08-09T16:02:19.540966+00:00
+bilahi,bilahi,INTJ,wo,UNKNOWN,yes,reviewed,manual_occurrence,268,2026-08-09T16:02:59.479633+00:00
+toppatoo,toppatoo,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,268,2026-08-09T16:05:49.940464+00:00
+ba ngay,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,268,2026-08-09T16:06:01.439748+00:00
+miir,miir,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,268,2026-08-09T16:06:18.983346+00:00
+boo,boo,CCONJ,wo,UNKNOWN,no,reviewed,manual_occurrence,269,2026-08-09T16:07:01.602733+00:00
+dof,dof,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,269,2026-08-09T16:07:14.163768+00:00
+ba,ba,CCONJ,wo,UNKNOWN,no,reviewed,manual_occurrence,269,2026-08-09T16:07:46.928811+00:00
+khadi,khadi,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,269,2026-08-09T16:07:53.732216+00:00
+daye,daye,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,269,2026-08-09T16:08:46.987821+00:00
+waay,waay,INTJ,wo,UNKNOWN,no,reviewed,manual_occurrence,269,2026-08-09T16:09:14.352795+00:00
+mére,mére,NOUN,fr,UNKNOWN,yes,reviewed,manual_occurrence,270,2026-08-09T16:10:09.657489+00:00
+lañuy,lañuy,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,270,2026-08-09T16:10:27.284900+00:00
+séyël,séyël,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,270,2026-08-09T16:10:56.203397+00:00
+sax,sax,ADV,wo,UNKNOWN,no,reviewed,manual_occurrence,270,2026-08-09T16:11:15.488772+00:00
+bëggëtu,bëggëtu,VERB,wo,UNKNOWN,uncertain,reviewed,manual_occurrence,270,2026-08-09T16:11:28.638941+00:00
+ñu,ñu,PRON,wo,UNKNOWN,no,reviewed,manual_occurrence,270,2026-08-09T16:11:38.406470+00:00
+kontaana,kontaana,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,270,2026-08-09T16:12:08.066596+00:00
+tuñu,tuñu,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,270,2026-08-09T16:12:31.141191+00:00
+tas,tas,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,270,2026-08-09T16:13:14.411339+00:00
+nañu,nañu,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,270,2026-08-09T16:13:19.280369+00:00
+yépp,yépp,PRON,wo,UNKNOWN,no,reviewed,manual_occurrence,270,2026-08-09T16:13:36.765061+00:00
+soof na,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,271,2026-08-09T16:14:04.977283+00:00
+ishh,ishh,INTJ,unknown,UNKNOWN,uncertain,reviewed,manual_occurrence,271,2026-08-09T16:22:48.153741+00:00
+tay,tay,NOUN,wo,UNKNOWN,no,reviewed,manual_occurrence,272,2026-08-09T16:24:47.463876+00:00
+mer,mer,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,272,2026-08-09T16:39:05.024253+00:00
+voilà,voilà,ADP,fr,UNKNOWN,yes,reviewed,manual_occurrence,272,2026-08-09T16:39:18.798373+00:00
+ahhh,ahhh,UNKNOWN,unknown,UNKNOWN,uncertain,reviewed,manual_occurrence,274,2026-08-09T16:39:42.189375+00:00
+nañu,nañu,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,274,2026-08-09T16:40:12.932489+00:00
+genrou,genrou,UNKNOWN,unknown,UNKNOWN,uncertain,reviewed,manual_occurrence,282,2026-08-09T16:40:33.952837+00:00
+su ma,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,282,2026-08-09T16:42:00.099935+00:00
+amoon,amoon,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,282,2026-08-09T16:42:27.159735+00:00
+dama key,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,282,2026-08-09T16:42:51.408424+00:00
+mu,mu,PRON,wo,UNKNOWN,no,reviewed,manual_occurrence,282,2026-08-09T16:43:47.087078+00:00
+khallil,khallil,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,283,2026-08-09T16:44:25.140241+00:00
+sur,sur,ADJ,fr,UNKNOWN,yes,reviewed,manual_occurrence,283,2026-08-09T16:44:31.227018+00:00
+mi ngi,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,284,2026-08-09T16:55:49.693176+00:00
+nak,nak,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,284,2026-08-09T16:56:39.028280+00:00
+khalil,khalil,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,291,2026-08-09T16:56:53.399557+00:00
+gént,gént,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,291,2026-08-09T16:57:09.868524+00:00
+mohhhh,mohhhh,UNKNOWN,unknown,UNKNOWN,uncertain,reviewed,manual_occurrence,291,2026-08-09T16:57:58.509527+00:00
+pour,pour,ADP,fr,UNKNOWN,yes,reviewed,manual_occurrence,292,2026-08-09T16:58:13.684534+00:00
+wa,wa,INTJ,wo,UNKNOWN,no,reviewed,manual_occurrence,293,2026-08-09T17:04:46.087300+00:00
+kañ,kañ,NOUN,wo,UNKNOWN,no,reviewed,manual_occurrence,293,2026-08-09T17:04:52.819084+00:00
+gatam,gatam,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,293,2026-08-09T17:07:02.723786+00:00
+marodi,marodi,NOUN,unknown,ORGANIZATION,yes,reviewed,manual_occurrence,293,2026-08-09T17:07:17.855503+00:00
+paralysé,paralysé,VERB,fr,UNKNOWN,yes,reviewed,manual_occurrence,293,2026-08-09T17:16:43.334866+00:00
+yallah,yallah,NOUN,wo,OTHER,yes,reviewed,manual_occurrence,293,2026-08-09T17:17:19.817003+00:00
+marichou,marichou,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,300,2026-08-09T17:17:26.643091+00:00
+mënoon,mënoon,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,300,2026-08-09T17:18:08.649435+00:00
+na,na,ADV,wo,UNKNOWN,no,reviewed,manual_occurrence,300,2026-08-09T17:18:32.632204+00:00
+simple,simple,ADJ,fr,UNKNOWN,yes,reviewed,manual_occurrence,300,2026-08-09T17:18:55.649507+00:00
+djalika,djalika,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,303,2026-08-09T17:21:03.811029+00:00
+ñi koy,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,303,2026-08-09T17:21:28.782295+00:00
+xas,xas,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,303,2026-08-09T17:21:40.551905+00:00
+fiir,fiir,NOUN,wo,UNKNOWN,no,reviewed,manual_occurrence,303,2026-08-09T17:21:55.279355+00:00
+moo leen,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,303,2026-08-09T17:24:07.732021+00:00
+jàpp,jàpp,NOUN,wo,UNKNOWN,no,reviewed,manual_occurrence,303,2026-08-09T17:24:17.741952+00:00
+khali,khali,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,305,2026-08-12T13:30:41.716671+00:00
+mom,mom,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,305,2026-08-12T13:31:47.427858+00:00
+mu ne la,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,305,2026-08-12T13:32:13.193507+00:00
+mu ne la,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,305,2026-08-12T13:51:51.905031+00:00
+m'appelle,m'appelle,VERB,fr,UNKNOWN,yes,reviewed,manual_occurrence,305,2026-08-12T13:53:09.801241+00:00
+continuer,continuer,VERB,fr,UNKNOWN,yes,reviewed,manual_occurrence,305,2026-08-12T13:53:44.974754+00:00
+mots,mots,NOUN,fr,UNKNOWN,yes,reviewed,manual_occurrence,305,2026-08-12T13:54:22.081930+00:00
+xam na,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,305,2026-08-12T13:55:32.132854+00:00
+bari na,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,305,2026-08-12T13:57:05.436824+00:00
+nga ñuy,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,306,2026-08-12T14:00:46.171368+00:00
+ku la,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,307,2026-08-12T14:12:21.285671+00:00
+bari,bari,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,308,2026-08-12T14:14:30.639642+00:00
+amul,amul,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,312,2026-08-12T14:17:42.182629+00:00
+soof nga,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,314,2026-08-12T14:18:27.513250+00:00
+bon nga,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,314,2026-08-12T14:19:58.043502+00:00
+lékhou,lékhou,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,318,2026-08-12T14:20:07.218295+00:00
+soof na,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,327,2026-08-12T14:22:58.984237+00:00
+nak,nak,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,327,2026-08-12T14:23:21.447454+00:00
+du ko,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,332,2026-08-12T14:27:52.049302+00:00
+waxon,waxon,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,336,2026-08-12T14:33:47.829032+00:00
+bari na,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,336,2026-08-12T14:33:56.010864+00:00
+neex na,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,338,2026-08-12T14:35:02.063294+00:00
+na ma,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,343,2026-08-12T14:47:04.932289+00:00
+mo,mo,INTJ,wo,UNKNOWN,no,reviewed,manual_occurrence,347,2026-08-12T14:52:58.457746+00:00
+jar na,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,347,2026-08-12T14:53:11.950472+00:00
+daal,daal,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,347,2026-08-12T15:00:47.071784+00:00
+woo leen,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,348,2026-08-12T15:01:16.386438+00:00
+jalika,jalika,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,349,2026-08-12T15:02:26.634805+00:00
+di naa ko,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,349,2026-08-12T15:02:37.642046+00:00
+key,key,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,351,2026-08-12T15:03:31.580618+00:00
+sohna,sohna,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,351,2026-08-12T15:03:39.680355+00:00
+dialika,dialika,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,351,2026-08-12T15:03:45.005307+00:00
+na nga,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,351,2026-08-12T15:03:59.379595+00:00
+li nga,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,351,2026-08-12T15:04:42.301080+00:00
+mu lay,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,351,2026-08-16T17:36:43.098066+00:00
+wuyyay,wuyyay,INTJ,wo,UNKNOWN,no,reviewed,manual_occurrence,354,2026-08-16T17:38:10.797051+00:00
+nee na,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,354,2026-08-16T17:39:00.172462+00:00
+bbeiii,bbeiii,UNKNOWN,unknown,UNKNOWN,uncertain,uncertain,manual_occurrence,354,2026-08-16T17:39:15.710210+00:00
+ma ngi,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,354,2026-08-16T17:39:32.615120+00:00
+dead,dead,UNKNOWN,other,UNKNOWN,yes,reviewed,manual_occurrence,354,2026-08-16T17:39:50.612440+00:00
+doo ñu,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,355,2026-08-16T17:40:19.789331+00:00
+wérul,wérul,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,356,2026-08-16T17:43:58.542446+00:00
+yaa ngi,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,356,2026-08-16T17:44:15.827517+00:00
+nak,nak,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,356,2026-08-16T17:56:17.878445+00:00
+ish,ish,INTJ,unknown,UNKNOWN,uncertain,reviewed,manual_occurrence,356,2026-08-16T17:56:29.645774+00:00
+thiamm,thiamm,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,357,2026-08-16T17:56:46.345935+00:00
+nga ma,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,357,2026-08-16T17:57:11.314628+00:00
+naa ko,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,363,2026-08-16T17:57:27.483062+00:00
+maa,maa,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,364,2026-08-16T17:58:06.902265+00:00
+déggul,déggul,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,364,2026-08-16T17:58:19.618692+00:00
+ko fi,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,365,2026-08-16T17:58:36.218786+00:00
+mu may,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,365,2026-08-16T17:59:12.687720+00:00
+mettital,mettital,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,365,2026-08-16T17:59:41.344946+00:00
+xamul,xamul,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,368,2026-08-16T17:59:59.762881+00:00
+boppam,boppam,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,368,2026-08-16T18:00:31.087902+00:00
+lu tax,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,369,2026-08-16T18:00:52.489060+00:00
+xalé yu,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,369,2026-08-16T18:01:10.776838+00:00
+neexuleen,neexuleen,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,369,2026-08-16T18:01:45.932683+00:00
+da leen,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,369,2026-08-16T18:01:59.771399+00:00
+metti na,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,370,2026-08-16T18:02:35.472994+00:00
+xeetu,xeetu,NOUN,wo,UNKNOWN,no,reviewed,manual_occurrence,373,2026-08-16T18:05:03.476318+00:00
+séyam,séyam,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,373,2026-08-16T18:05:18.686116+00:00
+lan la,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,373,2026-08-16T18:05:27.951093+00:00
+bàmmeelu,bàmmeelu,NOUN,wo,UNKNOWN,no,reviewed,manual_occurrence,377,2026-08-16T18:06:17.391794+00:00
+di naa ko,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,379,2026-08-16T18:08:52.048539+00:00
+yalna,yalna,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,380,2026-08-16T18:10:13.302274+00:00
+soof na,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,382,2026-08-16T18:11:41.343801+00:00
+yaayam,yaayam,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,382,2026-08-16T18:13:53.345714+00:00
+sonnee,sonnee,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,382,2026-08-16T18:23:43.868501+00:00
+bàyyi ko fi,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,382,2026-08-16T18:29:23.938547+00:00
+jabaram,jabaram,NOUN,wo,UNKNOWN,no,reviewed,manual_occurrence,382,2026-08-16T18:29:51.605523+00:00
+mohamed,mohamed,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,383,2026-08-16T18:30:04.248660+00:00
+psl,psl,UNKNOWN,unknown,UNKNOWN,uncertain,uncertain,manual_occurrence,383,2026-08-16T18:30:17.027053+00:00
+moo ngi,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,384,2026-08-16T18:30:37.805576+00:00
+yaayu,yaayu,NOUN,wo,UNKNOWN,no,reviewed,manual_occurrence,384,2026-08-16T18:31:27.456466+00:00
+moo ngi,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,384,2026-08-16T18:31:32.944054+00:00
+wuti,wuti,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,384,2026-08-16T18:34:10.067192+00:00
+jonge,jonge,ADJ,wo,UNKNOWN,no,reviewed,manual_occurrence,390,2026-08-16T18:35:07.705306+00:00
+yalla,yalla,NOUN,wo,OTHER,yes,reviewed,manual_occurrence,391,2026-08-16T18:35:48.928746+00:00
+na leen,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,391,2026-08-16T18:36:00.620220+00:00
+aljanna,aljanna,NOUN,wo,UNKNOWN,no,reviewed,manual_occurrence,391,2026-08-16T18:37:06.738514+00:00
+omou,omou,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,393,2026-08-16T18:37:13.833498+00:00
+ku mu,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,393,2026-08-16T18:37:37.880001+00:00
+rek,rek,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,393,2026-08-16T18:37:55.957376+00:00
+laalal,laalal,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,393,2026-08-16T18:38:08.425714+00:00
+j'aime,j'aime,UNKNOWN,fr,UNKNOWN,yes,reviewed,manual_occurrence,393,2026-08-16T18:38:19.900304+00:00
+oumi,oumi,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,394,2026-08-16T18:38:28.345628+00:00
+fialika,fialika,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,394,2026-08-16T18:38:31.965265+00:00
+waroon,waroon,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,394,2026-08-16T18:38:52.431894+00:00
+tidian,tidian,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,395,2026-08-16T18:41:57.320075+00:00
+lu ko,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,395,2026-08-16T18:42:26.327044+00:00
+ba muy,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,395,2026-08-16T18:43:07.132532+00:00
+lañ,lañ,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,396,2026-08-16T18:46:59.673553+00:00
+koy,koy,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,396,2026-08-16T18:47:07.510630+00:00
+moo tax,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,398,2026-08-16T18:53:27.442772+00:00
+dootu ma,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,398,2026-08-16T18:54:51.183157+00:00
+maa,maa,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,400,2026-08-16T18:55:44.891868+00:00
+woowe,woowe,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,400,2026-08-16T18:57:53.887293+00:00
+marém,marém,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,402,2026-08-16T18:57:58.439884+00:00
+dialy,dialy,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,402,2026-08-16T18:58:07.195290+00:00
+mdr,mdr,UNKNOWN,unknown,UNKNOWN,uncertain,uncertain,manual_occurrence,403,2026-08-16T19:08:07.973482+00:00
+bu ma la,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,409,2026-08-16T19:16:03.377295+00:00
+doo too ko,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,409,2026-08-16T19:18:34.345607+00:00
+defati,defati,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,409,2026-08-16T19:19:11.024808+00:00
+layam,layam,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,409,2026-08-16T19:19:45.093096+00:00
+layami,layami,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,409,2026-08-16T19:20:45.143280+00:00
+na ma,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,424,2026-08-16T19:21:38.918288+00:00
+bàyyil,bàyyil,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,424,2026-08-23T12:18:26.517957+00:00
+xale,xale,NOUN,wo,UNKNOWN,no,reviewed,manual_occurrence,424,2026-08-23T12:20:15.186487+00:00
+tamit,tamit,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,424,2026-08-23T12:22:24.573771+00:00
+séyu,séyu,NOUN,wo,UNKNOWN,no,reviewed,manual_occurrence,424,2026-08-23T12:24:55.289800+00:00
+tamit,tamit,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,424,2026-08-23T12:25:11.722778+00:00
+c'est,c'est,UNKNOWN,fr,UNKNOWN,yes,reviewed,manual_occurrence,424,2026-08-23T12:25:23.493618+00:00
+inaf,inaf,UNKNOWN,unknown,UNKNOWN,uncertain,uncertain,manual_occurrence,437,2026-08-23T12:29:22.285994+00:00
+reesal ko,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,437,2026-08-23T12:44:14.129765+00:00
+mii ko,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,437,2026-08-23T12:44:43.399618+00:00
+bu ko,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,437,2026-08-23T12:45:14.051146+00:00
+reesalul,reesalul,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,437,2026-08-23T12:45:44.943158+00:00
+ku koy,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,437,2026-08-23T12:45:52.408836+00:00
+nn,nn,UNKNOWN,fr,UNKNOWN,uncertain,uncertain,manual_occurrence,452,2026-08-23T12:46:26.966500+00:00
+rek,rek,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,453,2026-08-23T12:52:31.490984+00:00
+ouma,ouma,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,455,2026-08-23T12:55:48.703588+00:00
+da koo,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,455,2026-08-23T12:55:59.868016+00:00
+mu may,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,455,2026-08-23T12:56:14.775620+00:00
+nee na,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,457,2026-08-23T12:56:35.533215+00:00
+ma ngi,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,458,2026-08-23T12:57:43.797769+00:00
+wuyul,wuyul,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,462,2026-08-23T12:58:03.448759+00:00
+paa bi,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,462,2026-08-23T12:58:13.266661+00:00
+ne na,,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,462,2026-08-23T12:59:01.360357+00:00
+xaaral,xaaral,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,462,2026-08-23T12:59:14.788645+00:00
+mëna,mëna,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,472,2026-08-23T13:10:30.419853+00:00
+neexul,neexul,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,474,2026-08-23T13:11:04.122377+00:00
+amdy,amdy,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,3534,2026-08-23T13:12:49.011371+00:00
+jéemo,jéemo,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,3534,2026-08-23T13:13:21.950133+00:00
+clando,clando,UNKNOWN,fr,UNKNOWN,uncertain,uncertain,manual_occurrence,3541,2026-08-23T13:13:43.091178+00:00
+tamit,tamit,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,3541,2026-08-23T13:13:55.381455+00:00
+laay,laay,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,3543,2026-08-23T13:14:26.793346+00:00
+ñuus,ñuus,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,3543,2026-08-23T13:14:44.059217+00:00
+ibnou,ibnou,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,3543,2026-08-23T13:16:32.024101+00:00
+leyla,leyla,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,3561,2026-08-23T13:17:09.643663+00:00
+ëmbul,ëmbul,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,3561,2026-08-23T13:17:27.133837+00:00
+wotom,wotom,NOUN,wo,UNKNOWN,no,reviewed,manual_occurrence,3565,2026-08-23T13:18:14.476337+00:00
+papeu,papeu,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,3566,2026-08-23T13:20:37.455976+00:00
+ibrahim,ibrahim,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,3569,2026-08-23T13:21:49.572439+00:00
+bilay,bilay,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,3570,2026-08-23T13:24:37.607193+00:00
+ngaka,ngaka,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,3576,2026-08-23T13:27:49.699578+00:00
+ans,ans,NOUN,fr,UNKNOWN,yes,reviewed,manual_occurrence,3576,2026-08-24T17:20:23.901124+00:00
+ngay,ngay,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,3576,2026-08-24T17:21:40.156886+00:00
+feccal,feccal,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,3576,2026-08-24T17:22:16.337365+00:00
+dip,dip,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,3576,2026-08-24T17:22:31.632866+00:00
+butitu,butitu,NOUN,wo,UNKNOWN,no,reviewed,manual_occurrence,3581,2026-08-24T17:24:36.605420+00:00
+nabou,nabou,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,3581,2026-08-24T17:25:21.145386+00:00
+alhamdoulilah,alhamdoulilah,UNKNOWN,wo,UNKNOWN,yes,reviewed,manual_occurrence,3587,2026-08-24T17:27:13.643725+00:00
+kakir,kakir,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,3592,2026-08-24T17:28:14.760788+00:00
+ñuusul,ñuusul,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,3593,2026-08-24T17:28:41.024558+00:00
+nekkul,nekkul,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,5877,2026-08-24T17:33:35.205406+00:00
+jaral,jaral,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,5897,2026-08-24T17:36:03.863345+00:00
+rek,rek,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,5901,2026-08-24T17:39:03.657854+00:00
+chiekh,chiekh,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,5909,2026-08-24T17:41:27.860117+00:00
+tidaiane,tidaiane,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,5909,2026-08-24T17:41:32.974796+00:00
+aicha,aicha,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,5909,2026-08-24T17:41:55.444722+00:00
+salimate,salimate,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,5911,2026-08-24T17:47:29.470236+00:00
+palestine,palestine,PROPN,unknown,LOCATION,yes,reviewed,manual_occurrence,5917,2026-08-24T17:48:47.886902+00:00
+ohh,ohh,INTJ,fr,UNKNOWN,yes,reviewed,manual_occurrence,5920,2026-08-24T17:49:46.260333+00:00
+machalla,machalla,INTJ,wo,UNKNOWN,yes,reviewed,manual_occurrence,5920,2026-08-24T17:52:05.101745+00:00
+touba,touba,PROPN,unknown,LOCATION,yes,reviewed,manual_occurrence,5926,2026-08-24T17:52:47.634377+00:00
+xelcom,xelcom,PROPN,unknown,LOCATION,yes,reviewed,manual_occurrence,5926,2026-08-24T17:52:56.741266+00:00
+xamagul,xamagul,VERB,wo,UNKNOWN,no,reviewed,manual_occurrence,5931,2026-08-24T17:55:17.510938+00:00
+yayam,yayam,NOUN,wo,UNKNOWN,no,reviewed,manual_occurrence,5933,2026-08-24T18:05:16.803804+00:00
+gueye,gueye,PROPN,unknown,PERSON,yes,reviewed,manual_occurrence,5934,2026-08-24T18:05:22.093923+00:00
+rek,rek,UNKNOWN,wo,UNKNOWN,no,reviewed,manual_occurrence,265,2026-08-24T18:51:32.170970+00:00

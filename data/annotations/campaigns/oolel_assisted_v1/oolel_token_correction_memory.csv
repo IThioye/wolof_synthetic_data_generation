@@ -1,0 +1,188 @@
+saved_utc,source_index,token_index,observed_token,corrected_text,sentence_context,confirmation_source
+2026-10-05T13:04:00+00:00,10071,0,non,non,non ma oumy dinama rayy néna ibnou ma diwalla café si bourou bi,restored_input
+2026-10-05T13:04:00+00:00,10071,1,ma,ma,non ma oumy dinama rayy néna ibnou ma diwalla café si bourou bi,restored_input
+2026-10-05T13:04:00+00:00,10071,2,oumy,oumy,non ma oumy dinama rayy néna ibnou ma diwalla café si bourou bi,restored_input
+2026-10-05T13:04:00+00:00,10071,4,rayy,rey,non ma oumy dinama rayy néna ibnou ma diwalla café si bourou bi,manual
+2026-10-05T13:04:00+00:00,10071,5,néna,nee na,non ma oumy dinama rayy néna ibnou ma diwalla café si bourou bi,manual
+2026-10-05T13:04:00+00:00,10071,6,ibnou,ibnou,non ma oumy dinama rayy néna ibnou ma diwalla café si bourou bi,restored_input
+2026-10-05T13:04:00+00:00,10071,8,diwalla,diwal la,non ma oumy dinama rayy néna ibnou ma diwalla café si bourou bi,manual
+2026-10-05T13:04:00+00:00,10071,11,bourou,mburu,non ma oumy dinama rayy néna ibnou ma diwalla café si bourou bi,lookup_candidate
+2026-10-05T13:04:00+00:00,3426,3,yabate,yabaate,sobb reek akk yabate dama hamoul ban interé lako amal,manual
+2026-10-05T13:04:00+00:00,3426,7,interé,intérêt,sobb reek akk yabate dama hamoul ban interé lako amal,manual
+2026-10-05T13:04:00+00:00,3606,1,mane,man,kon mane aussi dagne ma liguey mo takh ma gate,manual
+2026-10-05T13:04:00+00:00,10072,1,dialika,dialika,wa dialika fond de teint bi massewoul,restored_input
+2026-10-05T13:04:00+00:00,10072,6,massewoul,maasewul,wa dialika fond de teint bi massewoul,manual
+2026-10-05T13:04:00+00:00,3427,0,amiiiine,amiin,amiiiine way ki day dague khol mais bou akh djiguén topé dina kham,manual
+2026-10-05T13:04:00+00:00,3427,8,djiguén,àq jigéen,amiiiine way ki day dague khol mais bou akh djiguén topé dina kham,manual
+2026-10-05T13:04:00+00:00,3427,9,topé,toppe,amiiiine way ki day dague khol mais bou akh djiguén topé dina kham,manual
+2026-10-05T13:04:00+00:00,5947,2,inna,inna,kon ki inna mo takh mou def li,restored_input
+2026-10-05T13:04:00+00:00,3428,1,fassé,fase,gawa fassé nioun djiguén nioydon les perdantes,lookup_candidate
+2026-10-05T13:23:01+00:00,3608,1,têye,tey,ah têye bousso elle est mature lanla j'aime pour halatou bousson,manual
+2026-10-05T13:23:01+00:00,3608,2,bousso,bousso,ah têye bousso elle est mature lanla j'aime pour halatou bousson,restored_input
+2026-10-05T13:23:01+00:00,3608,6,lanla,lan la,ah têye bousso elle est mature lanla j'aime pour halatou bousson,manual
+2026-10-05T13:23:01+00:00,3608,10,bousson,bousson,ah têye bousso elle est mature lanla j'aime pour halatou bousson,restored_input
+2026-10-05T13:23:01+00:00,5948,3,bonne,bon dëg,ma oumy ya bonne deuk kou dakor lalal,manual
+2026-10-05T13:23:01+00:00,5948,4,deuk,ku,ma oumy ya bonne deuk kou dakor lalal,lookup_candidate
+2026-10-05T13:23:01+00:00,5948,7,lalal,laalal,ma oumy ya bonne deuk kou dakor lalal,manual
+2026-10-05T13:23:01+00:00,10074,0,khady,khady,khady thiam boul taķalé yaye ak dome fatél lifi khéwone mo gueune,restored_input
+2026-10-05T13:23:01+00:00,10074,3,taķalé,taqale,khady thiam boul taķalé yaye ak dome fatél lifi khéwone mo gueune,lookup_candidate
+2026-10-05T13:23:01+00:00,10074,7,fatél,fattel,khady thiam boul taķalé yaye ak dome fatél lifi khéwone mo gueune,manual
+2026-10-05T13:23:01+00:00,10074,9,khéwone,xewoon,khady thiam boul taķalé yaye ak dome fatél lifi khéwone mo gueune,manual
+2026-10-05T13:23:01+00:00,3430,2,marém,marém,ma chérie marém kaye dou nitou dara dafa yésseu ish,restored_input
+2026-10-05T13:23:01+00:00,3430,3,kaye,kay,ma chérie marém kaye dou nitou dara dafa yésseu ish,manual
+2026-10-05T13:23:01+00:00,10075,0,sokhna,sokhna,sokhna dialika dafa nëw senegal pour ligeuye mais ani ligeuye bii,restored_input
+2026-10-05T13:23:01+00:00,10075,5,pour,pour,sokhna dialika dafa nëw senegal pour ligeuye mais ani ligeuye bii,restored_input
+2026-10-05T13:23:01+00:00,3431,5,werrr,weer,​​ mome key yalla nako yalla werrr top cas djiambour yi tee mome mou nek cas bou mag,lookup_candidate
+2026-10-05T13:23:01+00:00,3431,7,cas,cas,​​ mome key yalla nako yalla werrr top cas djiambour yi tee mome mou nek cas bou mag,restored_input
+2026-10-05T13:23:01+00:00,3431,8,djiambour,jaambur,​​ mome key yalla nako yalla werrr top cas djiambour yi tee mome mou nek cas bou mag,lookup_candidate
+2026-10-05T13:23:01+00:00,3431,14,cas,cas,​​ mome key yalla nako yalla werrr top cas djiambour yi tee mome mou nek cas bou mag,restored_input
+2026-10-05T13:23:01+00:00,3610,0,khalil,khalil,khalil nitou internet bou bonn gua baho ku bonn gua,restored_input
+2026-10-05T13:23:01+00:00,3610,4,bonn,bon nga,khalil nitou internet bou bonn gua baho ku bonn gua,lookup_candidate
+2026-10-05T13:23:01+00:00,3610,8,bonn,bon,khalil nitou internet bou bonn gua baho ku bonn gua,lookup_candidate
+2026-10-05T13:23:01+00:00,5950,1,himnou,himnou,oh himnou thiam waxna deug,restored_input
+2026-10-05T13:23:01+00:00,5950,2,thiam,thiam,oh himnou thiam waxna deug,restored_input
+2026-10-05T13:30:21+00:00,10077,3,diweula,diwal,ibn thiam ma diweula sa mourou bi café wala,manual
+2026-10-05T13:30:21+00:00,10077,5,mourou,mburu,ibn thiam ma diweula sa mourou bi café wala,lookup_candidate
+2026-10-05T13:30:21+00:00,10077,7,café,café,ibn thiam ma diweula sa mourou bi café wala,restored_input
+2026-10-05T13:30:21+00:00,3433,3,cas,cas,vraiment di top cas diabour yi fatte bosaam,memory_confirmed
+2026-10-05T13:30:21+00:00,3433,4,diabour,jaambur,vraiment di top cas diabour yi fatte bosaam,manual
+2026-10-05T13:30:21+00:00,3433,7,bosaam,bosam,vraiment di top cas diabour yi fatte bosaam,manual
+2026-10-05T13:30:21+00:00,3433,6,fatte,fàtte,vraiment di top cas diabour yi fatte bosaam,lookup_candidate
+2026-10-05T13:30:21+00:00,10079,0,serigne,serigne,serigne babacar sy yalla na yalla yokou léram,restored_input
+2026-10-05T13:30:21+00:00,10079,6,yokou,yokk,serigne babacar sy yalla na yalla yokou léram,lookup_candidate
+2026-10-05T13:30:21+00:00,10079,7,léram,leeram,serigne babacar sy yalla na yalla yokou léram,manual
+2026-10-05T13:30:21+00:00,3434,1,segne,sañ,nga segne ko wakh mom kay,manual
+2026-10-05T13:30:21+00:00,10080,3,nak,nak,wakhe na dengue nak,restored_input
+2026-10-05T13:30:21+00:00,3435,0,maréme,maréme,maréme diepi nala,restored_input
+2026-10-05T13:36:48+00:00,3615,1,way,woy,kou way li paroles yi amna solo dh,manual
+2026-10-05T13:36:49+00:00,5953,2,nabou,nabou,wouyy yaye nabou,restored_input
+2026-10-05T13:36:49+00:00,10081,3,séye,séy,si deug féke séye rk moko taha djouk,lookup_candidate
+2026-10-05T13:36:49+00:00,10081,7,djouk,jug,si deug féke séye rk moko taha djouk,lookup_candidate
+2026-10-05T13:36:49+00:00,3616,0,kone,kon,kone salimata daw na ni,lookup_candidate
+2026-10-05T13:36:49+00:00,5954,4,amouniou,amu ñu,famille probleme wagni khanaa amouniou ay dekeudo,manual
+2026-10-05T13:36:49+00:00,5954,6,dekeudo,dëkkandoo,famille probleme wagni khanaa amouniou ay dekeudo,manual
+2026-10-05T13:36:49+00:00,5955,0,nabou,nabou,nabou kay dafa nékh rk,restored_input
+2026-10-05T16:14:06+00:00,10083,9,gnewé,ñëwe,mom bim nékkoul sénégal dadone liguéy di mais bim gnewé sénégal nga wara khamni liguéy andi wouko sey moko andi,manual
+2026-10-05T16:14:06+00:00,10083,19,andi,indi,mom bim nékkoul sénégal dadone liguéy di mais bim gnewé sénégal nga wara khamni liguéy andi wouko sey moko andi,manual
+2026-10-05T16:14:06+00:00,3438,0,serigne,serigne,serigne ndiaye yemal ha wa baxna sumala kheuté dinga yem,memory_confirmed
+2026-10-05T16:14:06+00:00,3438,5,baxna,baax na,serigne ndiaye yemal ha wa baxna sumala kheuté dinga yem,manual
+2026-10-05T16:14:06+00:00,3438,6,sumala,su ma,serigne ndiaye yemal ha wa baxna sumala kheuté dinga yem,manual
+2026-10-05T16:14:06+00:00,3438,7,kheuté,la xëte,serigne ndiaye yemal ha wa baxna sumala kheuté dinga yem,manual
+2026-10-05T16:14:06+00:00,3618,0,banekhou,bànneexu,banekhou bakir lay khar,lookup_candidate
+2026-10-05T16:14:06+00:00,5957,2,soukou,sukk,bakir dafa soukou ni,lookup_candidate
+2026-10-05T16:14:06+00:00,5958,0,bly,billaay,bly bakir mon sonal sadikh rk,manual
+2026-10-05T16:14:06+00:00,5958,2,mon,moo,bly bakir mon sonal sadikh rk,manual
+2026-10-05T16:14:06+00:00,10085,0,moma,moo ma,moma diakhal nékk cii keur gui rék dii khoulé nitt daay déff dara surtout nakk fii diamono tolou,manual
+2026-10-05T16:14:06+00:00,10085,8,khoulé,di xulle,moma diakhal nékk cii keur gui rék dii khoulé nitt daay déff dara surtout nakk fii diamono tolou,manual
+2026-10-05T16:14:06+00:00,10085,10,daay,day,moma diakhal nékk cii keur gui rék dii khoulé nitt daay déff dara surtout nakk fii diamono tolou,manual
+2026-10-05T16:14:06+00:00,3440,1,katou,katu,lire katou commentaire yi nouyou naléne,manual
+2026-10-05T16:14:06+00:00,3440,2,commentaire,commentaire,lire katou commentaire yi nouyou naléne,restored_input
+2026-10-07T11:57:39+00:00,3441,0,bass,bass,bass soof nga ishhh,restored_input
+2026-10-07T11:57:39+00:00,3621,2,niaffal,ñafal,kou beugue ibounou niaffal j'aime,manual
+2026-10-07T11:57:39+00:00,5960,0,th,te,th pourtant bakir mi ngi don responsable dh,manual
+2026-10-07T11:57:39+00:00,5960,7,dh,de,th pourtant bakir mi ngi don responsable dh,manual
+2026-10-07T11:57:39+00:00,10087,2,lale,lal,ci kaw lale bi lay liguey,manual
+2026-10-07T12:10:21+00:00,10088,1,morodi,morodi,wa morodi fatenagnouko me gnou fatewougnou,manual
+2026-10-07T12:10:21+00:00,10088,3,me,ko mais,wa morodi fatenagnouko me gnou fatewougnou,manual
+2026-10-07T12:10:21+00:00,10088,4,gnou fatewougnou,ñun fàtte wu ñu,wa morodi fatenagnouko me gnou fatewougnou,manual
+2026-10-07T12:10:21+00:00,10089,0,da,da,da moudie guiss weurseuk,restored_input
+2026-10-07T12:10:21+00:00,10089,3,weurseuk,wërsëg,da moudie guiss weurseuk,lookup_candidate
+2026-10-07T12:10:21+00:00,5965,2,bayè,bàyyee,djalika bou bayè têtard ma bayi sètane têtard,manual
+2026-10-07T12:10:21+00:00,5965,5,bayi,bàyyi,djalika bou bayè têtard ma bayi sètane têtard,manual
+2026-10-07T12:10:21+00:00,5965,3,têtard,têtard,djalika bou bayè têtard ma bayi sètane têtard,restored_input
+2026-10-07T12:10:21+00:00,5965,6,sètane,seetaan,djalika bou bayè têtard ma bayi sètane têtard,manual
+2026-10-07T12:10:21+00:00,5965,7,têtard,têtard,djalika bou bayè têtard ma bayi sètane têtard,restored_input
+2026-10-07T12:10:21+00:00,10090,0,mor,moo,mor ma jaxal maan,manual
+2026-10-07T12:10:21+00:00,10090,2,jaxal,jaaxal,mor ma jaxal maan,manual
+2026-10-07T12:18:05+00:00,3625,3,amna,am na,ex président kay amna nak,manual
+2026-10-07T12:18:05+00:00,10091,4,beu,ba dee,liguey bi xamna seuy beu déh leu,manual
+2026-10-07T12:18:05+00:00,10091,5,déh leu,la,liguey bi xamna seuy beu déh leu,manual
+2026-10-07T12:18:05+00:00,10091,2,xamna,xam na,liguey bi xamna seuy beu déh leu,manual
+2026-10-07T12:18:05+00:00,10091,3,seuy,séy,liguey bi xamna seuy beu déh leu,manual
+2026-10-07T12:18:05+00:00,3448,0,fay,fey,fay nagn laaa,manual
+2026-10-07T12:18:05+00:00,10093,0,legui,léegi,legui samedi lay daw khana,manual
+2026-10-07T12:18:05+00:00,3449,2,comencer,commencer,vraiment bass comencer nama soof dafa bari loumouy kaasss,lookup_candidate
+2026-10-07T12:18:05+00:00,3449,3,nama,na ma,vraiment bass comencer nama soof dafa bari loumouy kaasss,manual
+2026-10-07T12:18:05+00:00,3449,7,loumouy,lu muy,vraiment bass comencer nama soof dafa bari loumouy kaasss,manual
+2026-10-07T12:18:05+00:00,3627,4,mon,moo,def lou bakh rek mon am solo,memory_confirmed
+2026-10-12T12:07:39+00:00,10096,0,té,te,té mama oumy café rek nga wara diwal ibnou si pain bi def lou bakh rek mo woor,manual
+2026-10-12T12:07:39+00:00,10096,7,diwal,diwal,té mama oumy café rek nga wara diwal ibnou si pain bi def lou bakh rek mo woor,restored_input
+2026-10-12T12:07:39+00:00,3450,0,diama,diama,diama sagua na,restored_input
+2026-10-12T12:07:39+00:00,3450,1,sagua,saaga,diama sagua na,lookup_candidate
+2026-10-12T12:07:39+00:00,3450,2,na,na,diama sagua na,restored_input
+2026-10-12T12:07:39+00:00,5969,34,hasse,xas,un grand hommage à tous les mamans qui ne sont plus que dieu les accueille au paradis mais toutes mes félicitations à dialika bou niarel yeup melone ni mom di na bakh té ken dou hasse ben niarel pauvre bakir li ko kassé deff niaw na mais yeureum na ibnou,manual
+2026-10-12T12:07:39+00:00,5969,35,ben,benn,un grand hommage à tous les mamans qui ne sont plus que dieu les accueille au paradis mais toutes mes félicitations à dialika bou niarel yeup melone ni mom di na bakh té ken dou hasse ben niarel pauvre bakir li ko kassé deff niaw na mais yeureum na ibnou,manual
+2026-10-12T12:07:39+00:00,5969,41,kassé,kassé,un grand hommage à tous les mamans qui ne sont plus que dieu les accueille au paradis mais toutes mes félicitations à dialika bou niarel yeup melone ni mom di na bakh té ken dou hasse ben niarel pauvre bakir li ko kassé deff niaw na mais yeureum na ibnou,restored_input
+2026-10-12T12:07:39+00:00,5969,43,niaw,ñaaw,un grand hommage à tous les mamans qui ne sont plus que dieu les accueille au paradis mais toutes mes félicitations à dialika bou niarel yeup melone ni mom di na bakh té ken dou hasse ben niarel pauvre bakir li ko kassé deff niaw na mais yeureum na ibnou,manual
+2026-10-12T12:07:39+00:00,5969,46,yeureum,yërëm,un grand hommage à tous les mamans qui ne sont plus que dieu les accueille au paradis mais toutes mes félicitations à dialika bou niarel yeup melone ni mom di na bakh té ken dou hasse ben niarel pauvre bakir li ko kassé deff niaw na mais yeureum na ibnou,lookup_candidate
+2026-10-12T12:07:39+00:00,5969,48,ibnou,ibnou,un grand hommage à tous les mamans qui ne sont plus que dieu les accueille au paradis mais toutes mes félicitations à dialika bou niarel yeup melone ni mom di na bakh té ken dou hasse ben niarel pauvre bakir li ko kassé deff niaw na mais yeureum na ibnou,memory_confirmed
+2026-10-12T12:07:39+00:00,10100,3,satane,seetaan,70 série lay satane chaque jour mo takhe ma goudé,manual
+2026-10-12T12:07:39+00:00,10100,6,mo,moo,70 série lay satane chaque jour mo takhe ma goudé,manual
+2026-10-12T12:07:39+00:00,10100,9,goudé,gudde,70 série lay satane chaque jour mo takhe ma goudé,manual
+2026-10-12T12:07:39+00:00,3451,0,asmao,asmao,asmao nak dadié ngua ak ko khamni mola guena khérédiama saga na dafa sone bass rekk la diépi depuis jour bimou dawé,restored_input
+2026-10-12T12:07:39+00:00,3451,1,nak,nak,asmao nak dadié ngua ak ko khamni mola guena khérédiama saga na dafa sone bass rekk la diépi depuis jour bimou dawé,memory_confirmed
+2026-10-12T12:07:39+00:00,3451,2,dadié,daje,asmao nak dadié ngua ak ko khamni mola guena khérédiama saga na dafa sone bass rekk la diépi depuis jour bimou dawé,manual
+2026-10-12T12:07:39+00:00,3451,7,mola,moo la,asmao nak dadié ngua ak ko khamni mola guena khérédiama saga na dafa sone bass rekk la diépi depuis jour bimou dawé,manual
+2026-10-12T12:07:39+00:00,3451,9,khérédiama,xeere diama,asmao nak dadié ngua ak ko khamni mola guena khérédiama saga na dafa sone bass rekk la diépi depuis jour bimou dawé,manual
+2026-10-12T12:07:39+00:00,3451,10,saga,saaga,asmao nak dadié ngua ak ko khamni mola guena khérédiama saga na dafa sone bass rekk la diépi depuis jour bimou dawé,manual
+2026-10-12T12:07:39+00:00,3451,14,bass,bass,asmao nak dadié ngua ak ko khamni mola guena khérédiama saga na dafa sone bass rekk la diépi depuis jour bimou dawé,memory_confirmed
+2026-10-12T12:07:39+00:00,3451,17,diépi,jéppi,asmao nak dadié ngua ak ko khamni mola guena khérédiama saga na dafa sone bass rekk la diépi depuis jour bimou dawé,manual
+2026-10-12T12:07:39+00:00,3451,20,bimou,bi mu,asmao nak dadié ngua ak ko khamni mola guena khérédiama saga na dafa sone bass rekk la diépi depuis jour bimou dawé,manual
+2026-10-12T12:07:39+00:00,3451,21,dawé,dawe,asmao nak dadié ngua ak ko khamni mola guena khérédiama saga na dafa sone bass rekk la diépi depuis jour bimou dawé,manual
+2026-10-12T12:07:39+00:00,5970,2,rayy,rey,bakiry dinama rayy,memory_confirmed
+2026-10-12T12:07:39+00:00,10101,0,yena,yeena,yena gaw kay,lookup_candidate
+2026-10-12T12:07:39+00:00,10101,1,gaw,gaaw,yena gaw kay,manual
+2026-10-12T12:07:39+00:00,3452,7,maréme,maréme,yalla naniou yalla mousseul si djiguéne bou melni maréme ak goor bou melni serigne ndiaye,memory_confirmed
+2026-10-12T12:07:39+00:00,3452,12,serigne,serigne,yalla naniou yalla mousseul si djiguéne bou melni maréme ak goor bou melni serigne ndiaye,memory_confirmed
+2026-10-12T12:07:39+00:00,3452,3,mousseul,musal ci,yalla naniou yalla mousseul si djiguéne bou melni maréme ak goor bou melni serigne ndiaye,manual
+2026-10-12T12:07:39+00:00,3452,13,ndiaye,ndiaye,yalla naniou yalla mousseul si djiguéne bou melni maréme ak goor bou melni serigne ndiaye,restored_input
+2026-10-12T13:15:26+00:00,3630,7,ka,la,mais yéne bande annonce bi vitamine kasé ka,manual
+2026-10-12T13:15:26+00:00,3630,6,kasé,kese,mais yéne bande annonce bi vitamine kasé ka,manual
+2026-10-12T13:15:26+00:00,5971,0,nabou,nabou,nabou gueye ak bakyr thiam beugnalen,memory_confirmed
+2026-10-12T13:15:26+00:00,5971,4,thiam,thiam bëgg,nabou gueye ak bakyr thiam beugnalen,kept_oolel
+2026-10-12T13:15:26+00:00,5971,1,gueye,gueye,nabou gueye ak bakyr thiam beugnalen,restored_input
+2026-10-12T13:15:26+00:00,10102,8,ibnou,ibnou,mé nguain yakarni kharitou pere ndiouga bi diouroul ibnou thiam,memory_confirmed
+2026-10-12T13:15:26+00:00,10102,1,nguain,ngeen,mé nguain yakarni kharitou pere ndiouga bi diouroul ibnou thiam,manual
+2026-10-12T13:15:26+00:00,10102,4,pere,père,mé nguain yakarni kharitou pere ndiouga bi diouroul ibnou thiam,manual
+2026-10-12T13:15:26+00:00,3453,2,fippouna,fippu na,lady diama fippouna nak,manual
+2026-10-12T13:15:26+00:00,3631,3,lehou,lehou,wa yén ana lehou,restored_input
+2026-10-12T13:15:26+00:00,5976,8,jaloul,jàllul,saison 2 bi mom jeem na basonou mais jaloul,manual
+2026-10-12T13:15:26+00:00,10103,0,neinako,nee na,neinako <<ibnou thiam ma diweul leu sa mbourou bi café>>da tite,manual
+2026-10-12T13:15:26+00:00,10103,4,diweul,diwal,neinako <<ibnou thiam ma diweul leu sa mbourou bi café>>da tite,manual
+2026-10-12T13:15:26+00:00,3454,0,bass,bass,bass naniou may diam way akh,memory_confirmed
+2026-10-12T13:15:26+00:00,3454,4,way,waay,bass naniou may diam way akh,kept_oolel
+2026-10-12T13:15:26+00:00,3454,1,naniou,na ñu,bass naniou may diam way akh,manual
+2026-10-12T13:15:26+00:00,3454,5,akh,ax,bass naniou may diam way akh,lookup_candidate
+2026-10-12T13:36:09+00:00,3633,11,pour,pour,bakir nena ko mann ngay ligueye ma touti mann ngay liguey pour ma gattt,memory_confirmed
+2026-10-12T13:36:09+00:00,3633,1,nena,nee na,bakir nena ko mann ngay ligueye ma touti mann ngay liguey pour ma gattt,manual
+2026-10-12T13:36:09+00:00,3633,13,gattt,gàtt,bakir nena ko mann ngay ligueye ma touti mann ngay liguey pour ma gattt,lookup_candidate
+2026-10-12T13:36:09+00:00,3456,8,lalal,laalal,kou donne khar bande annonce bi comme manne lalal j'aime,memory_confirmed
+2026-10-12T13:36:09+00:00,3456,6,comme,comme,kou donne khar bande annonce bi comme manne lalal j'aime,restored_input
+2026-10-12T13:36:09+00:00,3457,0,ladj lénema,laaj leen ma,ladj lénema kou djitou fii,manual
+2026-10-12T13:36:09+00:00,3457,2,djitou,jiitu,ladj lénema kou djitou fii,lookup_candidate
+2026-10-12T13:55:15+00:00,3636,1,dialika,dialika,bii dialika di discuter ak xalill son bi donn daw si souff koko wayy,memory_confirmed
+2026-10-12T13:55:15+00:00,3636,13,wayy,woy,bii dialika di discuter ak xalill son bi donn daw si souff koko wayy,manual
+2026-10-12T13:55:15+00:00,3636,12,koko,ku ko,bii dialika di discuter ak xalill son bi donn daw si souff koko wayy,manual
+2026-10-12T13:55:15+00:00,5981,5,deh,de,mais bakir mi nekh na deh ak soukeu bi nk sheuuu ken dou nabou,lookup_candidate
+2026-10-12T13:55:15+00:00,5981,7,soukeu,sukk,mais bakir mi nekh na deh ak soukeu bi nk sheuuu ken dou nabou,lookup_candidate
+2026-10-12T13:55:15+00:00,5981,9,nk sheuuu,nak séttétét,mais bakir mi nekh na deh ak soukeu bi nk sheuuu ken dou nabou,manual
+2026-10-12T13:55:15+00:00,5981,10,ken,kenn,mais bakir mi nekh na deh ak soukeu bi nk sheuuu ken dou nabou,manual
+2026-10-12T13:55:15+00:00,10111,0,kouko,ku ko,kouko dundul do kham douleur bi,manual
+2026-10-12T13:55:15+00:00,10111,4,douleur,douleur,kouko dundul do kham douleur bi,restored_input
+2026-10-12T13:55:15+00:00,3459,4,lalale,laalal,kou beug seydina mohamed lalale️️cœur,manual
+2026-10-12T13:55:15+00:00,3459,5,cœur,cœur,kou beug seydina mohamed lalale️️cœur,restored_input
+2026-10-12T14:09:02+00:00,3639,4,guisslala,gis laalal,kou guiss lii ma guisslala j'aime,manual
+2026-10-12T14:09:02+00:00,3639,5,j'aime,j'aime,kou guiss lii ma guisslala j'aime,restored_input
+2026-10-12T14:09:02+00:00,3462,6,laniou,la ñu,mé yayou diana mom ni rk laniou koy bayi,manual
+2026-10-12T14:09:02+00:00,3462,7,koy,kay,mé yayou diana mom ni rk laniou koy bayi,lookup_candidate
+2026-10-12T14:09:02+00:00,3640,2,sedna,sedd na,sama xol sedna ma omou,manual
+2026-10-12T14:09:02+00:00,3640,4,omou,omou,sama xol sedna ma omou,restored_input
+2026-10-12T14:09:02+00:00,5984,1,mo,moo,bakir mo thiatou bopam dh dagno sonou way <en tank pdg>thiatou ngua sa bop nak,memory_confirmed
+2026-10-12T14:09:02+00:00,5984,4,dh,de,bakir mo thiatou bopam dh dagno sonou way <en tank pdg>thiatou ngua sa bop nak,memory_confirmed
+2026-10-12T14:09:02+00:00,5984,2,thiatou,catu,bakir mo thiatou bopam dh dagno sonou way <en tank pdg>thiatou ngua sa bop nak,manual
+2026-10-12T14:09:02+00:00,5984,6,sonou,sonn,bakir mo thiatou bopam dh dagno sonou way <en tank pdg>thiatou ngua sa bop nak,lookup_candidate
+2026-10-12T14:09:02+00:00,5984,9,tank,tant que,bakir mo thiatou bopam dh dagno sonou way <en tank pdg>thiatou ngua sa bop nak,manual
+2026-10-12T14:09:02+00:00,5984,10,pdg,pdg,bakir mo thiatou bopam dh dagno sonou way <en tank pdg>thiatou ngua sa bop nak,restored_input
+2026-10-12T14:09:02+00:00,5984,11,thiatou,catu,bakir mo thiatou bopam dh dagno sonou way <en tank pdg>thiatou ngua sa bop nak,manual
+2026-10-12T14:09:02+00:00,3464,5,ma,leen ma,ooohhh kou nieuw ba def ndankbouléneu ma deugg,kept_oolel
+2026-10-12T14:09:02+00:00,3464,6,deugg,dëgg,ooohhh kou nieuw ba def ndankbouléneu ma deugg,lookup_candidate

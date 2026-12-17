@@ -1,0 +1,484 @@
+source_index,informal_token,formal_token,category,comment
+10063,nioune,Ñun,unresolved,nioune nieup kay
+10063,nieup,ñépp,unresolved,nioune nieup kay
+3421,yalla,Yàlla na,protected,yalla naniou yalla mouseul si goor bou mele ni serigne ndiaye
+3421,naniou,ñu,ambiguous_learned,yalla naniou yalla mouseul si goor bou mele ni serigne ndiaye
+3421,yalla,Yàlla,protected,yalla naniou yalla mouseul si goor bou mele ni serigne ndiaye
+3421,mouseul,musal,unresolved,yalla naniou yalla mouseul si goor bou mele ni serigne ndiaye
+3421,si,ci,ambiguous_exact,yalla naniou yalla mouseul si goor bou mele ni serigne ndiaye
+3421,goor,góor,wolof_formal,yalla naniou yalla mouseul si goor bou mele ni serigne ndiaye
+3421,bou,bu,french_exact,yalla naniou yalla mouseul si goor bou mele ni serigne ndiaye
+3421,mele,mel,unresolved,yalla naniou yalla mouseul si goor bou mele ni serigne ndiaye
+5940,thiam,Thiam,protected,khady thiam eumbeu na
+5940,eumbeu,ëmb,unresolved,khady thiam eumbeu na
+10064,man,Man,ambiguous_exact,man dehh daff may khatal si séri bi
+10064,dehh,de,unresolved,man dehh daff may khatal si séri bi
+10064,daff,daf,unresolved,man dehh daff may khatal si séri bi
+10064,khatal,xatal,informal_wolof,man dehh daff may khatal si séri bi
+10064,si,ci,ambiguous_exact,man dehh daff may khatal si séri bi
+10064,séri,série,unresolved,man dehh daff may khatal si séri bi
+3422,wa,Wa,learned_correction,wa mareme nit la ?
+3422,mareme,Mareme,protected,wa mareme nit la ?
+3602,dialika,Dialika,protected,sokhna dialika kou niak faida la ... vraiment khlil noboula.
+3602,kou,ku,learned_correction,sokhna dialika kou niak faida la ... vraiment khlil noboula.
+3602,niak,ñàkk,french_exact,sokhna dialika kou niak faida la ... vraiment khlil noboula.
+3602,faida,fayda,unresolved,sokhna dialika kou niak faida la ... vraiment khlil noboula.
+3602,vraiment,Vraiment,french_exact,sokhna dialika kou niak faida la ... vraiment khlil noboula.
+3602,noboula,nobu la,unresolved,sokhna dialika kou niak faida la ... vraiment khlil noboula.
+10066,omar,Omar,protected,omar dou nitt
+10066,dou,du,learned_correction,omar dou nitt
+10066,nitt,nit,learned_correction,omar dou nitt
+3423,saga,saaga,french_exact,lady grande actrice saga na dee sokhna serigne dina saga dagua sone me aduna louniou mounoul regler rek amoul les hommes bayilen di guawa fasser yalla bougoul lolou les consequences st enorme
+3423,dee,de,wolof_formal,lady grande actrice saga na dee sokhna serigne dina saga dagua sone me aduna louniou mounoul regler rek amoul les hommes bayilen di guawa fasser yalla bougoul lolou les consequences st enorme
+3423,dina,di na saaga,ambiguous_exact,lady grande actrice saga na dee sokhna serigne dina saga dagua sone me aduna louniou mounoul regler rek amoul les hommes bayilen di guawa fasser yalla bougoul lolou les consequences st enorme
+3423,saga,da,french_exact,lady grande actrice saga na dee sokhna serigne dina saga dagua sone me aduna louniou mounoul regler rek amoul les hommes bayilen di guawa fasser yalla bougoul lolou les consequences st enorme
+3423,dagua,nga,unresolved,lady grande actrice saga na dee sokhna serigne dina saga dagua sone me aduna louniou mounoul regler rek amoul les hommes bayilen di guawa fasser yalla bougoul lolou les consequences st enorme
+3423,sone,sonn,unresolved,lady grande actrice saga na dee sokhna serigne dina saga dagua sone me aduna louniou mounoul regler rek amoul les hommes bayilen di guawa fasser yalla bougoul lolou les consequences st enorme
+3423,me,mais,french_exact,lady grande actrice saga na dee sokhna serigne dina saga dagua sone me aduna louniou mounoul regler rek amoul les hommes bayilen di guawa fasser yalla bougoul lolou les consequences st enorme
+3423,louniou,lu ñu,unresolved,lady grande actrice saga na dee sokhna serigne dina saga dagua sone me aduna louniou mounoul regler rek amoul les hommes bayilen di guawa fasser yalla bougoul lolou les consequences st enorme
+3423,mounoul,munul,unresolved,lady grande actrice saga na dee sokhna serigne dina saga dagua sone me aduna louniou mounoul regler rek amoul les hommes bayilen di guawa fasser yalla bougoul lolou les consequences st enorme
+3423,regler,réglé,unresolved,lady grande actrice saga na dee sokhna serigne dina saga dagua sone me aduna louniou mounoul regler rek amoul les hommes bayilen di guawa fasser yalla bougoul lolou les consequences st enorme
+3423,rek,rekk,unresolved,lady grande actrice saga na dee sokhna serigne dina saga dagua sone me aduna louniou mounoul regler rek amoul les hommes bayilen di guawa fasser yalla bougoul lolou les consequences st enorme
+3423,amoul,amul,learned_correction,lady grande actrice saga na dee sokhna serigne dina saga dagua sone me aduna louniou mounoul regler rek amoul les hommes bayilen di guawa fasser yalla bougoul lolou les consequences st enorme
+3423,les,Les,french_exact,lady grande actrice saga na dee sokhna serigne dina saga dagua sone me aduna louniou mounoul regler rek amoul les hommes bayilen di guawa fasser yalla bougoul lolou les consequences st enorme
+3423,bayilen,bàyyi leen,unresolved,lady grande actrice saga na dee sokhna serigne dina saga dagua sone me aduna louniou mounoul regler rek amoul les hommes bayilen di guawa fasser yalla bougoul lolou les consequences st enorme
+3423,guawa,gaawa,unresolved,lady grande actrice saga na dee sokhna serigne dina saga dagua sone me aduna louniou mounoul regler rek amoul les hommes bayilen di guawa fasser yalla bougoul lolou les consequences st enorme
+3423,fasser,fase,unresolved,lady grande actrice saga na dee sokhna serigne dina saga dagua sone me aduna louniou mounoul regler rek amoul les hommes bayilen di guawa fasser yalla bougoul lolou les consequences st enorme
+3423,bougoul,bëggul,unresolved,lady grande actrice saga na dee sokhna serigne dina saga dagua sone me aduna louniou mounoul regler rek amoul les hommes bayilen di guawa fasser yalla bougoul lolou les consequences st enorme
+3423,lolou,loolu,learned_correction,lady grande actrice saga na dee sokhna serigne dina saga dagua sone me aduna louniou mounoul regler rek amoul les hommes bayilen di guawa fasser yalla bougoul lolou les consequences st enorme
+3423,consequences,conséquences,possible_french,lady grande actrice saga na dee sokhna serigne dina saga dagua sone me aduna louniou mounoul regler rek amoul les hommes bayilen di guawa fasser yalla bougoul lolou les consequences st enorme
+3423,st,sont,french_exact,lady grande actrice saga na dee sokhna serigne dina saga dagua sone me aduna louniou mounoul regler rek amoul les hommes bayilen di guawa fasser yalla bougoul lolou les consequences st enorme
+3423,enorme,énormes,unresolved,lady grande actrice saga na dee sokhna serigne dina saga dagua sone me aduna louniou mounoul regler rek amoul les hommes bayilen di guawa fasser yalla bougoul lolou les consequences st enorme
+3603,kene,kenn,learned_correction,kene defoul kene dara lou way def bopame
+3603,defoul,deful,unresolved,kene defoul kene dara lou way def bopame
+3603,kene,kenn,learned_correction,kene defoul kene dara lou way def bopame
+3603,lou,lu,learned_correction,kene defoul kene dara lou way def bopame
+3603,way,waay,ambiguous_learned,kene defoul kene dara lou way def bopame
+3603,bopame,boppam,unresolved,kene defoul kene dara lou way def bopame
+5943,mes,Mais,ambiguous_exact,mes kasse mo badola l ennemi est tjr proche
+5943,mo,moo,ambiguous_learned,mes kasse mo badola l ennemi est tjr proche
+5943,badola,baadoola,unresolved,mes kasse mo badola l ennemi est tjr proche
+5943,l,l'ennemi,protected,mes kasse mo badola l ennemi est tjr proche
+5943,tjr,toujours,unresolved,mes kasse mo badola l ennemi est tjr proche
+10067,maman,Maman,protected,maman oumy bly so khamon li lay yote dinga yeme ak say modél you modé
+10067,oumy,Oumy,protected,maman oumy bly so khamon li lay yote dinga yeme ak say modél you modé
+10067,khamon,xamoon,unresolved,maman oumy bly so khamon li lay yote dinga yeme ak say modél you modé
+10067,yote,yoot,unresolved,maman oumy bly so khamon li lay yote dinga yeme ak say modél you modé
+10067,yeme,yem,unresolved,maman oumy bly so khamon li lay yote dinga yeme ak say modél you modé
+10067,modél,modèle,unresolved,maman oumy bly so khamon li lay yote dinga yeme ak say modél you modé
+10067,you,yu,learned_correction,maman oumy bly so khamon li lay yote dinga yeme ak say modél you modé
+3424,mareme,Marème,protected,mareme yaw tamit diotena gnou topp sa cas tekk ko sur la place publique et tous ceux qui couchent avec leurs collègues
+3424,diotena,jot na,unresolved,mareme yaw tamit diotena gnou topp sa cas tekk ko sur la place publique et tous ceux qui couchent avec leurs collègues
+3424,gnou,ñu,french_exact,mareme yaw tamit diotena gnou topp sa cas tekk ko sur la place publique et tous ceux qui couchent avec leurs collègues
+3424,tekk,teg,wolof_formal,mareme yaw tamit diotena gnou topp sa cas tekk ko sur la place publique et tous ceux qui couchent avec leurs collègues
+3604,no,No,french_exact,no kakir raynama nénako mane guaye liguéye pour ma guate mane guaye liguéye pour ma touti
+3604,kakir,Kakir,protected,no kakir raynama nénako mane guaye liguéye pour ma guate mane guaye liguéye pour ma touti
+3604,raynama,rey na ma nee na,unresolved,no kakir raynama nénako mane guaye liguéye pour ma guate mane guaye liguéye pour ma touti
+3604,nénako,ko,unresolved,no kakir raynama nénako mane guaye liguéye pour ma guate mane guaye liguéye pour ma touti
+3604,mane,man,protected,no kakir raynama nénako mane guaye liguéye pour ma guate mane guaye liguéye pour ma touti
+3604,guaye,ngay,unresolved,no kakir raynama nénako mane guaye liguéye pour ma guate mane guaye liguéye pour ma touti
+3604,liguéye,liggéey,unresolved,no kakir raynama nénako mane guaye liguéye pour ma guate mane guaye liguéye pour ma touti
+3604,guate,gatt,unresolved,no kakir raynama nénako mane guaye liguéye pour ma guate mane guaye liguéye pour ma touti
+3604,mane,man,protected,no kakir raynama nénako mane guaye liguéye pour ma guate mane guaye liguéye pour ma touti
+3604,guaye,ngay,unresolved,no kakir raynama nénako mane guaye liguéye pour ma guate mane guaye liguéye pour ma touti
+3604,liguéye,liggéey,unresolved,no kakir raynama nénako mane guaye liguéye pour ma guate mane guaye liguéye pour ma touti
+3604,touti,tuuti,learned_correction,no kakir raynama nénako mane guaye liguéye pour ma guate mane guaye liguéye pour ma touti
+5944,damako,dama ko,unresolved,bly dof bi damako moudie nop sx
+5944,moudie,mujje,unresolved,bly dof bi damako moudie nop sx
+5944,nop,nob,learned_correction,bly dof bi damako moudie nop sx
+5944,sx,sax,unresolved,bly dof bi damako moudie nop sx
+3425,lady,Lady,french_exact,saga lady diama bi dh texte bi pod moko bindemoko waxone eva
+3425,diama,Diama,protected,saga lady diama bi dh texte bi pod moko bindemoko waxone eva
+3425,dh,de,learned_correction,saga lady diama bi dh texte bi pod moko bindemoko waxone eva
+3425,pod,POD,french_exact,saga lady diama bi dh texte bi pod moko bindemoko waxone eva
+3425,moko,moo ko bind moom moo,french_exact,saga lady diama bi dh texte bi pod moko bindemoko waxone eva
+3425,bindemoko,ko,unresolved,saga lady diama bi dh texte bi pod moko bindemoko waxone eva
+3425,waxone,waxoon,unresolved,saga lady diama bi dh texte bi pod moko bindemoko waxone eva
+3425,eva,Eva,unresolved,saga lady diama bi dh texte bi pod moko bindemoko waxone eva
+3605,khalil,Khalil,protected,khalil sa sikim bi mom tmt
+3605,sikim,sikkim,unresolved,khalil sa sikim bi mom tmt
+3605,mom,moom,learned_correction,khalil sa sikim bi mom tmt
+3605,tmt,tamit,learned_correction,khalil sa sikim bi mom tmt
+10071,dinama,dina ma rey,unresolved,non ma oumy dinama rayy néna ibnou ma diwalla café si bourou bi
+10071,rayy,nee,informal_wolof,non ma oumy dinama rayy néna ibnou ma diwalla café si bourou bi
+10071,néna,na,ambiguous_learned,non ma oumy dinama rayy néna ibnou ma diwalla café si bourou bi
+10071,diwalla,diwal la,unresolved,non ma oumy dinama rayy néna ibnou ma diwalla café si bourou bi
+10071,si,ci,ambiguous_exact,non ma oumy dinama rayy néna ibnou ma diwalla café si bourou bi
+10071,bourou,mburu,unresolved,non ma oumy dinama rayy néna ibnou ma diwalla café si bourou bi
+3426,sobb,sob,unresolved,sobb reek akk yabate dama hamoul ban interé lako amal
+3426,reek,rek,unresolved,sobb reek akk yabate dama hamoul ban interé lako amal
+3426,akk,ak,unresolved,sobb reek akk yabate dama hamoul ban interé lako amal
+3426,yabate,yabaate,unresolved,sobb reek akk yabate dama hamoul ban interé lako amal
+3426,hamoul,xamul,unresolved,sobb reek akk yabate dama hamoul ban interé lako amal
+3426,interé,intérêt la,unresolved,sobb reek akk yabate dama hamoul ban interé lako amal
+3426,lako,ko,unresolved,sobb reek akk yabate dama hamoul ban interé lako amal
+3606,mane,man,protected,kon mane aussi dagne ma liguey mo takh ma gate
+3606,dagne,dañ,unresolved,kon mane aussi dagne ma liguey mo takh ma gate
+3606,liguey,liggéey,learned_correction,kon mane aussi dagne ma liguey mo takh ma gate
+3606,mo,moo,ambiguous_learned,kon mane aussi dagne ma liguey mo takh ma gate
+3606,takh,tax,learned_correction,kon mane aussi dagne ma liguey mo takh ma gate
+3606,gate,gàtt,french_exact,kon mane aussi dagne ma liguey mo takh ma gate
+10072,massewoul,maasewul,unresolved,wa dialika fond de teint bi massewoul
+3427,amiiiine,amiin,unresolved,amiiiine way ki day dague khol mais bou akh djiguén topé dina kham
+3427,way,waay,ambiguous_learned,amiiiine way ki day dague khol mais bou akh djiguén topé dina kham
+3427,dague,dagg,french_exact,amiiiine way ki day dague khol mais bou akh djiguén topé dina kham
+3427,khol,xol,ambiguous_learned,amiiiine way ki day dague khol mais bou akh djiguén topé dina kham
+3427,bou,bu,french_exact,amiiiine way ki day dague khol mais bou akh djiguén topé dina kham
+3427,akh,àq,ambiguous_learned,amiiiine way ki day dague khol mais bou akh djiguén topé dina kham
+3427,djiguén,jigéen,unresolved,amiiiine way ki day dague khol mais bou akh djiguén topé dina kham
+3427,topé,toppe,french_exact,amiiiine way ki day dague khol mais bou akh djiguén topé dina kham
+3427,kham,xam,learned_correction,amiiiine way ki day dague khol mais bou akh djiguén topé dina kham
+5947,ki,kii,wolof_formal,kon ki inna mo takh mou def li
+5947,mo,moo,ambiguous_learned,kon ki inna mo takh mou def li
+5947,takh,tax,learned_correction,kon ki inna mo takh mou def li
+5947,mou,mu,french_exact,kon ki inna mo takh mou def li
+10073,rk,rek,learned_correction,8 million rk niou dém
+10073,niou,ñu,learned_correction,8 million rk niou dém
+10073,dém,dem,unresolved,8 million rk niou dém
+3428,gawa,gaawa fase,unresolved,gawa fassé nioun djiguén nioydon les perdantes
+3428,fassé,ñun,unresolved,gawa fassé nioun djiguén nioydon les perdantes
+3428,nioun,jigéen,unresolved,gawa fassé nioun djiguén nioydon les perdantes
+3428,djiguén,ñoy,learned_correction,gawa fassé nioun djiguén nioydon les perdantes
+3428,nioydon,doon,unresolved,gawa fassé nioun djiguén nioydon les perdantes
+3608,têye,tey,unresolved,"ah têye bousso , elle est mature lanla j'aime pour halatou bousson"
+3608,lanla,lan la,unresolved,"ah têye bousso , elle est mature lanla j'aime pour halatou bousson"
+3608,halatou,xalaatu,unresolved,"ah têye bousso , elle est mature lanla j'aime pour halatou bousson"
+5948,bonne,bon,french_exact,ma oumy ya bonne deuk kou dakor lalal
+5948,deuk,dëg,ambiguous_learned,ma oumy ya bonne deuk kou dakor lalal
+5948,kou,ku,learned_correction,ma oumy ya bonne deuk kou dakor lalal
+5948,dakor,d'accord,unresolved,ma oumy ya bonne deuk kou dakor lalal
+5948,lalal,laalal,learned_correction,ma oumy ya bonne deuk kou dakor lalal
+10074,boul,bul,informal_wolof,khady thiam boul taķalé yaye ak dome fatél lifi khéwone mo gueune
+10074,taķalé,taqale,unresolved,khady thiam boul taķalé yaye ak dome fatél lifi khéwone mo gueune
+10074,yaye,yaay,protected,khady thiam boul taķalé yaye ak dome fatél lifi khéwone mo gueune
+10074,dome,doom fattel,learned_correction,khady thiam boul taķalé yaye ak dome fatél lifi khéwone mo gueune
+10074,fatél,li,unresolved,khady thiam boul taķalé yaye ak dome fatél lifi khéwone mo gueune
+10074,lifi,fi,unresolved,khady thiam boul taķalé yaye ak dome fatél lifi khéwone mo gueune
+10074,khéwone,xewoon,unresolved,khady thiam boul taķalé yaye ak dome fatél lifi khéwone mo gueune
+10074,mo,moo,ambiguous_learned,khady thiam boul taķalé yaye ak dome fatél lifi khéwone mo gueune
+10074,gueune,gën,learned_correction,khady thiam boul taķalé yaye ak dome fatél lifi khéwone mo gueune
+3430,kaye,kay,unresolved,ma chérie marém kaye dou nitou dara dafa yésseu ish
+3430,dou,du,learned_correction,ma chérie marém kaye dou nitou dara dafa yésseu ish
+3430,nitou,nitu,unresolved,ma chérie marém kaye dou nitou dara dafa yésseu ish
+3430,yésseu,yees,unresolved,ma chérie marém kaye dou nitou dara dafa yésseu ish
+3430,ish,issh,unresolved,ma chérie marém kaye dou nitou dara dafa yésseu ish
+10075,nëw,ñëw,unresolved,sokhna dialika dafa nëw senegal pour ligeuye mais ani ligeuye bii?
+10075,senegal,sénégal,unresolved,sokhna dialika dafa nëw senegal pour ligeuye mais ani ligeuye bii?
+10075,ligeuye,liggéey,unresolved,sokhna dialika dafa nëw senegal pour ligeuye mais ani ligeuye bii?
+10075,ani,ana,french_exact,sokhna dialika dafa nëw senegal pour ligeuye mais ani ligeuye bii?
+10075,ligeuye,liggéey,unresolved,sokhna dialika dafa nëw senegal pour ligeuye mais ani ligeuye bii?
+10075,bii,bi,wolof_formal,sokhna dialika dafa nëw senegal pour ligeuye mais ani ligeuye bii?
+3431,mome,moom kay,learned_correction,"​​ mome key yalla nako yalla werrr, top cas djiambour yi tee mome mou nek cas bou mag"
+3431,key,yàlla,unresolved,"​​ mome key yalla nako yalla werrr, top cas djiambour yi tee mome mou nek cas bou mag"
+3431,yalla,na,protected,"​​ mome key yalla nako yalla werrr, top cas djiambour yi tee mome mou nek cas bou mag"
+3431,nako,ko,learned_correction,"​​ mome key yalla nako yalla werrr, top cas djiambour yi tee mome mou nek cas bou mag"
+3431,yalla,yàlla,protected,"​​ mome key yalla nako yalla werrr, top cas djiambour yi tee mome mou nek cas bou mag"
+3431,werrr,weer,unresolved,"​​ mome key yalla nako yalla werrr, top cas djiambour yi tee mome mou nek cas bou mag"
+3431,top,topp,french_exact,"​​ mome key yalla nako yalla werrr, top cas djiambour yi tee mome mou nek cas bou mag"
+3431,djiambour,jaambur,unresolved,"​​ mome key yalla nako yalla werrr, top cas djiambour yi tee mome mou nek cas bou mag"
+3431,tee,te,ambiguous_exact,"​​ mome key yalla nako yalla werrr, top cas djiambour yi tee mome mou nek cas bou mag"
+3431,mome,moom,learned_correction,"​​ mome key yalla nako yalla werrr, top cas djiambour yi tee mome mou nek cas bou mag"
+3431,mou,mu,french_exact,"​​ mome key yalla nako yalla werrr, top cas djiambour yi tee mome mou nek cas bou mag"
+3431,nek,nekk,learned_correction,"​​ mome key yalla nako yalla werrr, top cas djiambour yi tee mome mou nek cas bou mag"
+3431,bou,bu,french_exact,"​​ mome key yalla nako yalla werrr, top cas djiambour yi tee mome mou nek cas bou mag"
+3610,nitou,nitu,learned_correction,khalil nitou internet bou bonn gua baho ku bonn gua
+3610,bou,bu,french_exact,khalil nitou internet bou bonn gua baho ku bonn gua
+3610,bonn,bon,unresolved,khalil nitou internet bou bonn gua baho ku bonn gua
+3610,gua,nga,learned_correction,khalil nitou internet bou bonn gua baho ku bonn gua
+3610,baho,baaxoo,unresolved,khalil nitou internet bou bonn gua baho ku bonn gua
+3610,bonn,bon,unresolved,khalil nitou internet bou bonn gua baho ku bonn gua
+3610,gua,nga,learned_correction,khalil nitou internet bou bonn gua baho ku bonn gua
+5950,waxna,wax na,unresolved,oh himnou thiam waxna deug
+5950,deug,dëgg,learned_correction,oh himnou thiam waxna deug
+10077,diweula,diwal,unresolved,ibn thiam ma diweula sa mourou bi café wala
+10077,mourou,mburu,learned_correction,ibn thiam ma diweula sa mourou bi café wala
+3433,top,topp,french_exact,vraiment di top cas diabour yi fatte bosaam
+3433,diabour,jaambur,unresolved,vraiment di top cas diabour yi fatte bosaam
+3433,fatte,fàtte,informal_wolof,vraiment di top cas diabour yi fatte bosaam
+3433,bosaam,bosam,unresolved,vraiment di top cas diabour yi fatte bosaam
+10079,yalla,yàlla,protected,serigne babacar sy yalla na yalla yokou léram
+10079,yalla,yàlla,protected,serigne babacar sy yalla na yalla yokou léram
+10079,yokou,yokk,unresolved,serigne babacar sy yalla na yalla yokou léram
+10079,léram,leeram,unresolved,serigne babacar sy yalla na yalla yokou léram
+3434,segne,sañ,unresolved,nga segne ko wakh mom kay
+3434,wakh,wax,learned_correction,nga segne ko wakh mom kay
+3434,mom,moom,learned_correction,nga segne ko wakh mom kay
+10080,wakhe,wax,learned_correction,wakhe na dengue nak
+10080,dengue,dëgg,french_exact,wakhe na dengue nak
+3435,diepi,jéppi na,learned_correction,maréme diepi nala
+3435,nala,la,unresolved,maréme diepi nala
+3615,kou,ku,learned_correction,kou way li paroles yi amna solo dh
+3615,way,woy,ambiguous_learned,kou way li paroles yi amna solo dh
+3615,amna,am na,learned_correction,kou way li paroles yi amna solo dh
+3615,dh,de,learned_correction,kou way li paroles yi amna solo dh
+5953,wouyy,wuy,unresolved,wouyy yaye nabou
+5953,yaye,yaay,protected,wouyy yaye nabou
+10081,deug,dëgg fekké,learned_correction,si deug féke séye rk moko taha djouk
+10081,féke,séy,unresolved,si deug féke séye rk moko taha djouk
+10081,séye,rek,unresolved,si deug féke séye rk moko taha djouk
+10081,rk,moo,learned_correction,si deug féke séye rk moko taha djouk
+10081,moko,ko,french_exact,si deug féke séye rk moko taha djouk
+10081,taha,taxa,unresolved,si deug féke séye rk moko taha djouk
+10081,djouk,jug,unresolved,si deug féke séye rk moko taha djouk
+3616,kone,kon,unresolved,kone salimata daw na ni
+3616,ni,nii,ambiguous_exact,kone salimata daw na ni
+5954,probleme,problème wañi,unresolved,famille probleme wagni khanaa amouniou ay dekeudo
+5954,wagni,xanaa,unresolved,famille probleme wagni khanaa amouniou ay dekeudo
+5954,khanaa,amu,informal_wolof,famille probleme wagni khanaa amouniou ay dekeudo
+5954,amouniou,ñu,unresolved,famille probleme wagni khanaa amouniou ay dekeudo
+5954,dekeudo,dëkkandoo,unresolved,famille probleme wagni khanaa amouniou ay dekeudo
+3437,dou,du,learned_correction,est-ce que dou ligueye bi mo diap asmao sinon salif je ne le sens trop .
+3437,ligueye,liggéey,unresolved,est-ce que dou ligueye bi mo diap asmao sinon salif je ne le sens trop .
+3437,mo,moo,ambiguous_learned,est-ce que dou ligueye bi mo diap asmao sinon salif je ne le sens trop .
+3437,diap,jàpp,unresolved,est-ce que dou ligueye bi mo diap asmao sinon salif je ne le sens trop .
+3617,tamite,tamit,learned_correction,son bi tamite
+5955,nékh,neex,learned_correction,nabou kay dafa nékh rk
+5955,rk,rekk,ambiguous_learned,nabou kay dafa nékh rk
+10083,bim,bi mu,french_exact,"mom bim nékkoul sénégal dadone liguéy di, mais bim gnewé sénégal nga wara khamni liguéy andi wouko sey moko andi"
+10083,nékkoul,nékkul,unresolved,"mom bim nékkoul sénégal dadone liguéy di, mais bim gnewé sénégal nga wara khamni liguéy andi wouko sey moko andi"
+10083,dadone,da daan,unresolved,"mom bim nékkoul sénégal dadone liguéy di, mais bim gnewé sénégal nga wara khamni liguéy andi wouko sey moko andi"
+10083,liguéy,liggéey,unresolved,"mom bim nékkoul sénégal dadone liguéy di, mais bim gnewé sénégal nga wara khamni liguéy andi wouko sey moko andi"
+10083,bim,bi mu,french_exact,"mom bim nékkoul sénégal dadone liguéy di, mais bim gnewé sénégal nga wara khamni liguéy andi wouko sey moko andi"
+10083,gnewé,ñëwe,unresolved,"mom bim nékkoul sénégal dadone liguéy di, mais bim gnewé sénégal nga wara khamni liguéy andi wouko sey moko andi"
+10083,khamni,xam ne,unresolved,"mom bim nékkoul sénégal dadone liguéy di, mais bim gnewé sénégal nga wara khamni liguéy andi wouko sey moko andi"
+10083,liguéy,liggéey,unresolved,"mom bim nékkoul sénégal dadone liguéy di, mais bim gnewé sénégal nga wara khamni liguéy andi wouko sey moko andi"
+10083,wouko,wu ko,unresolved,"mom bim nékkoul sénégal dadone liguéy di, mais bim gnewé sénégal nga wara khamni liguéy andi wouko sey moko andi"
+10083,moko,moo ko,french_exact,"mom bim nékkoul sénégal dadone liguéy di, mais bim gnewé sénégal nga wara khamni liguéy andi wouko sey moko andi"
+10083,andi,indi,french_exact,"mom bim nékkoul sénégal dadone liguéy di, mais bim gnewé sénégal nga wara khamni liguéy andi wouko sey moko andi"
+3438,baxna,baax na su ma,unresolved,serigne ndiaye yemal ha wa baxna sumala kheuté dinga yem
+3438,sumala,la,unresolved,serigne ndiaye yemal ha wa baxna sumala kheuté dinga yem
+3438,kheuté,xëte,unresolved,serigne ndiaye yemal ha wa baxna sumala kheuté dinga yem
+3618,banekhou,bànneexu,unresolved,banekhou bakir lay khar
+3618,khar,xaar,protected,banekhou bakir lay khar
+5957,soukou,sukk,learned_correction,bakir dafa soukou ni
+5958,bly,billaay,learned_correction,bly bakir mon sonal sadikh rk
+5958,mon,moo,french_exact,bly bakir mon sonal sadikh rk
+5958,rk,rekk,ambiguous_learned,bly bakir mon sonal sadikh rk
+10085,moma,moo ma,learned_correction,moma diakhal nékk cii keur gui rék dii khoulé nitt daay déff dara surtout nakk fii diamono tolou
+10085,diakhal,jaaxal,learned_correction,moma diakhal nékk cii keur gui rék dii khoulé nitt daay déff dara surtout nakk fii diamono tolou
+10085,nékk,nekk,learned_correction,moma diakhal nékk cii keur gui rék dii khoulé nitt daay déff dara surtout nakk fii diamono tolou
+10085,cii,ci,unresolved,moma diakhal nékk cii keur gui rék dii khoulé nitt daay déff dara surtout nakk fii diamono tolou
+10085,keur,kër,learned_correction,moma diakhal nékk cii keur gui rék dii khoulé nitt daay déff dara surtout nakk fii diamono tolou
+10085,gui,gi,french_exact,moma diakhal nékk cii keur gui rék dii khoulé nitt daay déff dara surtout nakk fii diamono tolou
+10085,rék,rekk,learned_correction,moma diakhal nékk cii keur gui rék dii khoulé nitt daay déff dara surtout nakk fii diamono tolou
+10085,dii,di,learned_correction,moma diakhal nékk cii keur gui rék dii khoulé nitt daay déff dara surtout nakk fii diamono tolou
+10085,khoulé,xulle,informal_wolof,moma diakhal nékk cii keur gui rék dii khoulé nitt daay déff dara surtout nakk fii diamono tolou
+10085,nitt,nit,learned_correction,moma diakhal nékk cii keur gui rék dii khoulé nitt daay déff dara surtout nakk fii diamono tolou
+10085,daay,day,wolof_formal,moma diakhal nékk cii keur gui rék dii khoulé nitt daay déff dara surtout nakk fii diamono tolou
+10085,déff,def,unresolved,moma diakhal nékk cii keur gui rék dii khoulé nitt daay déff dara surtout nakk fii diamono tolou
+10085,nakk,nak,learned_correction,moma diakhal nékk cii keur gui rék dii khoulé nitt daay déff dara surtout nakk fii diamono tolou
+10085,diamono,jamono,unresolved,moma diakhal nékk cii keur gui rék dii khoulé nitt daay déff dara surtout nakk fii diamono tolou
+10085,tolou,tollu,unresolved,moma diakhal nékk cii keur gui rék dii khoulé nitt daay déff dara surtout nakk fii diamono tolou
+3440,katou,katu,unresolved,lire katou commentaire yi nouyou naléne
+3440,nouyou,nuyu na,informal_wolof,lire katou commentaire yi nouyou naléne
+3440,naléne,leen,unresolved,lire katou commentaire yi nouyou naléne
+5959,lou,lu,learned_correction,mère lou mou bock ak satan
+5959,mou,mu,french_exact,mère lou mou bock ak satan
+5959,bock,bokk,french_exact,mère lou mou bock ak satan
+10086,gnii,ñi,informal_wolof,gnii kay danio sathieu film bi
+10086,danio,dañoo,learned_correction,gnii kay danio sathieu film bi
+10086,sathieu,sàcc,unresolved,gnii kay danio sathieu film bi
+3441,ishhh,ishh,unresolved,bass soof nga ishhh
+3621,kou,ku,learned_correction,kou beugue ibounou niaffal j'aime
+3621,beugue,bëgg,french_exact,kou beugue ibounou niaffal j'aime
+3621,niaffal,ñafal,unresolved,kou beugue ibounou niaffal j'aime
+5960,th,te,french_exact,th pourtant bakir mi ngi don responsable dh
+5960,don,doon,french_exact,th pourtant bakir mi ngi don responsable dh
+5960,dh,de,learned_correction,th pourtant bakir mi ngi don responsable dh
+10087,lale,lal,wolof_formal,ci kaw lale bi lay liguey
+10087,liguey,liggéey,learned_correction,ci kaw lale bi lay liguey
+5961,souk,sukk,french_exact,wa bakir dafa souk ni
+10088,fatenagnouko,fàtte nañu ko mais ñun,unresolved,"wa morodi fatenagnouko me gnou fatewougnou ,"
+10088,me,fàtte,french_exact,"wa morodi fatenagnouko me gnou fatewougnou ,"
+10088,gnou,wu,french_exact,"wa morodi fatenagnouko me gnou fatewougnou ,"
+10088,fatewougnou,ñu,unresolved,"wa morodi fatenagnouko me gnou fatewougnou ,"
+5964,yangui,ya ngi,unresolved,bakir yangui sof legui
+5964,sof,soof,learned_correction,bakir yangui sof legui
+5964,legui,léegi,learned_correction,bakir yangui sof legui
+10089,moudie,mujje,learned_correction,da moudie guiss weurseuk
+10089,guiss,gis,learned_correction,da moudie guiss weurseuk
+10089,weurseuk,wërsëg,learned_correction,da moudie guiss weurseuk
+5965,bou,bu,french_exact,djalika bou bayè têtard ma bayi sètane têtard
+5965,bayè,bàyyee,informal_wolof,djalika bou bayè têtard ma bayi sètane têtard
+5965,bayi,bàyyi,learned_correction,djalika bou bayè têtard ma bayi sètane têtard
+5965,sètane,seetaan,unresolved,djalika bou bayè têtard ma bayi sètane têtard
+10090,mor,moo,protected,mor ma jaxal maan
+10090,jaxal,jaaxal,wolof_formal,mor ma jaxal maan
+10090,maan,man,informal_wolof,mor ma jaxal maan
+3625,amna,am na,learned_correction,ex président kay amna nak
+10091,liguey,ligéey,learned_correction,liguey bi xamna seuy beu déh leu
+10091,xamna,xam na,unresolved,liguey bi xamna seuy beu déh leu
+10091,seuy,séy,learned_correction,liguey bi xamna seuy beu déh leu
+10091,beu,ba,french_exact,liguey bi xamna seuy beu déh leu
+10091,déh,dee,learned_correction,liguey bi xamna seuy beu déh leu
+10091,leu,la,french_exact,liguey bi xamna seuy beu déh leu
+3448,fay,fey,ambiguous_exact,fay nagn laaa
+3448,nagn,nañu,unresolved,fay nagn laaa
+3448,laaa,la,unresolved,fay nagn laaa
+10093,legui,léegi,learned_correction,legui samedi lay daw khana?
+10093,khana,xanaa,learned_correction,legui samedi lay daw khana?
+3449,comencer,commencer na,unresolved,vraiment bass comencer nama soof dafa bari loumouy kaasss
+3449,nama,ma,french_exact,vraiment bass comencer nama soof dafa bari loumouy kaasss
+3449,loumouy,lu muy,unresolved,vraiment bass comencer nama soof dafa bari loumouy kaasss
+3449,kaasss,kaas,unresolved,vraiment bass comencer nama soof dafa bari loumouy kaasss
+3627,lou,lu,learned_correction,def lou bakh rek mon am solo
+3627,bakh,baax,learned_correction,def lou bakh rek mon am solo
+3627,rek,rekk,learned_correction,def lou bakh rek mon am solo
+3627,mon,moo,french_exact,def lou bakh rek mon am solo
+10096,té,te,french_exact,té mama oumy café rek nga wara diwal ibnou si pain bi def lou bakh rek mo woor
+10096,rek,rekk,learned_correction,té mama oumy café rek nga wara diwal ibnou si pain bi def lou bakh rek mo woor
+10096,si,ci,ambiguous_exact,té mama oumy café rek nga wara diwal ibnou si pain bi def lou bakh rek mo woor
+10096,lou,lu,learned_correction,té mama oumy café rek nga wara diwal ibnou si pain bi def lou bakh rek mo woor
+10096,bakh,baax,learned_correction,té mama oumy café rek nga wara diwal ibnou si pain bi def lou bakh rek mo woor
+10096,rek,rekk,learned_correction,té mama oumy café rek nga wara diwal ibnou si pain bi def lou bakh rek mo woor
+10096,mo,moo,ambiguous_learned,té mama oumy café rek nga wara diwal ibnou si pain bi def lou bakh rek mo woor
+10096,woor,wóor,wolof_formal,té mama oumy café rek nga wara diwal ibnou si pain bi def lou bakh rek mo woor
+3450,sagua,saaga,unresolved,diama sagua na
+5969,tous,toutes,french_exact,un grand hommage à tous les mamans qui ne sont plus que dieu les accueille au paradis mais toutes mes félicitations à dialika bou niarel yeup melone ni mom di na bakh té ken dou hasse ben niarel . pauvre bakir li ko kassé deff niaw na mais yeureum na ibnou
+5969,bou,bu,french_exact,un grand hommage à tous les mamans qui ne sont plus que dieu les accueille au paradis mais toutes mes félicitations à dialika bou niarel yeup melone ni mom di na bakh té ken dou hasse ben niarel . pauvre bakir li ko kassé deff niaw na mais yeureum na ibnou
+5969,niarel,ñaareel,learned_correction,un grand hommage à tous les mamans qui ne sont plus que dieu les accueille au paradis mais toutes mes félicitations à dialika bou niarel yeup melone ni mom di na bakh té ken dou hasse ben niarel . pauvre bakir li ko kassé deff niaw na mais yeureum na ibnou
+5969,yeup,yépp,unresolved,un grand hommage à tous les mamans qui ne sont plus que dieu les accueille au paradis mais toutes mes félicitations à dialika bou niarel yeup melone ni mom di na bakh té ken dou hasse ben niarel . pauvre bakir li ko kassé deff niaw na mais yeureum na ibnou
+5969,melone,meloon,unresolved,un grand hommage à tous les mamans qui ne sont plus que dieu les accueille au paradis mais toutes mes félicitations à dialika bou niarel yeup melone ni mom di na bakh té ken dou hasse ben niarel . pauvre bakir li ko kassé deff niaw na mais yeureum na ibnou
+5969,mom,moom,learned_correction,un grand hommage à tous les mamans qui ne sont plus que dieu les accueille au paradis mais toutes mes félicitations à dialika bou niarel yeup melone ni mom di na bakh té ken dou hasse ben niarel . pauvre bakir li ko kassé deff niaw na mais yeureum na ibnou
+5969,di,dina,wolof_formal,un grand hommage à tous les mamans qui ne sont plus que dieu les accueille au paradis mais toutes mes félicitations à dialika bou niarel yeup melone ni mom di na bakh té ken dou hasse ben niarel . pauvre bakir li ko kassé deff niaw na mais yeureum na ibnou
+5969,na,baax,ambiguous_exact,un grand hommage à tous les mamans qui ne sont plus que dieu les accueille au paradis mais toutes mes félicitations à dialika bou niarel yeup melone ni mom di na bakh té ken dou hasse ben niarel . pauvre bakir li ko kassé deff niaw na mais yeureum na ibnou
+5969,bakh,te,learned_correction,un grand hommage à tous les mamans qui ne sont plus que dieu les accueille au paradis mais toutes mes félicitations à dialika bou niarel yeup melone ni mom di na bakh té ken dou hasse ben niarel . pauvre bakir li ko kassé deff niaw na mais yeureum na ibnou
+5969,té,kenn,french_exact,un grand hommage à tous les mamans qui ne sont plus que dieu les accueille au paradis mais toutes mes félicitations à dialika bou niarel yeup melone ni mom di na bakh té ken dou hasse ben niarel . pauvre bakir li ko kassé deff niaw na mais yeureum na ibnou
+5969,ken,du,unresolved,un grand hommage à tous les mamans qui ne sont plus que dieu les accueille au paradis mais toutes mes félicitations à dialika bou niarel yeup melone ni mom di na bakh té ken dou hasse ben niarel . pauvre bakir li ko kassé deff niaw na mais yeureum na ibnou
+5969,dou,xas,learned_correction,un grand hommage à tous les mamans qui ne sont plus que dieu les accueille au paradis mais toutes mes félicitations à dialika bou niarel yeup melone ni mom di na bakh té ken dou hasse ben niarel . pauvre bakir li ko kassé deff niaw na mais yeureum na ibnou
+5969,hasse,benn,unresolved,un grand hommage à tous les mamans qui ne sont plus que dieu les accueille au paradis mais toutes mes félicitations à dialika bou niarel yeup melone ni mom di na bakh té ken dou hasse ben niarel . pauvre bakir li ko kassé deff niaw na mais yeureum na ibnou
+5969,ben,ñaareel,french_exact,un grand hommage à tous les mamans qui ne sont plus que dieu les accueille au paradis mais toutes mes félicitations à dialika bou niarel yeup melone ni mom di na bakh té ken dou hasse ben niarel . pauvre bakir li ko kassé deff niaw na mais yeureum na ibnou
+5969,deff,def,learned_correction,un grand hommage à tous les mamans qui ne sont plus que dieu les accueille au paradis mais toutes mes félicitations à dialika bou niarel yeup melone ni mom di na bakh té ken dou hasse ben niarel . pauvre bakir li ko kassé deff niaw na mais yeureum na ibnou
+5969,niaw,ñaaw,learned_correction,un grand hommage à tous les mamans qui ne sont plus que dieu les accueille au paradis mais toutes mes félicitations à dialika bou niarel yeup melone ni mom di na bakh té ken dou hasse ben niarel . pauvre bakir li ko kassé deff niaw na mais yeureum na ibnou
+5969,yeureum,yërëm,learned_correction,un grand hommage à tous les mamans qui ne sont plus que dieu les accueille au paradis mais toutes mes félicitations à dialika bou niarel yeup melone ni mom di na bakh té ken dou hasse ben niarel . pauvre bakir li ko kassé deff niaw na mais yeureum na ibnou
+10100,satane,seetaan,french_exact,70 série lay satane chaque jour mo takhe ma goudé
+10100,mo,moo,ambiguous_learned,70 série lay satane chaque jour mo takhe ma goudé
+10100,takhe,tax,unresolved,70 série lay satane chaque jour mo takhe ma goudé
+10100,goudé,gudde,unresolved,70 série lay satane chaque jour mo takhe ma goudé
+3451,dadié,daje,unresolved,asmao nak dadié ngua ak ko khamni mola guena khérédiama saga na dafa sone bass rekk la diépi depuis jour bimou dawé
+3451,ngua,nga,learned_correction,asmao nak dadié ngua ak ko khamni mola guena khérédiama saga na dafa sone bass rekk la diépi depuis jour bimou dawé
+3451,khamni,xamni moo la,learned_correction,asmao nak dadié ngua ak ko khamni mola guena khérédiama saga na dafa sone bass rekk la diépi depuis jour bimou dawé
+3451,mola,gëna,unresolved,asmao nak dadié ngua ak ko khamni mola guena khérédiama saga na dafa sone bass rekk la diépi depuis jour bimou dawé
+3451,guena,xeere,unresolved,asmao nak dadié ngua ak ko khamni mola guena khérédiama saga na dafa sone bass rekk la diépi depuis jour bimou dawé
+3451,khérédiama,diama,unresolved,asmao nak dadié ngua ak ko khamni mola guena khérédiama saga na dafa sone bass rekk la diépi depuis jour bimou dawé
+3451,saga,saaga,french_exact,asmao nak dadié ngua ak ko khamni mola guena khérédiama saga na dafa sone bass rekk la diépi depuis jour bimou dawé
+3451,sone,sonn,learned_correction,asmao nak dadié ngua ak ko khamni mola guena khérédiama saga na dafa sone bass rekk la diépi depuis jour bimou dawé
+3451,diépi,jéppi,unresolved,asmao nak dadié ngua ak ko khamni mola guena khérédiama saga na dafa sone bass rekk la diépi depuis jour bimou dawé
+3451,bimou,bi mu,unresolved,asmao nak dadié ngua ak ko khamni mola guena khérédiama saga na dafa sone bass rekk la diépi depuis jour bimou dawé
+3451,dawé,dawe,unresolved,asmao nak dadié ngua ak ko khamni mola guena khérédiama saga na dafa sone bass rekk la diépi depuis jour bimou dawé
+3629,yalla,yàlla,protected,yalla nagnou yalla moussal si djiguene bou bone
+3629,nagnou,nañu,ambiguous_wolof,yalla nagnou yalla moussal si djiguene bou bone
+3629,yalla,yàlla,protected,yalla nagnou yalla moussal si djiguene bou bone
+3629,moussal,musal,unresolved,yalla nagnou yalla moussal si djiguene bou bone
+3629,si,ci,ambiguous_exact,yalla nagnou yalla moussal si djiguene bou bone
+3629,djiguene,jigéen,learned_correction,yalla nagnou yalla moussal si djiguene bou bone
+3629,bou,bu,french_exact,yalla nagnou yalla moussal si djiguene bou bone
+3629,bone,bon,unresolved,yalla nagnou yalla moussal si djiguene bou bone
+5970,dinama,dina ma,learned_correction,bakiry dinama rayy
+5970,rayy,rey,learned_correction,bakiry dinama rayy
+10101,yena,yeena,unresolved,yena gaw kay
+10101,gaw,gaaw,wolof_formal,yena gaw kay
+3452,yalla,yàlla na ñu,protected,yalla naniou yalla mousseul si djiguéne bou melni maréme ak goor bou melni serigne ndiaye
+3452,naniou,yàlla,ambiguous_learned,yalla naniou yalla mousseul si djiguéne bou melni maréme ak goor bou melni serigne ndiaye
+3452,yalla,musal,protected,yalla naniou yalla mousseul si djiguéne bou melni maréme ak goor bou melni serigne ndiaye
+3452,mousseul,ci,unresolved,yalla naniou yalla mousseul si djiguéne bou melni maréme ak goor bou melni serigne ndiaye
+3452,si,jigéen,ambiguous_exact,yalla naniou yalla mousseul si djiguéne bou melni maréme ak goor bou melni serigne ndiaye
+3452,djiguéne,bu,learned_correction,yalla naniou yalla mousseul si djiguéne bou melni maréme ak goor bou melni serigne ndiaye
+3452,bou,mel,french_exact,yalla naniou yalla mousseul si djiguéne bou melni maréme ak goor bou melni serigne ndiaye
+3452,melni,ni,unresolved,yalla naniou yalla mousseul si djiguéne bou melni maréme ak goor bou melni serigne ndiaye
+3452,goor,góor bu,learned_correction,yalla naniou yalla mousseul si djiguéne bou melni maréme ak goor bou melni serigne ndiaye
+3452,bou,mel,french_exact,yalla naniou yalla mousseul si djiguéne bou melni maréme ak goor bou melni serigne ndiaye
+3452,melni,ni,unresolved,yalla naniou yalla mousseul si djiguéne bou melni maréme ak goor bou melni serigne ndiaye
+3630,yéne,yeen,learned_correction,mais yéne bande annonce bi vitamine kasé ka
+3630,kasé,kese,unresolved,mais yéne bande annonce bi vitamine kasé ka
+3630,ka,la,ambiguous_exact,mais yéne bande annonce bi vitamine kasé ka
+5971,bakyr,bakir,unresolved,nabou gueye ak bakyr thiam beugnalen
+5971,beugnalen,bëgg na leen,unresolved,nabou gueye ak bakyr thiam beugnalen
+10102,mé,mais ngeen,learned_correction,mé nguain yakarni kharitou pere ndiouga bi diouroul ibnou thiam
+10102,nguain,yaakaar,unresolved,mé nguain yakarni kharitou pere ndiouga bi diouroul ibnou thiam
+10102,yakarni,ni,unresolved,mé nguain yakarni kharitou pere ndiouga bi diouroul ibnou thiam
+10102,kharitou,xaritu,unresolved,mé nguain yakarni kharitou pere ndiouga bi diouroul ibnou thiam
+10102,pere,père,informal_wolof,mé nguain yakarni kharitou pere ndiouga bi diouroul ibnou thiam
+10102,diouroul,jurul,unresolved,mé nguain yakarni kharitou pere ndiouga bi diouroul ibnou thiam
+3453,fippouna,fippu na,learned_correction,lady diama fippouna nak
+3631,yén,yeen,unresolved,wa yén ana lehou
+5976,mom,moom,learned_correction,saison 2 bi mom jeem na basonou mais jaloul
+5976,jeem,jéem,informal_wolof,saison 2 bi mom jeem na basonou mais jaloul
+5976,basonou,ba sonnu,unresolved,saison 2 bi mom jeem na basonou mais jaloul
+5976,jaloul,jàllul,unresolved,saison 2 bi mom jeem na basonou mais jaloul
+10103,neinako,nee na ko,unresolved,neinako <<ibnou thiam ma diweul leu sa mbourou bi café>>da tite
+10103,diweul,diwal,unresolved,neinako <<ibnou thiam ma diweul leu sa mbourou bi café>>da tite
+10103,leu,la,french_exact,neinako <<ibnou thiam ma diweul leu sa mbourou bi café>>da tite
+10103,mbourou,mburu,learned_correction,neinako <<ibnou thiam ma diweul leu sa mbourou bi café>>da tite
+3454,naniou,na ñu,ambiguous_learned,bass naniou may diam way akh
+3454,diam,jàmm,french_exact,bass naniou may diam way akh
+3454,way,waay,ambiguous_learned,bass naniou may diam way akh
+3454,akh,ax,ambiguous_learned,bass naniou may diam way akh
+3455,yalla,yàlla,protected,yalla na nieup ame diame
+3455,nieup,ñépp,learned_correction,yalla na nieup ame diame
+3455,ame,am,ambiguous_exact,yalla na nieup ame diame
+3455,diame,jàmm,unresolved,yalla na nieup ame diame
+3633,nena,nee na,unresolved,bakir nena ko mann ngay ligueye ma touti mann ngay liguey pour ma gattt
+3633,mann,man,learned_correction,bakir nena ko mann ngay ligueye ma touti mann ngay liguey pour ma gattt
+3633,ligueye,liggéey,learned_correction,bakir nena ko mann ngay ligueye ma touti mann ngay liguey pour ma gattt
+3633,touti,tuuti,learned_correction,bakir nena ko mann ngay ligueye ma touti mann ngay liguey pour ma gattt
+3633,mann,man,learned_correction,bakir nena ko mann ngay ligueye ma touti mann ngay liguey pour ma gattt
+3633,liguey,liggéey,ambiguous_learned,bakir nena ko mann ngay ligueye ma touti mann ngay liguey pour ma gattt
+3633,gattt,gàtt,unresolved,bakir nena ko mann ngay ligueye ma touti mann ngay liguey pour ma gattt
+3456,kou,ku,learned_correction,kou donne khar bande annonce bi comme manne lalal j'aime
+3456,donne,doon,french_exact,kou donne khar bande annonce bi comme manne lalal j'aime
+3456,khar,xaar,protected,kou donne khar bande annonce bi comme manne lalal j'aime
+3456,manne,man,french_exact,kou donne khar bande annonce bi comme manne lalal j'aime
+3456,lalal,laalal,learned_correction,kou donne khar bande annonce bi comme manne lalal j'aime
+3457,ladj,laaj leen,unresolved,ladj lénema kou djitou fii
+3457,lénema,ma,unresolved,ladj lénema kou djitou fii
+3457,kou,ku,learned_correction,ladj lénema kou djitou fii
+3457,djitou,jiitu,unresolved,ladj lénema kou djitou fii
+3636,discuter,discuté,french_exact,bii dialika di discuter ak xalill son bi donn daw si souff koko wayy
+3636,xalill,xalil,unresolved,bii dialika di discuter ak xalill son bi donn daw si souff koko wayy
+3636,donn,doon,wolof_formal,bii dialika di discuter ak xalill son bi donn daw si souff koko wayy
+3636,si,ci suuf,ambiguous_exact,bii dialika di discuter ak xalill son bi donn daw si souff koko wayy
+3636,souff,ku,learned_correction,bii dialika di discuter ak xalill son bi donn daw si souff koko wayy
+3636,koko,ko,unresolved,bii dialika di discuter ak xalill son bi donn daw si souff koko wayy
+3636,wayy,woy,unresolved,bii dialika di discuter ak xalill son bi donn daw si souff koko wayy
+5981,nekh,neex,learned_correction,mais bakir mi nekh na deh ak soukeu bi nk sheuuu ken dou nabou
+5981,deh,de,ambiguous_learned,mais bakir mi nekh na deh ak soukeu bi nk sheuuu ken dou nabou
+5981,soukeu,sukk,unresolved,mais bakir mi nekh na deh ak soukeu bi nk sheuuu ken dou nabou
+5981,nk,nak,ambiguous_learned,mais bakir mi nekh na deh ak soukeu bi nk sheuuu ken dou nabou
+5981,sheuuu,séttétét,unresolved,mais bakir mi nekh na deh ak soukeu bi nk sheuuu ken dou nabou
+5981,ken,kenn,learned_correction,mais bakir mi nekh na deh ak soukeu bi nk sheuuu ken dou nabou
+5981,dou,du,ambiguous_learned,mais bakir mi nekh na deh ak soukeu bi nk sheuuu ken dou nabou
+10111,kouko,ku ko,learned_correction,kouko dundul do kham douleur bi
+10111,do,doo,french_exact,kouko dundul do kham douleur bi
+10111,kham,xam,learned_correction,kouko dundul do kham douleur bi
+3459,kou,ku,learned_correction,kou beug seydina mohamed lalale️️cœur
+3459,beug,bëgg,learned_correction,kou beug seydina mohamed lalale️️cœur
+3459,mohamed,muhamed,protected,kou beug seydina mohamed lalale️️cœur
+3459,lalale,laalal,learned_correction,kou beug seydina mohamed lalale️️cœur
+3639,kou,ku,learned_correction,kou guiss lii ma guisslala j'aime
+3639,guiss,gis,learned_correction,kou guiss lii ma guisslala j'aime
+3639,guisslala,gis laalal,unresolved,kou guiss lii ma guisslala j'aime
+3462,mé,mais,ambiguous_learned,mé yayou diana mom ni rk laniou koy bayi
+3462,yayou,yaayu,learned_correction,mé yayou diana mom ni rk laniou koy bayi
+3462,mom,moom,learned_correction,mé yayou diana mom ni rk laniou koy bayi
+3462,rk,rekk la,ambiguous_learned,mé yayou diana mom ni rk laniou koy bayi
+3462,laniou,ñu,unresolved,mé yayou diana mom ni rk laniou koy bayi
+3462,koy,kay,unresolved,mé yayou diana mom ni rk laniou koy bayi
+3462,bayi,bàyyi,learned_correction,mé yayou diana mom ni rk laniou koy bayi
+3640,sedna,sedd na,unresolved,sama xol sedna ma omou
+5984,mo,moo,ambiguous_learned,bakir mo thiatou bopam dh dagno sonou way <en tank pdg>thiatou ngua sa bop nak
+5984,thiatou,catu,unresolved,bakir mo thiatou bopam dh dagno sonou way <en tank pdg>thiatou ngua sa bop nak
+5984,bopam,boppam,learned_correction,bakir mo thiatou bopam dh dagno sonou way <en tank pdg>thiatou ngua sa bop nak
+5984,dh,de,learned_correction,bakir mo thiatou bopam dh dagno sonou way <en tank pdg>thiatou ngua sa bop nak
+5984,dagno,daño,learned_correction,bakir mo thiatou bopam dh dagno sonou way <en tank pdg>thiatou ngua sa bop nak
+5984,sonou,sonn,unresolved,bakir mo thiatou bopam dh dagno sonou way <en tank pdg>thiatou ngua sa bop nak
+5984,way,waay,ambiguous_learned,bakir mo thiatou bopam dh dagno sonou way <en tank pdg>thiatou ngua sa bop nak
+5984,tank,tant que,ambiguous_exact,bakir mo thiatou bopam dh dagno sonou way <en tank pdg>thiatou ngua sa bop nak
+5984,thiatou,catu,unresolved,bakir mo thiatou bopam dh dagno sonou way <en tank pdg>thiatou ngua sa bop nak
+5984,ngua,nga,learned_correction,bakir mo thiatou bopam dh dagno sonou way <en tank pdg>thiatou ngua sa bop nak
+5984,bop,bopp,french_exact,bakir mo thiatou bopam dh dagno sonou way <en tank pdg>thiatou ngua sa bop nak
+3464,ooohhh,ooh,unresolved,ooohhh kou nieuw ba def ndankbouléneu ma deugg
+3464,kou,ku,learned_correction,ooohhh kou nieuw ba def ndankbouléneu ma deugg
+3464,nieuw,ñëw,unresolved,ooohhh kou nieuw ba def ndankbouléneu ma deugg
+3464,ndankbouléneu,ndànk bu leen,unresolved,ooohhh kou nieuw ba def ndankbouléneu ma deugg
+3464,deugg,dëgg,informal_wolof,ooohhh kou nieuw ba def ndankbouléneu ma deugg
