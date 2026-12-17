@@ -186,3 +186,109 @@ saved_utc,source_index,token_index,observed_token,corrected_text,sentence_contex
 2026-10-12T14:09:02+00:00,5984,11,thiatou,catu,bakir mo thiatou bopam dh dagno sonou way <en tank pdg>thiatou ngua sa bop nak,manual
 2026-10-12T14:09:02+00:00,3464,5,ma,leen ma,ooohhh kou nieuw ba def ndankbouléneu ma deugg,kept_oolel
 2026-10-12T14:09:02+00:00,3464,6,deugg,dëgg,ooohhh kou nieuw ba def ndankbouléneu ma deugg,lookup_candidate
+2026-12-17T13:45:33+00:00,3641,1,ibnou,ibnou,thiéy ibnou dama gua yerame sakh,memory_confirmed
+2026-12-17T13:45:34+00:00,10116,2,dé,de,​ dou degue dé,manual
+2026-12-17T13:45:34+00:00,3642,3,top,torop,son bi nhkna top,manual
+2026-12-17T13:45:34+00:00,5986,0,billahi,billahi,billahi el hadji ndiouga thiam borom keur bou niak kiliftéf la tchiim,restored_input
+2026-12-17T13:45:34+00:00,3468,0,damako,dama ko,damako diépi néhouma dra,manual
+2026-12-17T13:45:34+00:00,3468,2,néhouma,neexu ma,damako diépi néhouma dra,manual
+2026-12-17T13:45:34+00:00,3643,0,badian,bàjjan,badian kouri sa niari lane,manual
+2026-12-17T13:45:34+00:00,3643,1,kouri,kouri,badian kouri sa niari lane,restored_input
+2026-12-17T13:45:34+00:00,5988,0,naguen,na ngeen,naguen fekhe ba bou séri bi diekh,manual
+2026-12-17T13:45:34+00:00,5988,4,séri,série,naguen fekhe ba bou séri bi diekh,lookup_candidate
+2026-12-17T13:45:34+00:00,5988,6,diekh,jeex,naguen fekhe ba bou séri bi diekh,manual
+2026-12-17T13:45:34+00:00,10119,0,digue,di nga,digue ko am,manual
+2026-12-17T13:45:34+00:00,3470,2,dehh,de,man mi dehh néhouma bass mi,manual
+2026-12-17T13:45:34+00:00,3470,3,néhouma,neexu ma,man mi dehh néhouma bass mi,manual
+2026-12-17T13:45:34+00:00,3470,5,mi,mi,man mi dehh néhouma bass mi,restored_input
+2026-12-17T13:45:34+00:00,5989,1,moudjei,mujje,khalil moudjei nga sof ak sa médecine moderne nak mounane hôpital fater ni yow binga febarei hôpital fadioula,manual
+2026-12-17T13:45:34+00:00,5989,6,médecine moderne,médecine moderne,khalil moudjei nga sof ak sa médecine moderne nak mounane hôpital fater ni yow binga febarei hôpital fadioula,restored_input
+2026-12-17T13:45:34+00:00,5989,7,nak,nak,khalil moudjei nga sof ak sa médecine moderne nak mounane hôpital fater ni yow binga febarei hôpital fadioula,memory_confirmed
+2026-12-17T13:45:34+00:00,5989,10,fater,fàtte,khalil moudjei nga sof ak sa médecine moderne nak mounane hôpital fater ni yow binga febarei hôpital fadioula,manual
+2026-12-17T13:45:34+00:00,5989,14,febarei,feebare,khalil moudjei nga sof ak sa médecine moderne nak mounane hôpital fater ni yow binga febarei hôpital fadioula,manual
+2026-12-17T13:45:34+00:00,5989,16,fadioula,faju la,khalil moudjei nga sof ak sa médecine moderne nak mounane hôpital fater ni yow binga febarei hôpital fadioula,manual
+2026-12-17T13:45:34+00:00,10120,1,lamey,la may,nonou lamey énervé,manual
+2026-12-17T13:45:34+00:00,3472,2,soofer,soofe,nim ma soofer,manual
+2026-12-17T14:05:17+00:00,3646,3,bonne,bon,borom yaye yu bonne yi yeureunalen cheuut,manual
+2026-12-17T14:05:17+00:00,3646,5,yeureunalen,yërëm na,borom yaye yu bonne yi yeureunalen cheuut,manual
+2026-12-17T14:05:17+00:00,3646,6,cheuut,leen séttétét,borom yaye yu bonne yi yeureunalen cheuut,manual
+2026-12-17T14:05:17+00:00,10121,4,dh,de,ayyyy lolou bari na dh wagnil,memory_confirmed
+2026-12-17T14:05:17+00:00,3473,0,mbath,mbath,mbath gua sant sm domou baye gua,restored_input
+2026-12-17T14:05:17+00:00,3648,2,si guathia,gàcce,kou contane si guathia maman oumy bi rek lalal j'aime,manual
+2026-12-17T14:05:17+00:00,5992,8,xamna,xam na,ibnou mom nagn ko fadj mayko françoise rek xamna moko geuneu beug thi keur gui,memory_confirmed
+2026-12-17T14:05:17+00:00,5992,6,françoise,françoise,ibnou mom nagn ko fadj mayko françoise rek xamna moko geuneu beug thi keur gui,restored_input
+2026-12-17T14:05:17+00:00,5992,10,geuneu,gëna,ibnou mom nagn ko fadj mayko françoise rek xamna moko geuneu beug thi keur gui,manual
+2026-12-17T14:05:17+00:00,5993,0,khalil,khalil,khalil rek la bagn,memory_confirmed
+2026-12-17T14:05:17+00:00,5993,3,bagn,bañ,khalil rek la bagn,lookup_candidate
+2026-12-17T14:05:17+00:00,10124,3,leiyla,leiyla,es ce que dou leiyla,restored_input
+2026-12-17T14:05:17+00:00,3484,2,cafard,cafard,ki kom cafard tu sais deyyy dokh rek,restored_input
+2026-12-17T14:05:17+00:00,3484,5,deyyy,day,ki kom cafard tu sais deyyy dokh rek,manual
+2026-12-17T14:05:17+00:00,3650,3,ré,ree,bilaye li damako ré ba sone bilaye,manual
+2026-12-17T14:05:17+00:00,5994,0,nabou,nabou,nabou dama nèkh billaye kou mou nèkh lalal j’aime,memory_confirmed
+2026-12-17T14:05:17+00:00,5994,7,lalal,laalal,nabou dama nèkh billaye kou mou nèkh lalal j’aime,memory_confirmed
+2026-12-17T14:05:18+00:00,10125,4,déh,dëgg de,sii wax guain degue déh,manual
+2026-12-17T14:05:18+00:00,10125,0,sii,si,sii wax guain degue déh,manual
+2026-12-17T14:40:34+00:00,3651,10,dialika,dialika,wa mé khalil mi dioubo bi yomb neu torop vraiment dialika rek la yeureum,memory_confirmed
+2026-12-17T14:40:34+00:00,3651,13,yeureum,yërëm,wa mé khalil mi dioubo bi yomb neu torop vraiment dialika rek la yeureum,memory_confirmed
+2026-12-17T14:40:34+00:00,3651,2,khalil,khalil,wa mé khalil mi dioubo bi yomb neu torop vraiment dialika rek la yeureum,memory_confirmed
+2026-12-17T14:40:34+00:00,5997,1,bane,ban,li bane son la,lookup_candidate
+2026-12-17T14:40:34+00:00,10126,1,titt,tiit,da titt mom,lookup_candidate
+2026-12-17T14:40:35+00:00,3486,1,djitou,jiitu,mafiiiii djitou maye léne ma j aime wayyyyy,memory_confirmed
+2026-12-17T14:40:35+00:00,3486,0,mafiiiii,maa fi,mafiiiii djitou maye léne ma j aime wayyyyy,manual
+2026-12-17T14:40:35+00:00,3486,5,j aime,j'aime,mafiiiii djitou maye léne ma j aime wayyyyy,manual
+2026-12-17T14:40:35+00:00,3486,6,wayyyyy,waay,mafiiiii djitou maye léne ma j aime wayyyyy,manual
+2026-12-17T14:40:35+00:00,10127,0,guissagoul,gisagul,guissagoul dara sakh,manual
+2026-12-17T14:40:35+00:00,3487,4,tay,tey,khame nga lane la tay mou nékh,manual
+2026-12-17T14:40:35+00:00,6001,8,yapp,yab,salimata elle est très protectrice mom keine douko yapp,manual
+2026-12-17T14:40:35+00:00,10128,5,pour,pour,bilahi commentaire la don weur pour man bayi wo len di khel,memory_confirmed
+2026-12-17T14:40:35+00:00,10128,2,la,la,bilahi commentaire la don weur pour man bayi wo len di khel,manual
+2026-12-17T14:40:35+00:00,10128,10,di,ci,bilahi commentaire la don weur pour man bayi wo len di khel,manual
+2026-12-17T14:40:35+00:00,3488,4,aimé,aimé,ma ndieukeu commentaire kou aimé yallah na dem aldiana,restored_input
+2026-12-17T14:40:35+00:00,3488,8,aldiana,aljanna,ma ndieukeu commentaire kou aimé yallah na dem aldiana,lookup_candidate
+2026-12-17T14:40:35+00:00,3657,13,lale,la,mais cori thiam defoul dara danio ko piègé elle à regretter ma oumy rek lale warona feeniale,manual
+2026-12-17T14:40:35+00:00,3657,5,danio,da ñu,mais cori thiam defoul dara danio ko piègé elle à regretter ma oumy rek lale warona feeniale,manual
+2026-12-17T14:40:35+00:00,3657,14,warona,waroona,mais cori thiam defoul dara danio ko piègé elle à regretter ma oumy rek lale warona feeniale,manual
+2026-12-17T14:40:35+00:00,3657,15,feeniale,feeñal,mais cori thiam defoul dara danio ko piègé elle à regretter ma oumy rek lale warona feeniale,lookup_candidate
+2026-12-17T14:40:35+00:00,10129,4,nabou,nabou,li ladone wour motakhite nabou diomina,memory_confirmed
+2026-12-17T14:40:35+00:00,10129,5,diomina,jommi na,li ladone wour motakhite nabou diomina,manual
+2026-12-17T14:40:35+00:00,3658,0,amdy,amdy,amdy dé ndieurigneum beuri woul,restored_input
+2026-12-17T14:40:35+00:00,3658,1,dé ndieurigneum,de njariñam,amdy dé ndieurigneum beuri woul,manual
+2026-12-17T14:40:35+00:00,3658,2,beuri,bari,amdy dé ndieurigneum beuri woul,lookup_candidate
+2026-12-17T14:40:35+00:00,6006,4,ibnou,ibnou,kou yakame ti woone guis ibnou si épisode bi rek lale jeme,memory_confirmed
+2026-12-17T14:40:35+00:00,6006,9,lale,laal,kou yakame ti woone guis ibnou si épisode bi rek lale jeme,kept_oolel
+2026-12-17T14:40:35+00:00,6006,1,yakame,yàkkamtiwoon,kou yakame ti woone guis ibnou si épisode bi rek lale jeme,manual
+2026-12-17T14:40:35+00:00,6006,2,ti woone,gis,kou yakame ti woone guis ibnou si épisode bi rek lale jeme,manual
+2026-12-17T14:40:35+00:00,6006,10,jeme,j'aime,kou yakame ti woone guis ibnou si épisode bi rek lale jeme,manual
+2026-12-17T14:40:35+00:00,10130,2,mosoul lidianti,mësul lijjanti,en plus mosoul lidianti ibounou tite moko diap reek,manual
+2026-12-17T14:40:35+00:00,10130,3,ibounou,ibounou,en plus mosoul lidianti ibounou tite moko diap reek,restored_input
+2026-12-17T14:40:35+00:00,10130,4,tite,tiit,en plus mosoul lidianti ibounou tite moko diap reek,manual
+2026-12-17T14:40:35+00:00,3492,0,yena,yeena,yena guww nak,memory_confirmed
+2026-12-17T14:40:35+00:00,3492,1,guww,gaaw,yena guww nak,manual
+2026-12-17T14:52:31+00:00,10131,1,bayi,bàyyi,wouyy bayi wonn mako xéll kharal ma arriél ko,memory_confirmed
+2026-12-17T14:52:31+00:00,10131,3,mako,naa ko,wouyy bayi wonn mako xéll kharal ma arriél ko,manual
+2026-12-17T14:52:31+00:00,10131,7,arriél,arrière,wouyy bayi wonn mako xéll kharal ma arriél ko,manual
+2026-12-17T14:52:31+00:00,6008,3,lalale,laalal,kou contane rek lalale j aime,memory_confirmed
+2026-12-17T14:52:31+00:00,3495,1,guèdiawaye,guédiawaye,wa guèdiawaye âme guéne ndam,manual
+2026-12-17T14:52:31+00:00,3495,2,âme guéne,ngeen,wa guèdiawaye âme guéne ndam,manual
+2026-12-17T14:52:31+00:00,6009,2,ibnou,ibnou,kou yeureume ibnou thiam lalale j'aime,memory_confirmed
+2026-12-17T14:52:31+00:00,6009,4,lalale,laalal,kou yeureume ibnou thiam lalale j'aime,memory_confirmed
+2026-12-17T14:52:31+00:00,6009,1,yeureume,yërëm,kou yeureume ibnou thiam lalale j'aime,lookup_candidate
+2026-12-17T14:52:31+00:00,10133,1,nabou,nabou,guissèn nabou gueuye boumou def kanamam bi,memory_confirmed
+2026-12-17T14:52:31+00:00,10133,0,guissèn,gis ngeen,guissèn nabou gueuye boumou def kanamam bi,manual
+2026-12-17T14:52:31+00:00,10133,2,gueuye,gueye,guissèn nabou gueuye boumou def kanamam bi,manual
+2026-12-17T14:52:31+00:00,10133,3,boumou,nu mu,guissèn nabou gueuye boumou def kanamam bi,manual
+2026-12-17T14:52:31+00:00,3496,1,asmawou,asmawou,man asmawou rek la nop,restored_input
+2026-12-17T14:52:31+00:00,3496,4,nop,nob,man asmawou rek la nop,lookup_candidate
+2026-12-17T14:52:31+00:00,6011,0,coup,coup,coup dougouna nenako sa yo meirei takk diabar,restored_input
+2026-12-17T14:52:31+00:00,6011,2,nenako,nee na,coup dougouna nenako sa yo meirei takk diabar,manual
+2026-12-17T14:52:31+00:00,6011,3,sa,ko saa,coup dougouna nenako sa yo meirei takk diabar,manual
+2026-12-17T14:52:31+00:00,6011,4,yo,yo,coup dougouna nenako sa yo meirei takk diabar,restored_input
+2026-12-17T14:52:31+00:00,6011,5,meirei,meree,coup dougouna nenako sa yo meirei takk diabar,manual
+2026-12-17T14:52:31+00:00,10134,0,nabou,nabou,nabou dina diomi ky li woy yaye,memory_confirmed
+2026-12-17T14:52:31+00:00,10134,2,diomi,jommi,nabou dina diomi ky li woy yaye,manual
+2026-12-17T14:52:31+00:00,10134,5,woy,wuy,nabou dina diomi ky li woy yaye,manual
+2026-12-17T14:52:31+00:00,10134,6,yaye,yaay,nabou dina diomi ky li woy yaye,kept_oolel
+2026-12-17T14:52:32+00:00,6012,4,di,di,bakir mingui don chnger di gorgorlou vraiment kasse togne nako,kept_oolel
+2026-12-17T14:52:32+00:00,6012,5,gorgorlou,góor-góorlu,bakir mingui don chnger di gorgorlou vraiment kasse togne nako,lookup_candidate
+2026-12-17T14:52:32+00:00,6012,7,kasse,kasse,bakir mingui don chnger di gorgorlou vraiment kasse togne nako,restored_input
+2026-12-17T14:52:32+00:00,6012,8,togne,tooñ,bakir mingui don chnger di gorgorlou vraiment kasse togne nako,manual
