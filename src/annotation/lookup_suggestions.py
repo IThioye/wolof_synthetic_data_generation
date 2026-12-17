@@ -169,10 +169,20 @@ class LookupSuggestionIndex:
         french_lookup_path: Path,
         curated_lookup_path: Path,
         surnames_path: Path,
+        *,
+        allow_missing: bool = False,
         **kwargs,
     ) -> "LookupSuggestionIndex":
-        wolof = pd.read_csv(wolof_lookup_path, low_memory=False)
-        french = pd.read_csv(french_lookup_path, sep="\t", usecols=["1_Mot"], low_memory=False)
+        wolof = (
+            pd.DataFrame({"word": []})
+            if allow_missing and not wolof_lookup_path.is_file()
+            else pd.read_csv(wolof_lookup_path, low_memory=False)
+        )
+        french = (
+            []
+            if allow_missing and not french_lookup_path.is_file()
+            else pd.read_csv(french_lookup_path, sep="\t", usecols=["1_Mot"], low_memory=False)["1_Mot"]
+        )
         protected = set()
         if surnames_path.exists():
             protected.update(surnames_path.read_text(encoding="utf-8").splitlines())
@@ -185,7 +195,7 @@ class LookupSuggestionIndex:
                 if "entity_type" in curated.columns:
                     protected_mask |= ~curated["entity_type"].astype(str).str.upper().isin({"", "UNKNOWN"})
                 protected.update(curated.loc[protected_mask, "formal_token"].astype(str))
-        return cls(wolof, french["1_Mot"], protected_words=protected, **kwargs)
+        return cls(wolof, french, protected_words=protected, **kwargs)
 
     def _wolof_candidates(self, token: str, limit: int = 6) -> tuple[Candidate, ...]:
         variants = orthographic_variants(token)

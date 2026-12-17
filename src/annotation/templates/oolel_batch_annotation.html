@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oolel batch annotation</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='oolel_batch_annotation.css') }}">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div>
+        <p class="eyebrow">Oolel-assisted annotation</p>
+        <h1>Review by batch</h1>
+        <p class="muted">Twenty sentences, token correction, then a final sentence check.</p>
+      </div>
+
+      <ol class="steps" aria-label="Annotation workflow">
+        <li id="step-marker-1" class="active"><b>1</b><span>Select incorrect words</span></li>
+        <li id="step-marker-2"><b>2</b><span>Correct selected words</span></li>
+        <li id="step-marker-3"><b>3</b><span>Review complete sentences</span></li>
+      </ol>
+
+      <div class="progress-card">
+        <div><strong id="saved-count">&mdash;</strong><span>reviewed</span></div>
+        <div><strong id="remaining-count">&mdash;</strong><span>remaining</span></div>
+        <div class="progress-track"><span id="progress-bar"></span></div>
+        <small id="total-count">Loading&hellip;</small>
+      </div>
+
+      <div class="progress-card memory-card">
+        <div><strong id="memory-forms">&mdash;</strong><span>known forms</span></div>
+        <div><strong id="memory-count">&mdash;</strong><span>confirmations</span></div>
+        <small>Memory remains separate from the gold annotations.</small>
+      </div>
+
+      <p class="sidebar-note">A green preselection comes from an earlier human-confirmed correction. It still remains reviewable.</p>
+    </aside>
+
+    <main class="main-panel">
+      <div id="loading" class="state-card">Loading the next batch&hellip;</div>
+      <div id="empty-state" class="state-card hidden">
+        <h2>No pending Oolel suggestions</h2>
+        <p>Generate or append another frozen suggestion batch before continuing.</p>
+      </div>
+
+      <section id="phase-1" class="phase hidden">
+        <header class="page-header">
+          <div><p class="eyebrow">Step 1</p><h2>Select every incorrect Oolel replacement</h2></div>
+          <p>The buttons reproduce Oolel output. A wrongly split replacement is grouped when it aligns to one input word.</p>
+        </header>
+        <div id="sentence-list" class="sentence-list"></div>
+        <footer class="action-bar">
+          <span id="selection-summary"></span>
+          <button id="review-corrections" class="button primary" type="button">Correct selected words <span>&rarr;</span></button>
+        </footer>
+      </section>
+
+      <section id="phase-2" class="phase hidden">
+        <header class="page-header">
+          <div><p class="eyebrow">Step 2</p><h2>Correct the selected word</h2></div>
+          <p id="correction-counter"></p>
+        </header>
+        <article class="correction-card">
+          <div class="context-block">
+            <span>Input sentence</span>
+            <p id="correction-input-context"></p>
+          </div>
+          <div class="context-block oolel-context-block">
+            <span>Oolel sentence</span>
+            <p id="correction-oolel-context"></p>
+          </div>
+          <div id="oolel-alignment-panel" class="oolel-alignment-panel"></div>
+          <div class="token-focus"><span>Selected Oolel replacement</span><strong id="observed-token"></strong></div>
+          <div id="memory-panel" class="memory-panel hidden"></div>
+          <div>
+            <span class="field-label">Candidates</span>
+            <div id="candidate-list" class="candidate-list"></div>
+          </div>
+          <label class="correction-input">
+            <span class="field-label">Final correction</span>
+            <input id="correction-value" type="text" autocomplete="off" spellcheck="false" placeholder="Type a correction or select a candidate">
+          </label>
+          <button id="delete-token" class="button text-button" type="button">Delete this token</button>
+          <p id="correction-message" class="inline-message"></p>
+        </article>
+        <footer class="action-bar">
+          <button id="back-to-selection" class="button secondary" type="button">Back to selection</button>
+          <div class="right-actions">
+            <button id="previous-correction" class="button secondary" type="button">Previous</button>
+            <button id="next-correction" class="button primary" type="button">Confirm &amp; next <span>&rarr;</span></button>
+          </div>
+        </footer>
+      </section>
+
+      <section id="phase-3" class="phase hidden">
+        <header class="page-header">
+          <div><p class="eyebrow">Step 3</p><h2>Review each complete sentence</h2></div>
+          <p>This final pass is the gold reference. Fix spacing or contextual errors here.</p>
+        </header>
+        <div id="final-review-list" class="final-review-list"></div>
+        <footer class="action-bar">
+          <button id="back-to-corrections" class="button secondary" type="button">Back</button>
+          <div class="right-actions">
+            <span id="save-message" class="inline-message"></span>
+            <button id="save-batch" class="button primary" type="button">Save batch &amp; continue <span>&rarr;</span></button>
+          </div>
+        </footer>
+      </section>
+    </main>
+  </div>
+  <script src="{{ url_for('static', filename='oolel_batch_annotation.js') }}"></script>
+</body>
+</html>

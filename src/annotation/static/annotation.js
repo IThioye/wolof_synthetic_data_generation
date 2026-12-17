@@ -17,6 +17,8 @@ const els = {
   tokenDetails: document.querySelector("#token-details"),
   manualSentence: document.querySelector("#manual-sentence"),
   autoSentence: document.querySelector("#auto-sentence"),
+  suggestionLabel: document.querySelector("#suggestion-label"),
+  suggestionProvenance: document.querySelector("#suggestion-provenance"),
   changeSummary: document.querySelector("#change-summary"),
   saveButton: document.querySelector("#save-button"),
   saveMessage: document.querySelector("#save-message"),
@@ -160,16 +162,24 @@ function renderRecord(record) {
   els.recordNumber.textContent = `Comment #${record.source_index} · position ${record.position}`;
   els.comment.textContent = record.comment;
   els.autoSentence.textContent = record.auto_sentence;
-  // Start from the observed text to avoid silently anchoring the annotator to
-  // a noisy fuzzy-match suggestion. Good suggestions remain one click away.
-  els.manualSentence.value = record.comment;
+  const isOolel = record.suggestion_provider === "oolel_corrector";
+  // The dedicated Oolel campaign explicitly reviews model output. Ordinary
+  // lookup campaigns still start from the observed text to avoid anchoring.
+  els.manualSentence.value = isOolel ? record.auto_sentence : record.comment;
+  els.suggestionLabel.textContent = isOolel
+    ? "Oolel-Corrector proposal — human review required"
+    : "Automatic suggestion";
+  const provenance = record.suggestion_provenance || {};
+  els.suggestionProvenance.textContent = isOolel
+    ? `${provenance.model_id || "Oolel-Corrector"} · revision ${(provenance.revision || "unknown").slice(0, 12)} · prompt ${(provenance.prompt_sha256 || "unknown").slice(0, 10)} · never saved automatically`
+    : "";
   const changeText = record.suggested_change_count === 1
     ? "1 lookup change"
     : `${record.suggested_change_count} lookup changes`;
   const reviewText = record.review_token_count === 1
     ? "1 token to review"
     : `${record.review_token_count} tokens to review`;
-  els.changeSummary.textContent = `${changeText} · ${reviewText}`;
+  els.changeSummary.textContent = `${isOolel ? "Oolel sentence proposal · " : ""}${changeText} · ${reviewText}`;
   document.querySelector('input[name="status"][value="keep"]').checked = true;
   els.tokenDetails.open = false;
 
@@ -243,7 +253,9 @@ function applyLearnedUpdates(record, updates) {
     row.category = "learned_correction";
     row.reason = "One previously confirmed human correction";
   });
-  record.auto_sentence = replaceSurfaceWords(record.comment, record.token_rows.map((row) => row.auto));
+  if (record.suggestion_provider !== "oolel_corrector") {
+    record.auto_sentence = replaceSurfaceWords(record.comment, record.token_rows.map((row) => row.auto));
+  }
   record.suggested_change_count = record.token_rows.filter((row) => row.changed).length;
   record.review_token_count = record.token_rows.filter((row) => row.review_required).length;
   return record;

@@ -1,6 +1,7 @@
 import csv
 import difflib
 import json
+import os
 import re
 import threading
 from datetime import datetime, timezone
@@ -37,8 +38,16 @@ from config import (
 
 try:
     from .lookup_suggestions import LookupSuggestionIndex
+    from .oolel_assistance import (
+        load_suggestion_cache,
+        validate_suggestion_for_comment,
+    )
 except ImportError:
     from annotation.lookup_suggestions import LookupSuggestionIndex
+    from annotation.oolel_assistance import (
+        load_suggestion_cache,
+        validate_suggestion_for_comment,
+    )
 
 GOLD_COLUMNS = [
     "source_index",
@@ -100,6 +109,21 @@ def interleave_comments_by_video(comments):
 
 
 def load_comments():
+    batch_candidates = os.environ.get(
+        "PFE_ANNOTATION_BATCH_CANDIDATES_PATH", ""
+    ).strip()
+    if batch_candidates:
+        candidates = pd.read_csv(
+            batch_candidates, usecols=["source_index", "comment", "video_url"],
+            keep_default_na=False,
+        )
+        candidates["source_index"] = candidates["source_index"].astype(int)
+        if candidates["source_index"].duplicated().any():
+            raise ValueError("Duplicate source_index in the batch candidate file")
+        return interleave_comments_by_video(
+            candidates.rename(columns={"comment": "clean_comment"})
+        )
+
     if CHECKPOINT_PATH.exists() and CLEAN_COMMENTS_PATH.exists():
         clean_df = pd.read_csv(CLEAN_COMMENTS_PATH).reset_index()
         checkpoint_df = pd.read_csv(CHECKPOINT_PATH)
@@ -204,11 +228,15 @@ def load_learned_corrections(existing_annotations=None):
 
 
 def load_lookup_suggestion_index():
+    # A portable, already-prepared batch still works with its correction
+    # memory if one or both external dictionary files are absent.
+    portable_batch = bool(os.environ.get("PFE_ANNOTATION_BATCH_CANDIDATES_PATH", "").strip())
     return LookupSuggestionIndex.from_files(
         WOLOF_LOOKUP_SOURCE_PATH,
         FRENCH_WORDLIST_PATH,
         FORMAL_TOKEN_LOOKUP_PATH,
         SENEGALESE_SURNAMES_PATH,
+        allow_missing=portable_batch,
         max_distance_ratio=ANNOTATION_MAX_DISTANCE_RATIO,
         min_candidate_margin=ANNOTATION_MIN_CANDIDATE_MARGIN,
         french_ambiguity_margin=ANNOTATION_FRENCH_AMBIGUITY_MARGIN,
@@ -331,6 +359,31 @@ class AnnotationService:
         self.lookup_index = load_lookup_suggestion_index()
         self.lock = threading.RLock()
 
+        suggestions_path = os.environ.get(
+            "PFE_ANNOTATION_SENTENCE_SUGGESTIONS_PATH", ""
+        ).strip()
+        self.external_sentence_suggestions = (
+            load_suggestion_cache(suggestions_path) if suggestions_path else {}
+        )
+        if suggestions_path:
+            if not self.external_sentence_suggestions:
+                raise ValueError(
+                    "The configured Oolel suggestion cache has no successful rows"
+                )
+            available = set(self.comments["source_index"].astype(int))
+            missing = set(self.external_sentence_suggestions).difference(available)
+            if missing:
+                raise ValueError(
+                    "Oolel suggestions reference unknown source indices: "
+                    f"{sorted(missing)[:5]}"
+                )
+            ordered_ids = list(self.external_sentence_suggestions)
+            self.comments = (
+                self.comments.set_index("source_index", drop=False)
+                .loc[ordered_ids]
+                .reset_index(drop=True)
+            )
+
         existing = load_existing_annotations()
         active_existing = _load_csv_if_present(GOLD_OUTPUT_PATH)
         self.campaign_annotated_ids = (
@@ -446,6 +499,19 @@ class AnnotationService:
             auto_tokens.append(auto)
         return replace_surface_words(text, auto_tokens), rows
 
+    def sentence_suggestion(self, source_index, comment, lookup_sentence):
+        cached = getattr(self, "external_sentence_suggestions", {}).get(
+            int(source_index)
+        )
+        if not cached:
+            return lookup_sentence, "lookup", {}
+        suggestion = validate_suggestion_for_comment(cached, comment)
+        return suggestion, "oolel_corrector", {
+            "model_id": cached.get("model_id", ""),
+            "revision": cached.get("requested_revision", ""),
+            "prompt_sha256": cached.get("system_prompt_sha256", ""),
+        }
+
     def progress(self):
         with self.lock:
             total = len(self.comments)
@@ -513,7 +579,10 @@ class AnnotationService:
         video_url = str(current.get("video_url", ""))
         if video_url == "nan":
             video_url = ""
-        auto_sentence, token_rows = self.analyze(comment)
+        lookup_sentence, token_rows = self.analyze(comment)
+        auto_sentence, suggestion_provider, suggestion_provenance = (
+            self.sentence_suggestion(source_index, comment, lookup_sentence)
+        )
         with self.lock:
             latest = self.latest_by_id.get(source_index)
             latest_status = latest.get("status", "") if latest else ""
@@ -523,6 +592,8 @@ class AnnotationService:
             "comment": comment,
             "video_url": video_url,
             "auto_sentence": auto_sentence,
+            "suggestion_provider": suggestion_provider,
+            "suggestion_provenance": suggestion_provenance,
             "token_rows": token_rows,
             "already_annotated": latest is not None,
             "latest_status": latest_status,
@@ -548,7 +619,10 @@ class AnnotationService:
         token_rows = payload.get("token_rows")
         if not isinstance(token_rows, list):
             raise ValueError("token_rows must be a list")
-        server_auto_sentence, analysis_rows = self.analyze(comment)
+        lookup_sentence, analysis_rows = self.analyze(comment)
+        server_auto_sentence, _, _ = self.sentence_suggestion(
+            source_index, comment, lookup_sentence
+        )
         expected_tokens = [row["token"] for row in analysis_rows]
         received_tokens = [str(row.get("token", "")) for row in token_rows]
         if received_tokens != expected_tokens:
