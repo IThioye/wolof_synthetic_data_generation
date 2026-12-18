@@ -292,3 +292,130 @@ saved_utc,source_index,token_index,observed_token,corrected_text,sentence_contex
 2026-12-17T14:52:32+00:00,6012,5,gorgorlou,góor-góorlu,bakir mingui don chnger di gorgorlou vraiment kasse togne nako,lookup_candidate
 2026-12-17T14:52:32+00:00,6012,7,kasse,kasse,bakir mingui don chnger di gorgorlou vraiment kasse togne nako,restored_input
 2026-12-17T14:52:32+00:00,6012,8,togne,tooñ,bakir mingui don chnger di gorgorlou vraiment kasse togne nako,manual
+2026-12-18T09:07:09+00:00,3672,1,mo,moo,bakir mo dof ak situation noumou démé yeup mou nane ah kone mama oumouya liguéye pour ma ndaw,memory_confirmed
+2026-12-18T09:07:09+00:00,3672,14,pour,pour,bakir mo dof ak situation noumou démé yeup mou nane ah kone mama oumouya liguéye pour ma ndaw,memory_confirmed
+2026-12-18T09:07:09+00:00,3672,5,noumou,nu mu,bakir mo dof ak situation noumou démé yeup mou nane ah kone mama oumouya liguéye pour ma ndaw,manual
+2026-12-18T09:07:09+00:00,3672,6,démé,deme,bakir mo dof ak situation noumou démé yeup mou nane ah kone mama oumouya liguéye pour ma ndaw,manual
+2026-12-18T09:07:09+00:00,3672,9,nane,naan,bakir mo dof ak situation noumou démé yeup mou nane ah kone mama oumouya liguéye pour ma ndaw,manual
+2026-12-18T09:07:09+00:00,3499,0,nouyoulma,nuyul ma,nouyoulma balla gaye soko guissé té nganiko nioun ak mom juska l'éternité,manual
+2026-12-18T09:07:09+00:00,3499,6,nganiko,nga ni,nouyoulma balla gaye soko guissé té nganiko nioun ak mom juska l'éternité,manual
+2026-12-18T09:07:09+00:00,3499,10,juska,jusqu'à,nouyoulma balla gaye soko guissé té nganiko nioun ak mom juska l'éternité,manual
+2026-12-18T09:07:09+00:00,3673,2,nabou,nabou,ken d’où nabou gueye kham nani moye meilleur,memory_confirmed
+2026-12-18T09:07:09+00:00,3673,3,gueye,gueye,ken d’où nabou gueye kham nani moye meilleur,memory_confirmed
+2026-12-18T09:07:09+00:00,6015,9,yaye,yaay yàlla,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı,kept_oolel
+2026-12-18T09:07:09+00:00,6015,2,loumou,lu mu,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı,manual
+2026-12-18T09:07:09+00:00,6015,6,ndeysane gnı,ndeysaan,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı,manual
+2026-12-18T09:07:09+00:00,6015,19,aldjana,aljanna,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı,lookup_candidate
+2026-12-18T09:07:09+00:00,6015,17,lene,leen xaare,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı,manual
+2026-12-18T09:07:09+00:00,10137,0,mo,moo,mo raye séne yaye,memory_confirmed
+2026-12-18T09:07:09+00:00,3500,2,walo,waalo,première commentaire wa walo amguene dame,manual
+2026-12-18T09:07:09+00:00,3500,4,dame,ndam,première commentaire wa walo amguene dame,manual
+2026-12-18T09:07:09+00:00,3674,1,way,waay,lou way def se bope,memory_confirmed
+2026-12-18T09:07:09+00:00,3501,2,serigne,serigne,kou begue serigne touba rek,memory_confirmed
+2026-12-18T09:07:09+00:00,3501,3,touba,touba,kou begue serigne touba rek,restored_input
+2026-12-18T09:07:09+00:00,6017,0,wakhouma,waxu ma,wakhouma lolou ana kouy diangal bakir nassaran lawakh,manual
+2026-12-18T09:07:09+00:00,3502,0,gaw,gaaw,gaw guene dh,memory_confirmed
+2026-12-18T09:07:09+00:00,3502,1,guene,ngeen,gaw guene dh,manual
+2026-12-18T09:07:09+00:00,3678,0,non,non,non khalile mane na joué théâtre bly mais dangéne ko wara youbou mou jouer film,memory_confirmed
+2026-12-18T09:07:09+00:00,3678,5,bly,billaay,non khalile mane na joué théâtre bly mais dangéne ko wara youbou mou jouer film,manual
+2026-12-18T09:07:09+00:00,3678,10,youbou,yóbbu,non khalile mane na joué théâtre bly mais dangéne ko wara youbou mou jouer film,manual
+2026-12-18T09:07:09+00:00,3678,12,jouer,jouer,non khalile mane na joué théâtre bly mais dangéne ko wara youbou mou jouer film,restored_input
+2026-12-18T09:16:03+00:00,3679,7,meunti,mu mënti,sadikh aime trop son père mome lou meunti khew papa dji lay djeuk lidianeti,lookup_candidate
+2026-12-18T09:16:03+00:00,3679,12,djeuk,njëkk,sadikh aime trop son père mome lou meunti khew papa dji lay djeuk lidianeti,manual
+2026-12-18T09:16:03+00:00,10141,0,guissaguoul,gisagul,guissaguoul darra sakhh damako moudji yeureum nakh surprise bikay khar,manual
+2026-12-18T09:16:03+00:00,10141,5,yeureum nakh,yërëm,guissaguoul darra sakhh damako moudji yeureum nakh surprise bikay khar,manual
+2026-12-18T09:16:03+00:00,3504,1,dji tou,jiitu,mafi dji tou,manual
+2026-12-18T09:16:04+00:00,10142,0,tite,tiit,tite mane n'a louné,memory_confirmed
+2026-12-18T09:16:04+00:00,3505,2,tay,tey,mafi ndieuk tay maye lén ma j’aime,memory_confirmed
+2026-12-18T09:16:04+00:00,3688,0,sokhna,sokhna,sokhna sa khôl bakhna khalil vrai égoïste gua chim,memory_confirmed
+2026-12-18T09:16:04+00:00,3688,1,sa,sa,sokhna sa khôl bakhna khalil vrai égoïste gua chim,kept_oolel
+2026-12-18T09:16:04+00:00,3688,3,bakhna,baax na,sokhna sa khôl bakhna khalil vrai égoïste gua chim,manual
+2026-12-18T09:16:04+00:00,3688,8,chim,cim,sokhna sa khôl bakhna khalil vrai égoïste gua chim,lookup_candidate
+2026-12-18T09:16:04+00:00,6023,1,yeureume,yërëm,ibnou yeureume nako nak bilahi,memory_confirmed
+2026-12-18T09:16:04+00:00,6023,2,nako,naa ko,ibnou yeureume nako nak bilahi,manual
+2026-12-18T09:16:04+00:00,10143,0,amin,amiin,amin sangue bi,lookup_candidate
+2026-12-18T09:16:04+00:00,3506,2,djitou,jiitu,wouy mafi djitou,memory_confirmed
+2026-12-18T09:16:04+00:00,3506,1,mafi,ma fi,wouy mafi djitou,manual
+2026-12-18T09:16:04+00:00,3689,3,léxou,léxou,wa mais ani léxou nm nako lol,restored_input
+2026-12-18T09:16:04+00:00,3689,4,nm,namm,wa mais ani léxou nm nako lol,manual
+2026-12-18T09:16:04+00:00,3689,5,nako,naa ko,wa mais ani léxou nm nako lol,manual
+2026-12-18T09:16:04+00:00,6024,0,non,non,non nabou gueuye dinama ray,memory_confirmed
+2026-12-18T09:16:04+00:00,6024,4,ray,rey,non nabou gueuye dinama ray,manual
+2026-12-18T09:16:04+00:00,3507,1,djitou,jiitu,mafi djitou taye des cœur,memory_confirmed
+2026-12-18T09:16:04+00:00,3507,4,cœur,cœurs,mafi djitou taye des cœur,kept_oolel
+2026-12-18T09:16:04+00:00,3507,2,taye,tey,mafi djitou taye des cœur,manual
+2026-12-18T09:16:04+00:00,10145,0,kharall,xaaral,kharall ma tppou cas,manual
+2026-12-18T09:16:04+00:00,10145,2,tppou,topp,kharall ma tppou cas,manual
+2026-12-18T09:59:29+00:00,3693,4,dé,de,amdi wor negn thi wakh dé,memory_confirmed
+2026-12-18T09:59:29+00:00,3693,0,amdi,amdi,amdi wor negn thi wakh dé,restored_input
+2026-12-18T09:59:29+00:00,3693,1,wor negn,war nañu ci,amdi wor negn thi wakh dé,manual
+2026-12-18T09:59:29+00:00,3693,2,thi,wax,amdi wor negn thi wakh dé,manual
+2026-12-18T09:59:29+00:00,6028,2,euboul,ëmbul,wa djalika euboul wone,manual
+2026-12-18T09:59:29+00:00,10146,2,bah,ba,nakh nganu bah dieul sunuy aime hoi,manual
+2026-12-18T09:59:29+00:00,10146,5,aime,aime,nakh nganu bah dieul sunuy aime hoi,restored_input
+2026-12-18T09:59:30+00:00,10147,0,nabou,nabou,nabou dh dafa xoullly beutt yi ndaxxx tiit,memory_confirmed
+2026-12-18T09:59:30+00:00,10147,1,dh,de,nabou dh dafa xoullly beutt yi ndaxxx tiit,memory_confirmed
+2026-12-18T09:59:30+00:00,3513,2,may len,may leen,premier commentaire may len ma jaime,manual
+2026-12-18T09:59:30+00:00,3701,0,taye,tey,taye mom dama tardé,memory_confirmed
+2026-12-18T09:59:30+00:00,6030,1,soukou,sukkub,cheuuuu soukou barik bi lanla on peut même pas pleuré en paix,kept_oolel
+2026-12-18T09:59:30+00:00,6030,0,cheuuuu,séttétét,cheuuuu soukou barik bi lanla on peut même pas pleuré en paix,manual
+2026-12-18T09:59:30+00:00,6032,1,damakà,dama ka,inoubliable damakà yerem,manual
+2026-12-18T09:59:30+00:00,10149,10,titt,tiit,depuis quand la niouy diw café si mbourou ah médusa titt na nk,memory_confirmed
+2026-12-18T09:59:30+00:00,10149,11,na nk,na nak,depuis quand la niouy diw café si mbourou ah médusa titt na nk,manual
+2026-12-18T09:59:30+00:00,3515,2,djitou,jiitu,ma fi djitou,memory_confirmed
+2026-12-18T09:59:30+00:00,10150,3,diwalléne,diwal leen,khalé yi ma diwalléne sen mbourou yi café walla ma oumy dou nite,manual
+2026-12-18T10:09:54+00:00,6034,3,deg,dégg,salimata yakar na deg na lénne,manual
+2026-12-18T10:09:54+00:00,10151,4,dogua,dooga,ibn thiam mogui may dogua nékh si serie bi,manual
+2026-12-18T10:09:54+00:00,10151,6,si serie,ci série,ibn thiam mogui may dogua nékh si serie bi,manual
+2026-12-18T10:09:54+00:00,10152,3,magne,na ñu,wa senegal beug magne théâtre,manual
+2026-12-18T10:09:54+00:00,10152,4,théâtre,théâtre,wa senegal beug magne théâtre,restored_input
+2026-12-18T10:09:54+00:00,3518,2,ndiekzuh,njëkk,ma fi ndiekzuh barangou,manual
+2026-12-18T10:09:54+00:00,3518,3,barangou,bërëngu,ma fi ndiekzuh barangou,lookup_candidate
+2026-12-18T10:09:54+00:00,10153,0,khalil,khalil,khalil dina féne ba niakk niari diabaram yi,memory_confirmed
+2026-12-18T10:09:54+00:00,10153,2,féne,fen,khalil dina féne ba niakk niari diabaram yi,manual
+2026-12-18T10:09:54+00:00,3519,1,djitou,jiitu,esk djitou wouma fi,memory_confirmed
+2026-12-18T10:09:54+00:00,3519,0,esk,est-ce que,esk djitou wouma fi,manual
+2026-12-18T10:09:54+00:00,3519,2,wouma,wu ma,esk djitou wouma fi,manual
+2026-12-18T10:09:55+00:00,10154,6,lalal,laalal,bientôt gamou jj kouy tidiane rek lalal,memory_confirmed
+2026-12-18T10:09:55+00:00,10154,1,gamou,gàmmu,bientôt gamou jj kouy tidiane rek lalal,lookup_candidate
+2026-12-18T10:09:55+00:00,10154,3,kouy,kuy,bientôt gamou jj kouy tidiane rek lalal,lookup_candidate
+2026-12-18T10:09:55+00:00,10154,4,tidiane,tidiane,bientôt gamou jj kouy tidiane rek lalal,restored_input
+2026-12-18T10:09:55+00:00,6039,6,way,waay,no bakir waroul won df erreur way ak loumou dathie yeup,memory_confirmed
+2026-12-18T10:09:55+00:00,6039,9,dathie,daj,no bakir waroul won df erreur way ak loumou dathie yeup,manual
+2026-12-18T10:26:34+00:00,10156,2,café,café,ma diwala café wala,memory_confirmed
+2026-12-18T10:26:34+00:00,10156,1,diwala,diwal la,ma diwala café wala,manual
+2026-12-18T10:26:35+00:00,3714,0,non,non,non bakir dina ma ray,memory_confirmed
+2026-12-18T10:26:35+00:00,3714,4,ray,rey,non bakir dina ma ray,memory_confirmed
+2026-12-18T10:26:35+00:00,6040,0,tay,tey,tay awa cheikh amga but,memory_confirmed
+2026-12-18T10:26:35+00:00,10157,10,thi,ci,s mountakha yalla nafi yag téwer amiiine rek la soh la thi commentaires yi svp,kept_oolel
+2026-12-18T10:26:35+00:00,10157,5,téwer,te wér,s mountakha yalla nafi yag téwer amiiine rek la soh la thi commentaires yi svp,manual
+2026-12-18T10:26:35+00:00,10157,6,amiiine,amiin,s mountakha yalla nafi yag téwer amiiine rek la soh la thi commentaires yi svp,lookup_candidate
+2026-12-18T10:26:35+00:00,10157,11,commentaires,commentaires,s mountakha yalla nafi yag téwer amiiine rek la soh la thi commentaires yi svp,restored_input
+2026-12-18T10:26:35+00:00,10158,12,ray,rey,ibnou thiam va enfin retrouver la raisonwayei nabou gueye tmt kih dinama ray,memory_confirmed
+2026-12-18T10:26:35+00:00,10158,6,raisonwayei,raison waaye,ibnou thiam va enfin retrouver la raisonwayei nabou gueye tmt kih dinama ray,manual
+2026-12-18T10:26:35+00:00,10158,9,tmt,tamit,ibnou thiam va enfin retrouver la raisonwayei nabou gueye tmt kih dinama ray,manual
+2026-12-18T10:26:35+00:00,3716,10,motkh,moo tax,ndeye sans j'ai tellement pitié de khalil et laila li motkh gnounan wadiour warna di soraré ndjiabotam si lép loumouy déf,manual
+2026-12-18T10:26:35+00:00,3716,12,wadiour,waa-jur,ndeye sans j'ai tellement pitié de khalil et laila li motkh gnounan wadiour warna di soraré ndjiabotam si lép loumouy déf,lookup_candidate
+2026-12-18T10:26:35+00:00,3716,15,soraré,sóoraale,ndeye sans j'ai tellement pitié de khalil et laila li motkh gnounan wadiour warna di soraré ndjiabotam si lép loumouy déf,manual
+2026-12-18T10:26:35+00:00,10159,0,mafi,maa fi,mafi djitou téy,kept_oolel
+2026-12-18T10:26:35+00:00,10159,1,djitou,jiitu,mafi djitou téy,memory_confirmed
+2026-12-18T10:26:35+00:00,10159,2,téy,tey,mafi djitou téy,lookup_candidate
+2026-12-18T10:26:35+00:00,6043,2,taye,tey,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur,memory_confirmed
+2026-12-18T10:26:35+00:00,6043,14,th,te,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur,memory_confirmed
+2026-12-18T10:26:35+00:00,6043,38,aldiana,aljanna,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur,memory_confirmed
+2026-12-18T10:26:35+00:00,6043,3,toyal,tooyal,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur,manual
+2026-12-18T10:26:35+00:00,6043,15,kharco,xaare ko,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur,manual
+2026-12-18T10:26:35+00:00,6043,16,al dianna,aljanna,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur,manual
+2026-12-18T10:26:35+00:00,6043,20,nam,nak,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur,manual
+2026-12-18T10:26:35+00:00,6043,21,khawmaco,xaw ma,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur,manual
+2026-12-18T10:26:35+00:00,6043,27,ligniye,li ñuy,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur,manual
+2026-12-18T10:26:35+00:00,6043,28,sédé,seede wone,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur,manual
+2026-12-18T10:26:35+00:00,6043,29,wanenaco,na ko,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur,manual
+2026-12-18T10:26:35+00:00,3719,9,ibnou,ibnou,oh lala lala vraiment ins je vie ma joie nn ibnou thiam à vie way ae fasseh nagn sorcière bi nk,memory_confirmed
+2026-12-18T10:26:35+00:00,6044,1,uomou,oumou,maman uomou sadigue na,manual
+2026-12-18T10:26:35+00:00,6044,2,sadigue,sadique,maman uomou sadigue na,lookup_candidate
+2026-12-18T10:26:35+00:00,3721,4,cœur,cœurs,ibnou maye léneko ay cœur,manual
+2026-12-18T10:26:35+00:00,6045,0,nabou,nabou,nabou néna dama amé ballonnement,memory_confirmed
+2026-12-18T10:26:35+00:00,6045,1,néna,nee na,nabou néna dama amé ballonnement,memory_confirmed
+2026-12-18T10:26:35+00:00,6045,3,amé,ame,nabou néna dama amé ballonnement,manual
+2026-12-18T10:26:35+00:00,10162,2,ded dh,déet de,douma ni ded dh,manual

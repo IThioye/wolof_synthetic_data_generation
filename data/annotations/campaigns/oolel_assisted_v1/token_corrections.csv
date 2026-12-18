@@ -734,3 +734,338 @@ source_index,informal_token,formal_token,category,comment
 3498,yalla,yàlla,protected,yalla na niepou am diamou
 3498,niepou,ñépp,unresolved,yalla na niepou am diamou
 3498,diamou,jàmm,learned_correction,yalla na niepou am diamou
+3672,mo,moo,ambiguous_learned,bakir mo dof ak situation noumou démé yeup mou nane ah kone mama oumouya liguéye pour ma ndaw
+3672,noumou,nu mu,unresolved,bakir mo dof ak situation noumou démé yeup mou nane ah kone mama oumouya liguéye pour ma ndaw
+3672,démé,deme,french_exact,bakir mo dof ak situation noumou démé yeup mou nane ah kone mama oumouya liguéye pour ma ndaw
+3672,yeup,yépp,learned_correction,bakir mo dof ak situation noumou démé yeup mou nane ah kone mama oumouya liguéye pour ma ndaw
+3672,mou,mu,french_exact,bakir mo dof ak situation noumou démé yeup mou nane ah kone mama oumouya liguéye pour ma ndaw
+3672,nane,naan,unresolved,bakir mo dof ak situation noumou démé yeup mou nane ah kone mama oumouya liguéye pour ma ndaw
+3672,kone,kon,learned_correction,bakir mo dof ak situation noumou démé yeup mou nane ah kone mama oumouya liguéye pour ma ndaw
+3672,oumouya,oumou ya,unresolved,bakir mo dof ak situation noumou démé yeup mou nane ah kone mama oumouya liguéye pour ma ndaw
+3672,liguéye,liggéey,learned_correction,bakir mo dof ak situation noumou démé yeup mou nane ah kone mama oumouya liguéye pour ma ndaw
+10136,mane,man,protected,mane mii sakh dama tiit café nak elle était effrayée
+10136,mii,mi,wolof_formal,mane mii sakh dama tiit café nak elle était effrayée
+10136,sakh,sax,learned_correction,mane mii sakh dama tiit café nak elle était effrayée
+3499,nouyoulma,nuyul ma,unresolved,nouyoulma balla gaye soko guissé té nganiko nioun ak mom juska l'éternité.
+3499,soko,so ko gisee te,unresolved,nouyoulma balla gaye soko guissé té nganiko nioun ak mom juska l'éternité.
+3499,guissé,nga,unresolved,nouyoulma balla gaye soko guissé té nganiko nioun ak mom juska l'éternité.
+3499,té,ni,french_exact,nouyoulma balla gaye soko guissé té nganiko nioun ak mom juska l'éternité.
+3499,nganiko,ko,unresolved,nouyoulma balla gaye soko guissé té nganiko nioun ak mom juska l'éternité.
+3499,nioun,ñun,learned_correction,nouyoulma balla gaye soko guissé té nganiko nioun ak mom juska l'éternité.
+3499,mom,moom,ambiguous_learned,nouyoulma balla gaye soko guissé té nganiko nioun ak mom juska l'éternité.
+3499,juska,jusqu'à,unresolved,nouyoulma balla gaye soko guissé té nganiko nioun ak mom juska l'éternité.
+3673,ken,kenn,ambiguous_learned,ken d’où nabou gueye kham nani moye meilleur
+3673,d’où,du,unresolved,ken d’où nabou gueye kham nani moye meilleur
+3673,kham,xam naa,learned_correction,ken d’où nabou gueye kham nani moye meilleur
+3673,nani,ni,unresolved,ken d’où nabou gueye kham nani moye meilleur
+3673,moye,mooy,unresolved,ken d’où nabou gueye kham nani moye meilleur
+6015,ohhh,ooh ibnou lu,learned_correction,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı
+6015,ıbnou,mu,unresolved,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı
+6015,loumou,wax,unresolved,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı
+6015,wah,daw,ambiguous_learned,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı
+6015,dawna,na,unresolved,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı
+6015,ndeysane,ndeysaan ñi ñakk,learned_correction,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı
+6015,gnı,seen,unresolved,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı
+6015,gnak,yaay,unresolved,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı
+6015,sen,yàlla,french_exact,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı
+6015,yaye,na,protected,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı
+6015,yalnalene,leen,unresolved,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı
+6015,yalla,yàlla,protected,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı
+6015,maye,may,ambiguous_exact,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı
+6015,holou,xolu,unresolved,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı
+6015,mougne,muñ,unresolved,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı
+6015,t,te,french_exact,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı
+6015,yalla,yàlla,protected,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı
+6015,yeureum,yërëm,learned_correction,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı
+6015,lene,leen,unresolved,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı
+6015,harer,xaare,unresolved,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı
+6015,lene,leen,unresolved,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı
+6015,aldjana,aljanna,unresolved,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı
+6015,fırdawsı,firdawsi,unresolved,ohhh ıbnou loumou wah dawna yaram ndeysane gnı gnak sen yaye yalnalene yalla maye holou mougne t yalla yeureum lene harer lene aldjana fırdawsı
+10137,mo,moo,ambiguous_learned,mo raye séne yaye
+10137,raye,rey,french_exact,mo raye séne yaye
+10137,séne,seen,unresolved,mo raye séne yaye
+10137,yaye,yaay,protected,mo raye séne yaye
+3500,première,premier,french_exact,première commentaire wa walo amguene dame
+3500,wa,waa waalo,ambiguous_learned,première commentaire wa walo amguene dame
+3500,walo,am,unresolved,première commentaire wa walo amguene dame
+3500,amguene,ngeen,unresolved,première commentaire wa walo amguene dame
+3500,dame,ndam,french_exact,première commentaire wa walo amguene dame
+3674,lou,lu,learned_correction,lou way def se bope !
+3674,way,waay,ambiguous_learned,lou way def se bope !
+3674,se,sa,french_exact,lou way def se bope !
+3674,bope,bopp,unresolved,lou way def se bope !
+10138,lol,loolu,french_exact,man lol la khalat
+10138,khalat,xalaat,unresolved,man lol la khalat
+3501,kou,ku,learned_correction,kou begue serigne touba rek
+3501,begue,bëgg,unresolved,kou begue serigne touba rek
+3501,rek,rekk,learned_correction,kou begue serigne touba rek
+3675,ken,kenn,ambiguous_learned,ken d’où nabou kham nani moye meilleur
+3675,d’où,du,learned_correction,ken d’où nabou kham nani moye meilleur
+3675,kham,xam naa,ambiguous_learned,ken d’où nabou kham nani moye meilleur
+3675,nani,ni,learned_correction,ken d’où nabou kham nani moye meilleur
+3675,moye,mooy,learned_correction,ken d’où nabou kham nani moye meilleur
+6017,wakhouma,waxu ma,unresolved,wakhouma lolou ana kouy diangal bakir nassaran lawakh
+6017,lolou,loolu,learned_correction,wakhouma lolou ana kouy diangal bakir nassaran lawakh
+6017,kouy,kuy,learned_correction,wakhouma lolou ana kouy diangal bakir nassaran lawakh
+6017,diangal,jàngal,unresolved,wakhouma lolou ana kouy diangal bakir nassaran lawakh
+6017,nassaran,nasaraan la,unresolved,wakhouma lolou ana kouy diangal bakir nassaran lawakh
+6017,lawakh,wax,informal_wolof,wakhouma lolou ana kouy diangal bakir nassaran lawakh
+3502,gaw,gaaw,learned_correction,gaw guene dh
+3502,guene,ngeen,learned_correction,gaw guene dh
+3502,dh,de,learned_correction,gaw guene dh
+3678,mane,man,protected,non khalile mane na joué théâtre bly mais dangéne ko wara youbou mou jouer film
+3678,bly,billaay,ambiguous_learned,non khalile mane na joué théâtre bly mais dangéne ko wara youbou mou jouer film
+3678,dangéne,da ngeen,unresolved,non khalile mane na joué théâtre bly mais dangéne ko wara youbou mou jouer film
+3678,youbou,yóbbu,unresolved,non khalile mane na joué théâtre bly mais dangéne ko wara youbou mou jouer film
+3678,mou,mu,french_exact,non khalile mane na joué théâtre bly mais dangéne ko wara youbou mou jouer film
+3503,yalla,yàlla,protected,yalla na yalla defal niepou diamou
+3503,yalla,yàlla,protected,yalla na yalla defal niepou diamou
+3503,niepou,ñépp,learned_correction,yalla na yalla defal niepou diamou
+3503,diamou,jàmm,learned_correction,yalla na yalla defal niepou diamou
+3679,mome,moom lu,ambiguous_learned,sadikh aime trop son père mome lou meunti khew papa dji lay djeuk lidianeti
+3679,lou,mu,learned_correction,sadikh aime trop son père mome lou meunti khew papa dji lay djeuk lidianeti
+3679,meunti,mënti,informal_wolof,sadikh aime trop son père mome lou meunti khew papa dji lay djeuk lidianeti
+3679,khew,xew,informal_wolof,sadikh aime trop son père mome lou meunti khew papa dji lay djeuk lidianeti
+3679,dji,ji,learned_correction,sadikh aime trop son père mome lou meunti khew papa dji lay djeuk lidianeti
+3679,djeuk,njëkk,unresolved,sadikh aime trop son père mome lou meunti khew papa dji lay djeuk lidianeti
+3679,lidianeti,lijjanti,unresolved,sadikh aime trop son père mome lou meunti khew papa dji lay djeuk lidianeti
+6019,mounane,mu naan,learned_correction,khalil mi vrai dof la mounane interné
+10141,guissaguoul,gisagul dara,unresolved,guissaguoul darra sakhh damako moudji yeureum nakh surprise bikay khar
+10141,darra,sax,learned_correction,guissaguoul darra sakhh damako moudji yeureum nakh surprise bikay khar
+10141,sakhh,dama,unresolved,guissaguoul darra sakhh damako moudji yeureum nakh surprise bikay khar
+10141,damako,ko,ambiguous_learned,guissaguoul darra sakhh damako moudji yeureum nakh surprise bikay khar
+10141,moudji,mujj,unresolved,guissaguoul darra sakhh damako moudji yeureum nakh surprise bikay khar
+10141,yeureum,yërëm,learned_correction,guissaguoul darra sakhh damako moudji yeureum nakh surprise bikay khar
+10141,nakh,ndax,informal_wolof,guissaguoul darra sakhh damako moudji yeureum nakh surprise bikay khar
+10141,bikay,bi kay,unresolved,guissaguoul darra sakhh damako moudji yeureum nakh surprise bikay khar
+10141,khar,xaar,protected,guissaguoul darra sakhh damako moudji yeureum nakh surprise bikay khar
+3504,mafi,maa,unresolved,mafi dji tou
+3504,dji,fi,learned_correction,mafi dji tou
+3504,tou,jiitu,unresolved,mafi dji tou
+3683,contane,kontaan,learned_correction,hey bousso contane na si mom dh
+3683,si,ci,ambiguous_exact,hey bousso contane na si mom dh
+3683,mom,moom,ambiguous_learned,hey bousso contane na si mom dh
+3683,dh,de,learned_correction,hey bousso contane na si mom dh
+10142,tite,tiit man,learned_correction,tite mane n'a louné
+10142,mane,na,protected,tite mane n'a louné
+10142,n'a,lu,learned_correction,tite mane n'a louné
+10142,louné,ne,unresolved,tite mane n'a louné
+3505,mafi,maa fi,learned_correction,mafi ndieuk tay maye lén ma j’aime
+3505,ndieuk,njëkk,learned_correction,mafi ndieuk tay maye lén ma j’aime
+3505,tay,tey,learned_correction,mafi ndieuk tay maye lén ma j’aime
+3505,maye,may,ambiguous_exact,mafi ndieuk tay maye lén ma j’aime
+3505,lén,leen,learned_correction,mafi ndieuk tay maye lén ma j’aime
+3505,j’aime,j'aime,learned_correction,mafi ndieuk tay maye lén ma j’aime
+3688,khôl,xol baax,french_exact,sokhna sa khôl bakhna khalil vrai égoïste gua chim
+3688,bakhna,na,unresolved,sokhna sa khôl bakhna khalil vrai égoïste gua chim
+3688,gua,nga,ambiguous_learned,sokhna sa khôl bakhna khalil vrai égoïste gua chim
+3688,chim,cim,unresolved,sokhna sa khôl bakhna khalil vrai égoïste gua chim
+6023,yeureume,yërëm naa,learned_correction,ibnou yeureume nako nak bilahi
+6023,nako,ko,ambiguous_learned,ibnou yeureume nako nak bilahi
+6023,bilahi,wallaahi,protected,ibnou yeureume nako nak bilahi
+10143,amin,amiin,unresolved,amin sangue bi
+10143,sangue,saŋg,unresolved,amin sangue bi
+3506,wouy,wuy ma,learned_correction,wouy mafi djitou
+3506,mafi,fi,ambiguous_learned,wouy mafi djitou
+3506,djitou,jiitu,learned_correction,wouy mafi djitou
+3689,ani,ana,french_exact,wa mais ani léxou nm nako lol
+3689,nm,namm naa,french_exact,wa mais ani léxou nm nako lol
+3689,nako,ko,ambiguous_learned,wa mais ani léxou nm nako lol
+3689,lol,lool,french_exact,wa mais ani léxou nm nako lol
+6024,gueuye,gueye dina,learned_correction,non nabou gueuye dinama ray
+6024,dinama,ma,ambiguous_learned,non nabou gueuye dinama ray
+6024,ray,rey,french_exact,non nabou gueuye dinama ray
+10144,wouy,wuy tax,ambiguous_learned,wouy tah ga magi arrière
+10144,tah,nga,unresolved,wouy tah ga magi arrière
+10144,ga,ma,ambiguous_exact,wouy tah ga magi arrière
+10144,magi,ngi,unresolved,wouy tah ga magi arrière
+3507,mafi,maa fi,ambiguous_learned,mafi djitou taye des cœur
+3507,djitou,jiitu,learned_correction,mafi djitou taye des cœur
+3507,taye,tey,learned_correction,mafi djitou taye des cœur
+3507,cœur,cœurs,unresolved,mafi djitou taye des cœur
+10145,kharall,xaaral,unresolved,kharall ma tppou cas
+10145,tppou,topp,unresolved,kharall ma tppou cas
+3693,wor,war,wolof_formal,amdi wor negn thi wakh dé
+3693,negn,nañu,unresolved,amdi wor negn thi wakh dé
+3693,thi,ci,learned_correction,amdi wor negn thi wakh dé
+3693,wakh,wax,learned_correction,amdi wor negn thi wakh dé
+3693,dé,de,french_exact,amdi wor negn thi wakh dé
+6028,euboul,ëmbul,unresolved,wa djalika euboul wone ?
+6028,wone,woon,wolof_formal,wa djalika euboul wone ?
+10146,nakh,nax nga,learned_correction,nakh nganu bah dieul sunuy aime hoi
+10146,nganu,ñu,unresolved,nakh nganu bah dieul sunuy aime hoi
+10146,bah,ba,french_exact,nakh nganu bah dieul sunuy aime hoi
+10146,dieul,jël,ambiguous_learned,nakh nganu bah dieul sunuy aime hoi
+10146,hoi,quoi,unresolved,nakh nganu bah dieul sunuy aime hoi
+3510,amnegne,am nañu,unresolved,wa kaolack amnegne ndamm
+3510,ndamm,ndam,unresolved,wa kaolack amnegne ndamm
+6029,niounak,ñun ak,unresolved,ay niounak pdg bii
+6029,bii,bi,learned_correction,ay niounak pdg bii
+10147,dh,de,learned_correction,nabou dh dafa xoullly beutt yi ndaxxx tiit
+10147,xoullly,xulli,unresolved,nabou dh dafa xoullly beutt yi ndaxxx tiit
+10147,beutt,bët,ambiguous_wolof,nabou dh dafa xoullly beutt yi ndaxxx tiit
+10147,ndaxxx,ndax,unresolved,nabou dh dafa xoullly beutt yi ndaxxx tiit
+3513,len,leen,learned_correction,premier commentaire may len ma jaime
+3513,jaime,j'aime,unresolved,premier commentaire may len ma jaime
+3701,taye,tey,learned_correction,taye mom dama tardé
+3701,mom,moom,ambiguous_learned,taye mom dama tardé
+6030,cheuuuu,séttétét,unresolved,cheuuuu soukou barik bi lanla on peut même pas pleuré en paix
+6030,soukou,sukkub,learned_correction,cheuuuu soukou barik bi lanla on peut même pas pleuré en paix
+6030,lanla,lan la,learned_correction,cheuuuu soukou barik bi lanla on peut même pas pleuré en paix
+6030,on,on ne,french_exact,cheuuuu soukou barik bi lanla on peut même pas pleuré en paix
+6030,pleuré,pleurer,french_exact,cheuuuu soukou barik bi lanla on peut même pas pleuré en paix
+10148,diouroul,jurul,learned_correction,ay vieux mba diouroul xalil
+3514,alhamdoulilah,alhamdoulillaah,protected,alhamdoulilah yalla na yeup am diam
+3514,yalla,yàlla,protected,alhamdoulilah yalla na yeup am diam
+3514,yeup,ñépp,learned_correction,alhamdoulilah yalla na yeup am diam
+3514,diam,jàmm,french_exact,alhamdoulilah yalla na yeup am diam
+6032,damakà,dama ka,unresolved,inoubliable damakà yerem.
+6032,yerem,yërëm,unresolved,inoubliable damakà yerem.
+10149,niouy,ñuy,unresolved,depuis quand la niouy diw café si mbourou ah médusa titt na nk
+10149,si,ci,ambiguous_exact,depuis quand la niouy diw café si mbourou ah médusa titt na nk
+10149,mbourou,mburu,learned_correction,depuis quand la niouy diw café si mbourou ah médusa titt na nk
+10149,titt,tiit,learned_correction,depuis quand la niouy diw café si mbourou ah médusa titt na nk
+10149,nk,nak,ambiguous_learned,depuis quand la niouy diw café si mbourou ah médusa titt na nk
+3515,djitou,jiitu,learned_correction,ma fi djitou
+6033,mom,moom,ambiguous_learned,wa mom daa souk wala ma guissoul
+6033,daa,dafa,wolof_formal,wa mom daa souk wala ma guissoul
+6033,souk,sukk,french_exact,wa mom daa souk wala ma guissoul
+6033,guissoul,gisul,unresolved,wa mom daa souk wala ma guissoul
+10150,khalé,xale,learned_correction,khalé yi ma diwalléne sen mbourou yi café walla ma oumy dou nite
+10150,diwalléne,diwal leen,unresolved,khalé yi ma diwalléne sen mbourou yi café walla ma oumy dou nite
+10150,sen,seen,french_exact,khalé yi ma diwalléne sen mbourou yi café walla ma oumy dou nite
+10150,mbourou,mburu,learned_correction,khalé yi ma diwalléne sen mbourou yi café walla ma oumy dou nite
+10150,dou,du,ambiguous_learned,khalé yi ma diwalléne sen mbourou yi café walla ma oumy dou nite
+10150,nite,nit,learned_correction,khalé yi ma diwalléne sen mbourou yi café walla ma oumy dou nite
+3516,maffi,maa fi,learned_correction,maffi ndieuk nieuwww
+3516,ndieuk,njëkk,learned_correction,maffi ndieuk nieuwww
+3516,nieuwww,ñëw,unresolved,maffi ndieuk nieuwww
+6034,yakar,yaakaar,unresolved,salimata yakar na deg na lénne
+6034,deg,dégg,wolof_formal,salimata yakar na deg na lénne
+6034,lénne,leen,unresolved,salimata yakar na deg na lénne
+10151,mogui,mo ngi,unresolved,ibn thiam mogui may dogua nékh si serie bi
+10151,dogua,dooga,unresolved,ibn thiam mogui may dogua nékh si serie bi
+10151,nékh,neex,learned_correction,ibn thiam mogui may dogua nékh si serie bi
+10151,si,ci,ambiguous_exact,ibn thiam mogui may dogua nékh si serie bi
+10151,serie,série,learned_correction,ibn thiam mogui may dogua nékh si serie bi
+10152,senegal,sénégal bëgg,learned_correction,wa senegal beug magne théâtre
+10152,beug,na,learned_correction,wa senegal beug magne théâtre
+10152,magne,ñu,french_exact,wa senegal beug magne théâtre
+3518,ndiekzuh,njëkk,unresolved,ma fi ndiekzuh barangou
+3518,barangou,bërëngu,unresolved,ma fi ndiekzuh barangou
+10153,féne,fen,unresolved,khalil dina féne ba niakk niari diabaram yi
+10153,niakk,ñakk,learned_correction,khalil dina féne ba niakk niari diabaram yi
+10153,niari,ñaari,ambiguous_learned,khalil dina féne ba niakk niari diabaram yi
+10153,diabaram,jabaram,unresolved,khalil dina féne ba niakk niari diabaram yi
+3519,esk,est-ce que jiitu,unresolved,esk djitou wouma fi
+3519,djitou,wu,learned_correction,esk djitou wouma fi
+3519,wouma,ma,unresolved,esk djitou wouma fi
+3710,dou,du,ambiguous_learned,bakir dou décourager ak pdg bi
+10154,gamou,gàmmu,unresolved,bientôt gamou jj kouy tidiane rek lalal
+10154,jj,ji,unresolved,bientôt gamou jj kouy tidiane rek lalal
+10154,kouy,kuy,learned_correction,bientôt gamou jj kouy tidiane rek lalal
+10154,rek,rekk,learned_correction,bientôt gamou jj kouy tidiane rek lalal
+10154,lalal,laalal,learned_correction,bientôt gamou jj kouy tidiane rek lalal
+3713,mai’s,mais,unresolved,enfin le peuple est content mère oumy démasqué mai’s a tt moment meun na liguey wa keurgui yeup
+3713,a,à,ambiguous_exact,enfin le peuple est content mère oumy démasqué mai’s a tt moment meun na liguey wa keurgui yeup
+3713,tt,tout,french_exact,enfin le peuple est content mère oumy démasqué mai’s a tt moment meun na liguey wa keurgui yeup
+3713,meun,mën,learned_correction,enfin le peuple est content mère oumy démasqué mai’s a tt moment meun na liguey wa keurgui yeup
+3713,liguey,liggéey,ambiguous_learned,enfin le peuple est content mère oumy démasqué mai’s a tt moment meun na liguey wa keurgui yeup
+3713,keurgui,kër gi,unresolved,enfin le peuple est content mère oumy démasqué mai’s a tt moment meun na liguey wa keurgui yeup
+3713,yeup,yépp,ambiguous_learned,enfin le peuple est content mère oumy démasqué mai’s a tt moment meun na liguey wa keurgui yeup
+6039,waroul,warul,unresolved,no bakir waroul won df erreur way ak loumou dathie yeup
+6039,won,woon,ambiguous_exact,no bakir waroul won df erreur way ak loumou dathie yeup
+6039,df,def,unresolved,no bakir waroul won df erreur way ak loumou dathie yeup
+6039,way,waay,ambiguous_learned,no bakir waroul won df erreur way ak loumou dathie yeup
+6039,loumou,lu mu,learned_correction,no bakir waroul won df erreur way ak loumou dathie yeup
+6039,dathie,daj,unresolved,no bakir waroul won df erreur way ak loumou dathie yeup
+6039,yeup,yépp,ambiguous_learned,no bakir waroul won df erreur way ak loumou dathie yeup
+10156,diwala,diwal la,unresolved,ma diwala café wala
+3714,ray,rey,french_exact,non bakir dina ma ray
+6040,tay,tey,learned_correction,tay awa cheikh amga but
+6040,amga,am nga,unresolved,tay awa cheikh amga but
+10157,s,sëriñ muntaxaa yàlla,french_exact,s mountakha yalla nafi yag téwer amiiine rek la soh la thi commentaires yi svp
+10157,mountakha,na,unresolved,s mountakha yalla nafi yag téwer amiiine rek la soh la thi commentaires yi svp
+10157,yalla,fi,protected,s mountakha yalla nafi yag téwer amiiine rek la soh la thi commentaires yi svp
+10157,nafi,yàgg,protected,s mountakha yalla nafi yag téwer amiiine rek la soh la thi commentaires yi svp
+10157,yag,te,unresolved,s mountakha yalla nafi yag téwer amiiine rek la soh la thi commentaires yi svp
+10157,téwer,wér,unresolved,s mountakha yalla nafi yag téwer amiiine rek la soh la thi commentaires yi svp
+10157,amiiine,amiin,unresolved,s mountakha yalla nafi yag téwer amiiine rek la soh la thi commentaires yi svp
+10157,rek,rekk,learned_correction,s mountakha yalla nafi yag téwer amiiine rek la soh la thi commentaires yi svp
+10157,soh,soxla,unresolved,s mountakha yalla nafi yag téwer amiiine rek la soh la thi commentaires yi svp
+10157,la,ci,ambiguous_exact,s mountakha yalla nafi yag téwer amiiine rek la soh la thi commentaires yi svp
+10157,svp,s'il vous plaît,french_exact,s mountakha yalla nafi yag téwer amiiine rek la soh la thi commentaires yi svp
+10158,raisonwayei,raison waaye,unresolved,ibnou thiam va enfin retrouver la raisonwayei nabou gueye tmt kih dinama ray
+10158,tmt,tamit ki,learned_correction,ibnou thiam va enfin retrouver la raisonwayei nabou gueye tmt kih dinama ray
+10158,kih,dina,unresolved,ibnou thiam va enfin retrouver la raisonwayei nabou gueye tmt kih dinama ray
+10158,dinama,ma,ambiguous_learned,ibnou thiam va enfin retrouver la raisonwayei nabou gueye tmt kih dinama ray
+10158,ray,rey,french_exact,ibnou thiam va enfin retrouver la raisonwayei nabou gueye tmt kih dinama ray
+3716,ndeye,ndeysaan,protected,ndeye sans j'ai tellement pitié de khalil et laila li motkh gnounan wadiour warna di soraré ndjiabotam si lép loumouy déf
+3716,motkh,moo tax ñu,unresolved,ndeye sans j'ai tellement pitié de khalil et laila li motkh gnounan wadiour warna di soraré ndjiabotam si lép loumouy déf
+3716,gnounan,naan,unresolved,ndeye sans j'ai tellement pitié de khalil et laila li motkh gnounan wadiour warna di soraré ndjiabotam si lép loumouy déf
+3716,wadiour,waa-jur,unresolved,ndeye sans j'ai tellement pitié de khalil et laila li motkh gnounan wadiour warna di soraré ndjiabotam si lép loumouy déf
+3716,soraré,sóoraale njabootam,unresolved,ndeye sans j'ai tellement pitié de khalil et laila li motkh gnounan wadiour warna di soraré ndjiabotam si lép loumouy déf
+3716,ndjiabotam,ci,unresolved,ndeye sans j'ai tellement pitié de khalil et laila li motkh gnounan wadiour warna di soraré ndjiabotam si lép loumouy déf
+3716,si,lépp,ambiguous_exact,ndeye sans j'ai tellement pitié de khalil et laila li motkh gnounan wadiour warna di soraré ndjiabotam si lép loumouy déf
+3716,lép,lu,unresolved,ndeye sans j'ai tellement pitié de khalil et laila li motkh gnounan wadiour warna di soraré ndjiabotam si lép loumouy déf
+3716,loumouy,muy,learned_correction,ndeye sans j'ai tellement pitié de khalil et laila li motkh gnounan wadiour warna di soraré ndjiabotam si lép loumouy déf
+3716,déf,def,unresolved,ndeye sans j'ai tellement pitié de khalil et laila li motkh gnounan wadiour warna di soraré ndjiabotam si lép loumouy déf
+6042,gore,goor bu,ambiguous_exact,j'aime bien la façon dont khalil protège ses femmes gore bou bakh nila wara mel
+6042,bou,baax,french_exact,j'aime bien la façon dont khalil protège ses femmes gore bou bakh nila wara mel
+6042,bakh,ni,ambiguous_learned,j'aime bien la façon dont khalil protège ses femmes gore bou bakh nila wara mel
+6042,nila,la,unresolved,j'aime bien la façon dont khalil protège ses femmes gore bou bakh nila wara mel
+10159,mafi,maa fi,ambiguous_learned,mafi djitou téy
+10159,djitou,jiitu,ambiguous_learned,mafi djitou téy
+10159,téy,tey,unresolved,mafi djitou téy
+6043,blh,bilahi,unresolved,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,taye,tey,learned_correction,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,toyal,tooyal,unresolved,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,gua,nga,ambiguous_learned,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,sm,sama,learned_correction,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,khôl,xol,french_exact,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,sm,sama yaay wallaahi namm na ko,learned_correction,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,yaye,yàlla,protected,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,blh,na,unresolved,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,namnaco,ko,unresolved,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,yalla,yàlla,protected,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,naco,yërëm,unresolved,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,yalla,te,protected,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,yereum,xaare,informal_wolof,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,th,ko,french_exact,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,kharco,aljanna,unresolved,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,al,yaay,ambiguous_exact,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,dianna,bu,unresolved,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,yaye,baaxoon,protected,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,bou,nak,french_exact,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,bakhonne,xaw,unresolved,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,nam,ma,unresolved,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,khawmaco,ko,unresolved,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,bou,bu,french_exact,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,bakhe,baax,unresolved,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,dh,de,learned_correction,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,ms,mais,french_exact,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,yi,ñi li ñuy seede,ambiguous_exact,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,ligniye,wone,unresolved,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,sédé,na,unresolved,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,wanenaco,ko,unresolved,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,aldiana,aljanna,learned_correction,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+6043,keur,kër,learned_correction,blh ibnou taye toyal gua sm khôl bi sm yaye blh namnaco yalla naco yalla yereum th kharco al dianna yaye bou bakhonne nam khawmaco bou bakhe dh ms nit yi ligniye sédé wanenaco je t'aime maman et je t'aimerai pour toujours aldiana sa keur
+3719,lala,là là là,french_exact,oh lala lala vraiment ins je vie ma joie nn ibnou thiam à vie way ae fasseh nagn sorcière bi nk
+3719,lala,là,french_exact,oh lala lala vraiment ins je vie ma joie nn ibnou thiam à vie way ae fasseh nagn sorcière bi nk
+3719,vie,vis,french_exact,oh lala lala vraiment ins je vie ma joie nn ibnou thiam à vie way ae fasseh nagn sorcière bi nk
+3719,nn,non,unresolved,oh lala lala vraiment ins je vie ma joie nn ibnou thiam à vie way ae fasseh nagn sorcière bi nk
+3719,ae,ay,unresolved,oh lala lala vraiment ins je vie ma joie nn ibnou thiam à vie way ae fasseh nagn sorcière bi nk
+3719,fasseh,fassé,unresolved,oh lala lala vraiment ins je vie ma joie nn ibnou thiam à vie way ae fasseh nagn sorcière bi nk
+3719,nagn,nañu,learned_correction,oh lala lala vraiment ins je vie ma joie nn ibnou thiam à vie way ae fasseh nagn sorcière bi nk
+3719,nk,nak,ambiguous_learned,oh lala lala vraiment ins je vie ma joie nn ibnou thiam à vie way ae fasseh nagn sorcière bi nk
+6044,uomou,oumou,unresolved,maman uomou sadigue na
+6044,sadigue,sadique,unresolved,maman uomou sadigue na
+3721,maye,may leen,ambiguous_exact,ibnou maye léneko ay cœur
+3721,léneko,ko,unresolved,ibnou maye léneko ay cœur
+3721,cœur,cœurs,learned_correction,ibnou maye léneko ay cœur
+6045,néna,nee na,ambiguous_learned,nabou néna dama amé ballonnement
+6045,amé,ame,french_exact,nabou néna dama amé ballonnement
+10162,douma,duma,french_exact,douma ni ded dh
+10162,ded,déet,unresolved,douma ni ded dh
+10162,dh,de,learned_correction,douma ni ded dh
