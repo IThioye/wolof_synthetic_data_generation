@@ -1,0 +1,122 @@
+saved_utc,source_index,token_index,observed_token,corrected_text,sentence_context,confirmation_source
+2026-12-21T11:03:10+00:00,3723,5,auto,auto,li dafa yomb way guen auto bi,restored_input
+2026-12-21T11:03:10+00:00,6048,0,diabourou,jabaru,diabourou tidiane bi manchallah elle est sexy,manual
+2026-12-21T11:03:10+00:00,6048,1,tidiane,tidiane,diabourou tidiane bi manchallah elle est sexy,restored_input
+2026-12-21T11:03:10+00:00,3725,5,neubbb,nëbb,laylaa ak lane nguen may neubbb cest une long histoir,lookup_candidate
+2026-12-21T11:03:10+00:00,3725,8,long,longue,laylaa ak lane nguen may neubbb cest une long histoir,manual
+2026-12-21T11:03:10+00:00,6052,0,akou,àqu,akou ibnou thiam moléne dal,manual
+2026-12-21T11:03:10+00:00,3731,1,ou,oumou,maman ou mou nittkou bonne la,manual
+2026-12-21T11:03:11+00:00,6055,2,boumafa,ma fa,keurgui dhé boumafa seuyiwone béne goudy lafaye fanane kheuye ndjibi,manual
+2026-12-21T11:03:11+00:00,6055,3,seuyiwone,séyiwoon benn,keurgui dhé boumafa seuyiwone béne goudy lafaye fanane kheuye ndjibi,manual
+2026-12-21T11:03:11+00:00,6055,7,kheuye,ñibbi,keurgui dhé boumafa seuyiwone béne goudy lafaye fanane kheuye ndjibi,manual
+2026-12-21T11:03:11+00:00,6057,3,démasqué,démasqué,diotna nak niou démasqué ko bayi lene sunu xel yi ngueni fowé nak,restored_input
+2026-12-21T11:20:28+00:00,6058,2,le,le,mére bi le kagne lay am défaite bobou ba legui moy gagné si coup yeup,restored_input
+2026-12-21T11:20:28+00:00,6058,11,gagné,gagné,mére bi le kagne lay am défaite bobou ba legui moy gagné si coup yeup,restored_input
+2026-12-21T11:20:28+00:00,6059,0,boula,bu la,boula metté gua tak niétel ay awa,monoise_candidate
+2026-12-21T11:20:28+00:00,6059,1,metté,mette,boula metté gua tak niétel ay awa,manual
+2026-12-21T11:20:28+00:00,6059,4,niétel,ñetteel,boula metté gua tak niétel ay awa,manual
+2026-12-21T11:20:29+00:00,6060,2,kasse,kasse,aye waye kasse moye mbame bakir taye nga dh,restored_input
+2026-12-21T11:20:29+00:00,6060,1,waye,waay,aye waye kasse moye mbame bakir taye nga dh,monoise_candidate
+2026-12-21T11:20:29+00:00,6060,4,mbame,mbaam,aye waye kasse moye mbame bakir taye nga dh,monoise_candidate
+2026-12-21T11:20:29+00:00,6060,8,dh,dee,aye waye kasse moye mbame bakir taye nga dh,manual
+2026-12-21T11:20:29+00:00,3738,2,contane,kontaan,bilaye dama contane baye dioye nila féthi boguiss amna danél mamou ilé tan moutorokh,manual
+2026-12-21T11:20:29+00:00,3738,5,féthi,fecc,bilaye dama contane baye dioye nila féthi boguiss amna danél mamou ilé tan moutorokh,lookup_candidate
+2026-12-21T11:20:29+00:00,3738,6,boguiss,boo gis,bilaye dama contane baye dioye nila féthi boguiss amna danél mamou ilé tan moutorokh,manual
+2026-12-21T11:20:29+00:00,3738,11,tan,tey,bilaye dama contane baye dioye nila féthi boguiss amna danél mamou ilé tan moutorokh,manual
+2026-12-21T11:20:29+00:00,3738,12,moutorokh,mu torox,bilaye dama contane baye dioye nila féthi boguiss amna danél mamou ilé tan moutorokh,manual
+2026-12-21T11:20:29+00:00,6062,0,kou,ku,kou khalil sof rèk lalal j’aime,monoise_candidate
+2026-12-21T11:20:29+00:00,3739,1,naame,namm,kou naame insa,manual
+2026-12-21T11:20:29+00:00,6063,5,laye,laay,no man mom salimata rek laye topou,manual
+2026-12-21T11:20:29+00:00,3740,1,dora,doora,mangui dora contanne depuis saison 1 ba saison 2,monoise_candidate
+2026-12-21T11:20:29+00:00,3741,2,ndekke,ndeke,papa yaw ndekke dara diotoula ak liga découvrir yeup ci ma oumy xeumo criso chapeau à fatou bintou et ibnou,lookup_candidate
+2026-12-21T11:20:29+00:00,3741,4,diotoula,jotu la,papa yaw ndekke dara diotoula ak liga découvrir yeup ci ma oumy xeumo criso chapeau à fatou bintou et ibnou,manual
+2026-12-21T11:20:29+00:00,3741,12,xeumo,xëmo,papa yaw ndekke dara diotoula ak liga découvrir yeup ci ma oumy xeumo criso chapeau à fatou bintou et ibnou,manual
+2026-12-21T11:20:29+00:00,6067,9,auto,auto,mann lima beug xam moy ani chauffeur soxna bi ani auto bi,memory_confirmed
+2026-12-21T11:20:29+00:00,6067,1,lima,li ma,mann lima beug xam moy ani chauffeur soxna bi ani auto bi,manual
+2026-12-21T11:20:29+00:00,6067,5,ani,ani,mann lima beug xam moy ani chauffeur soxna bi ani auto bi,restored_input
+2026-12-21T11:20:29+00:00,6067,6,chauffeur soxna,chauffeur soxna,mann lima beug xam moy ani chauffeur soxna bi ani auto bi,restored_input
+2026-12-21T11:20:29+00:00,3744,2,sétane,seetaan,épisode bi sétane nako 4 fois,monoise_candidate
+2026-12-21T11:20:29+00:00,6068,0,guisguéne,gis ngeen,guisguéne soukou bakir bi si nabou guéte,manual
+2026-12-21T11:20:29+00:00,6068,5,nabou,nabou,guisguéne soukou bakir bi si nabou guéte,restored_input
+2026-12-21T11:20:29+00:00,6068,6,guéte,gueye,guisguéne soukou bakir bi si nabou guéte,manual
+2026-12-21T11:29:59+00:00,6069,3,todjna,toj na,wouy keur gui todjna,manual
+2026-12-21T11:29:59+00:00,488,7,couette,couette,khady thiam ligua sole tanguena sokhna dialika couette bi fofou dou placame,restored_input
+2026-12-21T11:29:59+00:00,3746,2,khalate,xalaatee,ndeysan so khalate keur yu beuri tass na ndakh sokhor ak liguey domu diambur,manual
+2026-12-21T11:29:59+00:00,3746,13,diambur,jaambur,ndeysan so khalate keur yu beuri tass na ndakh sokhor ak liguey domu diambur,lookup_candidate
+2026-12-21T11:30:00+00:00,6070,2,amo,amoo,pa ndiouga amo ben ndiarigne niak fayda shimmmm,monoise_candidate
+2026-12-21T11:30:00+00:00,6070,7,shimmmm,cim,pa ndiouga amo ben ndiarigne niak fayda shimmmm,manual
+2026-12-21T11:30:00+00:00,3747,1,nn,non,bakir nn ki dou nit,manual
+2026-12-21T11:30:00+00:00,6071,0,keur,kër,keur gui mome kagne lay ame diam,monoise_candidate
+2026-12-21T11:30:00+00:00,3748,0,koudoul,ku dul,koudoul setane publicité rek lalal ma j'aime,monoise_candidate
+2026-12-21T11:30:00+00:00,3748,2,publicité,publicité,koudoul setane publicité rek lalal ma j'aime,restored_input
+2026-12-21T11:30:00+00:00,6072,3,way,woy,wa yene kou way son bi,manual
+2026-12-21T11:30:00+00:00,493,7,dh,de,khady thiam djigne bo bakh duo seye ni dh,kept_oolel
+2026-12-21T11:30:00+00:00,493,2,djigne,jigéen,khady thiam djigne bo bakh duo seye ni dh,manual
+2026-12-21T11:30:00+00:00,493,3,bo bakh,bu baax,khady thiam djigne bo bakh duo seye ni dh,manual
+2026-12-21T11:30:00+00:00,493,4,duo,du,khady thiam djigne bo bakh duo seye ni dh,manual
+2026-12-21T11:30:00+00:00,493,5,seye,séye,khady thiam djigne bo bakh duo seye ni dh,manual
+2026-12-21T11:30:00+00:00,493,6,ni,ni,khady thiam djigne bo bakh duo seye ni dh,restored_input
+2026-12-21T11:30:00+00:00,3749,3,tmt,tamit,chauffeur taxi bi tmt,monoise_candidate
+2026-12-21T11:30:00+00:00,6075,3,dh,de,lou nekh na dh,kept_oolel
+2026-12-21T11:30:00+00:00,495,2,tmt,tamit,khady thiam tmt,monoise_candidate
+2026-12-21T11:30:00+00:00,3750,0,thiey,céy,thiey bakir thiam ya yague deh fax nak,monoise_candidate
+2026-12-21T11:30:00+00:00,3750,7,nak,nak,thiey bakir thiam ya yague deh fax nak,restored_input
+2026-12-21T11:30:00+00:00,3750,5,deh,de,thiey bakir thiam ya yague deh fax nak,monoise_candidate
+2026-12-21T11:30:00+00:00,6076,2,soukou,sukk,bakir ak soukou bi omg,monoise_candidate
+2026-12-21T11:30:00+00:00,496,0,deguen,di ngeen,deguen doflo khalil,manual
+2026-12-21T14:24:25+00:00,3753,7,bimou,bi mu,khalil thiam soff na ak vie toubab bimou yorei sokhna meuno bayi ki il ne te mérite op way akh,monoise_candidate
+2026-12-21T14:24:25+00:00,3753,8,yorei,yore,khalil thiam soff na ak vie toubab bimou yorei sokhna meuno bayi ki il ne te mérite op way akh,monoise_candidate
+2026-12-21T14:24:25+00:00,3753,18,akh,waay ax,khalil thiam soff na ak vie toubab bimou yorei sokhna meuno bayi ki il ne te mérite op way akh,manual
+2026-12-21T14:24:25+00:00,3753,9,sokhna,sokhna,khalil thiam soff na ak vie toubab bimou yorei sokhna meuno bayi ki il ne te mérite op way akh,restored_input
+2026-12-21T14:24:25+00:00,500,5,layy,lay,khady da egoiste bopam kassei layy xalatt,monoise_candidate
+2026-12-21T14:24:25+00:00,501,5,way,waay,dom dji bou dioudo yalna nék djiguéne way,kept_oolel
+2026-12-21T14:24:25+00:00,501,0,dom dji,doom ji,dom dji bou dioudo yalna nék djiguéne way,manual
+2026-12-21T14:24:25+00:00,501,1,bou dioudo,juddoo,dom dji bou dioudo yalna nék djiguéne way,manual
+2026-12-21T14:24:25+00:00,3755,4,yaw,yaw,sadikh ak le mot yaw diaro sakh kham c'est une longue histoire,kept_oolel
+2026-12-21T14:24:25+00:00,3755,5,diaro,jaro,sadikh ak le mot yaw diaro sakh kham c'est une longue histoire,manual
+2026-12-21T14:24:25+00:00,6080,7,khoulo,xuloo,nabou gueye ak salimata louniouy lak sen khoulo b la beug kham khoubbb na dal,lookup_candidate
+2026-12-21T14:24:25+00:00,6080,8,b,bi,nabou gueye ak salimata louniouy lak sen khoulo b la beug kham khoubbb na dal,manual
+2026-12-21T14:24:25+00:00,502,18,way,waay,bilay dina bayi sétane film bi mane may xar sokhna guédd délou fimou diougué mouy eumbb li sofna way ishhh,kept_oolel
+2026-12-21T14:24:25+00:00,502,9,sokhna,sokhna,bilay dina bayi sétane film bi mane may xar sokhna guédd délou fimou diougué mouy eumbb li sofna way ishhh,restored_input
+2026-12-21T14:24:25+00:00,502,10,guédd,gedd,bilay dina bayi sétane film bi mane may xar sokhna guédd délou fimou diougué mouy eumbb li sofna way ishhh,lookup_candidate
+2026-12-21T14:24:25+00:00,502,12,fimou,fi mu,bilay dina bayi sétane film bi mane may xar sokhna guédd délou fimou diougué mouy eumbb li sofna way ishhh,monoise_candidate
+2026-12-21T14:24:25+00:00,502,17,sofna,soof na,bilay dina bayi sétane film bi mane may xar sokhna guédd délou fimou diougué mouy eumbb li sofna way ishhh,monoise_candidate
+2026-12-21T14:24:25+00:00,6081,0,aka,aka,aka meuneu doule ak bopame bou reuye,restored_input
+2026-12-21T14:24:25+00:00,6081,1,meuneu,mëna,aka meuneu doule ak bopame bou reuye,manual
+2026-12-21T14:24:25+00:00,6081,6,reuye,réy,aka meuneu doule ak bopame bou reuye,manual
+2026-12-21T14:24:25+00:00,3757,1,bolènasi,boolee na,bakir bolènasi bopam dii,manual
+2026-12-21T14:24:26+00:00,6084,7,alahiraaa,àllaaxira,sama yaye ak bep yaye bou nek alahiraaa yala na sougn borom wathie malakaaa yeurmandei sen kaw,manual
+2026-12-21T14:24:26+00:00,3758,4,dieukeur,jëkkër,dialika gniak na fayda dieukeur bo khamni bala mo wakh ak oiw normal rk dafa guiss 1er femme bi,monoise_candidate
+2026-12-21T14:24:26+00:00,3758,7,bala,bala,dialika gniak na fayda dieukeur bo khamni bala mo wakh ak oiw normal rk dafa guiss 1er femme bi,restored_input
+2026-12-21T14:24:26+00:00,3758,10,ak oiw,ak yow,dialika gniak na fayda dieukeur bo khamni bala mo wakh ak oiw normal rk dafa guiss 1er femme bi,manual
+2026-12-21T14:24:26+00:00,6085,5,akh,ax,yaw khalil diougueul fii waay akh doo yeureum maman soukay,lookup_candidate
+2026-12-21T14:24:26+00:00,6085,2,diougueul,jugel,yaw khalil diougueul fii waay akh doo yeureum maman soukay,manual
+2026-12-21T14:24:26+00:00,6085,9,soukay,soukay,yaw khalil diougueul fii waay akh doo yeureum maman soukay,restored_input
+2026-12-21T14:24:26+00:00,3759,4,moma,moo ma,bakir nena ma oumy moma liguey ma touti,manual
+2026-12-21T15:28:14+00:00,506,3,bébé maryèm,bébé maryèm,nidiay mor nèna bébé maryèm,restored_input
+2026-12-21T15:28:14+00:00,3761,2,dinga,di nga,nabou gueye dinga am gathier,manual
+2026-12-21T15:28:14+00:00,3761,4,gathier,gàcce,nabou gueye dinga am gathier,lookup_candidate
+2026-12-21T15:28:14+00:00,507,5,nako,na ko,sama yaye yala nako yala nako yala maye goudou fane ak werr️️️️️️️️️️️️️️️️️️️️️️️️️️️️,manual
+2026-12-21T15:28:15+00:00,3762,11,amso,am si,merci bcp fabintou et ibnou niit du déf lu bône ba amso ndam torokh tanghé rék ghassiy dieulé,manual
+2026-12-21T15:28:15+00:00,3762,14,tanghé,tànge,merci bcp fabintou et ibnou niit du déf lu bône ba amso ndam torokh tanghé rék ghassiy dieulé,manual
+2026-12-21T15:28:15+00:00,3762,16,ghassiy,ngaa siy,merci bcp fabintou et ibnou niit du déf lu bône ba amso ndam torokh tanghé rék ghassiy dieulé,manual
+2026-12-21T15:28:15+00:00,3765,2,biye,buy,mane son biye daw si soufe kouko waye,manual
+2026-12-21T15:28:15+00:00,3765,7,waye,woy,mane son biye daw si soufe kouko waye,manual
+2026-12-21T15:28:15+00:00,6089,4,dé,de,mais bakir dafa souk dé,manual
+2026-12-21T15:28:15+00:00,509,5,chance,chance,sokhna dialika yangui begueu niakkeu chance si mbeuguel nak pod marichou et puis babel,restored_input
+2026-12-21T15:28:15+00:00,3768,5,m,mais,ndeysan deug bi fegn na m geuneu louko,manual
+2026-12-21T15:28:15+00:00,3768,6,geuneu,gëna,ndeysan deug bi fegn na m geuneu louko,manual
+2026-12-21T15:28:15+00:00,6090,3,nabou,nabou,mais sérieux beugena nabou gueyebilahi depuis belgique,memory_confirmed
+2026-12-21T15:28:15+00:00,6090,4,gueyebilahi,gueye billaahi,mais sérieux beugena nabou gueyebilahi depuis belgique,manual
+2026-12-21T15:28:15+00:00,3769,3,diepiii,jéppi,khalil rk la diepiii,manual
+2026-12-21T15:28:15+00:00,511,1,tidiane,tidiane,cheikh tidiane yambar deug la,memory_confirmed
+2026-12-21T15:28:15+00:00,511,2,yambar,yambar,cheikh tidiane yambar deug la,restored_input
+2026-12-21T15:28:15+00:00,3770,2,mbam,mbaam,khalill mom mbam la diapé dialika,monoise_candidate
+2026-12-21T15:28:15+00:00,3770,4,diapé,jàppe,khalill mom mbam la diapé dialika,monoise_candidate
+2026-12-21T15:28:15+00:00,3770,5,dialika,dialika,khalill mom mbam la diapé dialika,restored_input
+2026-12-21T15:28:15+00:00,6092,0,dioyou,jooyu,dioyou pape ndiouga you silencieux yi tamitttt kanam bi,manual
+2026-12-21T15:28:15+00:00,6092,1,pape,pape,dioyou pape ndiouga you silencieux yi tamitttt kanam bi,restored_input
+2026-12-21T15:28:15+00:00,6092,2,ndiouga,ndiouga,dioyou pape ndiouga you silencieux yi tamitttt kanam bi,restored_input
+2026-12-21T15:28:15+00:00,512,0,couye,kuy,couye doga sétane rek lalal j’aime,manual
+2026-12-21T15:28:15+00:00,512,1,doga,dooga,couye doga sétane rek lalal j’aime,monoise_candidate
+2026-12-21T15:28:15+00:00,513,4,yénésay,yenn saay,fatou bintou danga soff yénésay,manual
