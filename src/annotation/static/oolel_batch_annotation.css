@@ -107,3 +107,4 @@ button, select { cursor: pointer; }
   .action-bar { align-items: stretch; flex-direction: column; }
   .right-actions { justify-content: space-between; }
 }
+.token-button.model-disagreement { text-decoration: underline dotted; text-underline-offset: .25em; }

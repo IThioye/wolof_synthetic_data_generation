@@ -6,10 +6,65 @@ never accepted as gold without the final human sentence review.
 
 ## Data flow
 
+For new batch reviews, the default campaign is `f5_monoise_review_v1`.
+Use the F5 environment (PEFT, CUDA BF16, pinned local base and adapter)
+with the dependencies and local data from the expanded MoNoise notebook.
+Prepare 20 fresh comments, then launch Flask:
+
+```powershell
+python scripts/prepare_oolel_assisted_annotation.py --add 20 --generate --local-files-only
+python scripts/run_oolel_batch_annotation.py
+```
+
+After an interruption use **only** `--generate --local-files-only` to finish
+pending rows without queuing another batch. F5 uses its evaluated native
+prompt and 512-token generation limit. Truncated, malformed or otherwise
+flagged generations are logged as errors and are not offered as corrections.
+Full expanded MoNoise runs on the original comment, **not** on F5 output.
+On the first batch its CPU ranker is rebuilt from the benchmark recipe,
+checked against all 60 archived predictions, and cached locally. Later
+batches reuse that model. Both raw caches persist successful rows as they
+finish; only matched successes with verified input hashes are shown. Stop
+and restart Flask after generating more rows. Generation and review should
+not run concurrently in different checkouts.
+
+The F5 draft is editable. Underlined replacements have a different aligned
+MoNoise suggestion; select the word to see the deduplicated options. An
+unmarked word is **not** necessarily correct or an agreement: token boundaries
+may not line up. Inspect the full MoNoise sentence, fix any word or spacing
+in the final text, or discard the row as before. No extra per-token label is
+required. The final human sentence is authoritative, regardless of earlier
+candidate clicks. Raw proposals, displayed (lowercase, punctuation-cleaned)
+versions, memory and human reviews stay separate from the previous campaigns.
+The selection excludes prior queues/reviews and frozen Gold-dev/test videos.
+
+After saving a batch, export the latest kept reviews:
+
+```powershell
+python scripts/prepare_oolel_assisted_annotation.py --export-gate
+```
+
+In `data/annotations/campaigns/f5_monoise_review_v1/`,
+`gate_reviewed_sentences.csv` joins original input, both raw and displayed
+predictions, model revisions, recorded wizard choices and final human text.
+`gate_disagreements.csv` labels stable single-word disagreements between the
+**raw** predictions as KEEP, F5, MONO, NONE or UNSCORABLE from the human
+reference, including cases you did not click. Ambiguous model alignments and
+spacing changes stay in the sentence file rather than becoming forced word
+labels. Export again after revisions; the derived tables are replaced, not
+appended. Do not mix these assisted references into the frozen evaluation set.
+
+To reopen the F5-only campaign, pass `--campaign oolel_f5_step192`. To
+reopen the native-model campaign pass `--campaign oolel_assisted_v1`.
+
+The prepared portable batch and Git sync instructions below describe the
+**historical native-model campaign**. On this version of the repository,
+pass `--campaign oolel_assisted_v1` to reopen or extend that campaign.
+
 ```text
 unannotated YouTube comments
         ↓
-frozen Oolel baseline-V1 predictions
+frozen Oolel predictions (F5 for new reviews)
         ↓
 derived lowercase, punctuation-cleaned cache
         ↓
@@ -35,7 +90,7 @@ interface from the repository root:
 ```powershell
 python -m pip install -r requirements-oolel-annotation.txt
 python scripts/download_external_data.py lexique4
-python scripts/run_oolel_batch_annotation.py
+python scripts/run_oolel_batch_annotation.py --campaign oolel_assisted_v1
 ```
 
 Then open <http://127.0.0.1:5002>.
@@ -55,7 +110,7 @@ computers so that the app reloads the updated history and correction memory.
 ```powershell
 # Before reviewing on a computer
 git pull --ff-only
-python scripts/run_oolel_batch_annotation.py
+python scripts/run_oolel_batch_annotation.py --campaign oolel_assisted_v1
 
 # After saving reviews and stopping Flask
 $campaign = 'data/annotations/campaigns/oolel_assisted_v1'
@@ -120,6 +175,19 @@ the complete-sentence review remains mandatory.
 Adding new comments (as opposed to reviewing already prepared ones) requires
 your original local comment pool. Generating new suggestions also requires
 the Oolel model and its inference dependencies.
+
+Batch selection skips comments already reviewed or queued, even under a
+different source ID or video. Every review status counts, including
+`discard_uninteresting`. Comparison ignores case, outer punctuation,
+invisible formatting characters and repeated whitespace, but preserves
+meaningful Wolof diacritics and token boundaries. Earlier campaign files
+are not rewritten.
+
+When adding candidates from a sync checkout, point `PFE_DATA_DIR` at the
+original project's `data` folder before running the preparation command.
+The new candidate and review files stay in the sync checkout. If other
+annotation histories are stored elsewhere, add `--history-root PATH`
+for each additional `data/annotations` folder.
 
 Add manageable batches rather than generating all remaining comments at once:
 

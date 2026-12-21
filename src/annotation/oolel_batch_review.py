@@ -320,6 +320,28 @@ class OolelBatchReviewService:
         input_sentence, replacement_units = self._replacement_units(record)
         decorated["input_sentence"] = input_sentence
         decorated["replacement_units"] = replacement_units
+        pair = getattr(self.annotation_service, "external_sentence_suggestions", {}).get(
+            int(record["source_index"]), {})
+        if pair.get("mono_sentence"):
+            mono = decorated["mono_sentence"] = pair["mono_sentence"]
+            tokens = surface_word_tokens(input_sentence)
+            aligned = align_oolel_segments(tokens, mono)
+            reverse = {(s["target_start"], s["target_end"], s["source_start"], s["source_end"])
+                       for s in align_oolel_segments(surface_word_tokens(mono), input_sentence)}
+            spans = {(s["source_start"], s["source_end"]): s["oolel_text"] for s in aligned
+                     if s["source_count"] and s["target_count"] and
+                     (s["source_start"], s["source_end"], s["target_start"], s["target_end"]) in reverse}
+            f_reverse = {(s["target_start"], s["target_end"], s["source_start"], s["source_end"])
+                         for s in align_oolel_segments(surface_word_tokens(record["auto_sentence"]), input_sentence)}
+            for unit in replacement_units:
+                indices = (unit["source_start"],unit["source_end"],unit["target_start"],unit["target_end"])
+                alt = spans.get(indices[:2]) if indices in f_reverse else None
+                unit["mono_text"] = alt
+                unit["model_disagreement"] = alt is not None and alt != unit["oolel_text"]
+                if alt:
+                    unit["suggestions"] = list(dict.fromkeys([unit["oolel_text"],unit["source_text"],alt,
+                                                             *unit["suggestions"]]))
+                    unit["suggestions"] = [s for s in unit["suggestions"] if s]
         decorated["memory_applied_count"] = sum(
             unit["auto_selected"] for unit in decorated["replacement_units"]
         )
@@ -392,6 +414,8 @@ class OolelBatchReviewService:
                     "confirmation_source": str(
                         correction.get("confirmation_source", "manual")
                     ),
+                    "starting_candidate": (correction.get("starting_candidate")
+                                           if correction.get("starting_candidate") in expected["suggestions"] else None),
                 }
             )
         if status == "keep" and not str(item.get("manual_sentence", "")).strip():
@@ -441,6 +465,7 @@ class OolelBatchReviewService:
                         "manual_sentence": manual_sentence,
                         "token_rows": source_token_rows,
                         "elapsed_ms": int(item.get("elapsed_ms", 0) or 0),
+                        **({"paired_choices": explicit_corrections} if record.get("mono_sentence") else {}),
                     }
                 )
                 saved += 1

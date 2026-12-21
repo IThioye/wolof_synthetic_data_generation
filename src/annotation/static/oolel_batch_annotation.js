@@ -71,12 +71,14 @@ function renderSentenceList() {
       if (selected) classes.push("selected");
       if (unit.memory_default) classes.push("memory");
       if (unit.changed_from_input) classes.push("oolel-change");
+      if (unit.model_disagreement) classes.push("model-disagreement");
       if (!unit.oolel_text) classes.push("deleted-unit");
       const display = unit.oolel_text || `[deleted: ${unit.source_text}]`;
       const title = unit.memory_default
         ? `Aligned input: ${unit.source_text || "none"}. Earlier correction: ${unit.memory_default}`
         : `Aligned input used for candidates: ${unit.source_text || "none (Oolel insertion)"}`;
-      return `<button type="button" class="${classes.join(" ")}" data-record="${recordIndex}" data-unit="${unit.unit_index}" title="${escapeHtml(title)}">${escapeHtml(display)}</button>`;
+      const altTitle = unit.mono_text ? ` · MoNoise: ${unit.mono_text}` : "";
+      return `<button type="button" class="${classes.join(" ")}" data-record="${recordIndex}" data-unit="${unit.unit_index}" title="${escapeHtml(title + altTitle)}">${escapeHtml(display)}</button>`;
     }).join("");
     const memoryNote = record.memory_applied_count
       ? `<p class="memory-hint">${record.memory_applied_count} earlier correction(s) preselected for confirmation.</p>`
@@ -86,7 +88,8 @@ function renderSentenceList() {
         <span class="sentence-number">Sentence ${recordIndex + 1} · source ${record.source_index}</span>
         <select class="status-select" data-record="${recordIndex}" aria-label="Annotation status">${statusOptions(record.status)}</select>
       </div>
-      <p class="source-line"><b>Input:</b> ${escapeHtml(record.input_sentence)}</p>
+      <p class="source-line"><b>Input:</b> ${escapeHtml(record.comment)}</p>
+      ${record.mono_sentence ? `<p class="source-line"><b>MoNoise:</b> ${escapeHtml(record.mono_sentence)}</p><small>F5 draft below. Underlined words have a different aligned MoNoise proposal. Select any word to edit; check spacing in the final sentence.</small>` : ""}
       <div class="token-line" aria-label="Oolel replacement units">${tokens || "<em>No Oolel token</em>"}</div>
       ${memoryNote}
     </article>`;
@@ -159,6 +162,8 @@ function renderCorrection() {
   byId("correction-counter").textContent = `${state.currentCorrection + 1} / ${state.correctionQueue.length}`;
   byId("correction-input-context").textContent = record.input_sentence;
   byId("correction-oolel-context").textContent = record.auto_sentence;
+  byId("mono-context-block").classList.toggle("hidden", !record.mono_sentence);
+  byId("correction-mono-context").textContent = record.mono_sentence || "";
   byId("observed-token").textContent = unit.oolel_text || `(Oolel deleted “${unit.source_text}”)`;
   byId("correction-value").value = selection.correction;
   byId("correction-message").textContent = "";
@@ -184,13 +189,16 @@ function renderCorrection() {
     const activeClass = suggestion === selection.correction ? " active" : "";
     const oolelClass = suggestion === unit.oolel_text ? " oolel-candidate" : "";
     const inputClass = suggestion === unit.source_text && suggestion !== unit.oolel_text ? " input-candidate" : "";
-    const suffix = oolelClass ? " <small>current Oolel</small>" : inputClass ? " <small>input</small>" : "";
+    const sources = [oolelClass && (record.mono_sentence ? "F5" : "Oolel"), suggestion === unit.source_text && "input",
+      suggestion === unit.mono_text && "MoNoise"].filter(Boolean);
+    const suffix = sources.length ? ` <small>${sources.join(" / ")}</small>` : "";
     return `<button type="button" class="candidate${activeClass}${oolelClass}${inputClass}" data-value="${escapeHtml(suggestion)}" title="${escapeHtml(candidateTitle(unit, suggestion))}">${escapeHtml(suggestion)}${suffix}</button>`;
   }).join("");
   byId("candidate-list").querySelectorAll(".candidate").forEach((button) => {
     button.addEventListener("click", () => {
       byId("correction-value").value = button.dataset.value;
       selection.correction = button.dataset.value;
+      selection.starting_candidate = button.dataset.value;
       selection.completed = true;
       if (unit.memory_options.some((option) => option.correction === button.dataset.value)) {
         selection.confirmation_source = "memory_confirmed";
@@ -198,6 +206,8 @@ function renderCorrection() {
         selection.confirmation_source = "kept_oolel";
       } else if (unit.source_text === button.dataset.value) {
         selection.confirmation_source = "restored_input";
+      } else if (unit.mono_text === button.dataset.value) {
+        selection.confirmation_source = "monoise_candidate";
       } else {
         selection.confirmation_source = "lookup_candidate";
       }
@@ -217,7 +227,7 @@ function commitCorrection({ allowEmpty = false } = {}) {
   }
   active.selection.correction = value;
   active.selection.completed = true;
-  if (!["lookup_candidate", "kept_oolel", "restored_input", "memory_confirmed"].includes(active.selection.confirmation_source)) {
+  if (!["lookup_candidate", "kept_oolel", "restored_input", "memory_confirmed","monoise_candidate"].includes(active.selection.confirmation_source)) {
     active.selection.confirmation_source = value ? "manual" : "deletion";
   }
   return true;
@@ -240,10 +250,12 @@ function renderFinalReview() {
     if (record.status !== "keep") {
       return `<article class="final-card"><h3>Sentence ${index + 1}</h3><p class="final-source">${escapeHtml(record.comment)}</p><p class="discard-summary">Not retained: ${escapeHtml(record.status.replaceAll("_", " "))}</p></article>`;
     }
-    record.finalSentence = reconstructSentence(record);
+    const draft = record.selected.size ? reconstructSentence(record) : record.auto_sentence;
+    if (draft !== record.lastDraft) record.finalSentence = draft;
+    record.lastDraft = draft;
     return `<article class="final-card">
       <h3>Sentence ${index + 1} · final human reference</h3>
-      <p class="final-source">Original: ${escapeHtml(record.comment)}<br>Oolel: ${escapeHtml(record.auto_sentence)}</p>
+      <p class="final-source">Original: ${escapeHtml(record.comment)}<br>Oolel: ${escapeHtml(record.auto_sentence)}${record.mono_sentence ? `<br>MoNoise: ${escapeHtml(record.mono_sentence)}` : ""}</p>
       <textarea data-record="${index}" spellcheck="false">${escapeHtml(record.finalSentence)}</textarea>
     </article>`;
   }).join("");
@@ -296,6 +308,7 @@ async function saveBatch() {
       source_text: record.replacement_units[unitIndex].source_text,
       correction: selection.correction,
       confirmation_source: selection.confirmation_source,
+      starting_candidate: selection.starting_candidate ?? null,
     })),
   }));
   const button = byId("save-batch");

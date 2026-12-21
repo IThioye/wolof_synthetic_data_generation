@@ -240,6 +240,21 @@ class FakeBatchAnnotationService:
         return {}
 
 
+def test_paired_wizard_uses_same_input_and_keeps_final_authoritative(tmp_path):
+    base = FakeBatchAnnotationService()
+    base.external_sentence_suggestions = {100: {"mono_sentence":"defal ko"}}
+    service = OolelBatchReviewService(base, tmp_path/"memory.csv")
+    record = service.next_batch(size=1)[0]
+    first, second = record["replacement_units"]
+    assert first["model_disagreement"] and first["mono_text"] == "defal"
+    assert first["suggestions"].count("defal") == 1 and not second["model_disagreement"]
+    service.save_batch([dict(position=0,source_index=100,status="keep",manual_sentence="def ko",
+        corrections=[dict(unit_index=0,source_text="dfal",observed_oolel="dfel",correction="defal",
+                          starting_candidate="defal",confirmation_source="monoise_candidate")])])
+    assert base.saved_payloads[0]["manual_sentence"] == "def ko"
+    assert base.saved_payloads[0]["paired_choices"][0]["starting_candidate"] == "defal"
+
+
 def test_batch_service_limits_to_ten_and_reuses_confirmed_memory(tmp_path):
     base = FakeBatchAnnotationService()
     memory_path = tmp_path / "memory.csv"

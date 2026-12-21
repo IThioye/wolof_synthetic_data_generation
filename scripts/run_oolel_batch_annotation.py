@@ -16,7 +16,7 @@ CAMPAIGN_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_-]*$")
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--campaign", default="oolel_assisted_v1")
+    parser.add_argument("--campaign", default="f5_monoise_review_v1")
     parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--port", type=int, default=5002)
     return parser.parse_args()
@@ -41,7 +41,8 @@ def main() -> None:
     if not CAMPAIGN_RE.fullmatch(args.campaign):
         raise SystemExit("Invalid campaign name")
     root = PROJECT_ROOT / "data" / "annotations" / "campaigns" / args.campaign
-    suggestions = root / "oolel_suggestions_cleaned.csv"
+    suggestions = root / ("paired_suggestions.csv" if args.campaign == "f5_monoise_review_v1"
+                          else "oolel_suggestions_cleaned.csv")
     candidates = root / "oolel_candidates.csv"
     if not suggestions.is_file():
         raise SystemExit(

@@ -1,5 +1,24 @@
 # Synthetic Data Generation for Robust Informal Wolof Normalization
 
+**Annotation branch — 200 prepared F5 + MoNoise comments.** From this checkout:
+
+```powershell
+python -m pip install -r requirements-oolel-annotation.txt
+python scripts/download_external_data.py lexique4
+python scripts/run_oolel_batch_annotation.py
+```
+
+Open http://127.0.0.1:5002. Both model proposals are already cached; **do not run
+the generator again** to review these rows. No GPU, checkpoints, or full comment
+pool are needed. To export your reviewed gate labels, run
+`python scripts/prepare_oolel_assisted_annotation.py --export-gate`.
+To sync progress, stop Flask, stage the changed `gold_annotations.csv`,
+`token_corrections.csv` and (if present) `oolel_token_correction_memory.csv`
+under `data/annotations/campaigns/f5_monoise_review_v1/`, commit, and push this
+branch. Pull before reviewing on the other computer. Use one reviewer checkout
+at a time. Generating *new* rows is a separate workflow requiring the original
+research environment and local artifacts; see [the guide](docs/oolel_batch_annotation.md).
+
 This repository contains an independent aivancity PFE investigating whether
 synthetic formal-to-informal Wolof pairs can improve normalization of authentic,
 informal, and French-Wolof code-switched YouTube comments.

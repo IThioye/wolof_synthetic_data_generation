@@ -85,12 +85,49 @@ def text_sha256(text: str) -> str:
     return hashlib.sha256(str(text).encode("utf-8")).hexdigest()
 
 
+def comment_dedup_key(value: object) -> str:
+    """Ignore presentation differences without folding Wolof spelling variants."""
+    if not isinstance(value, str):
+        return ""
+    text = unicodedata.normalize("NFC", value.casefold())
+    text = "".join(ch for ch in text if unicodedata.category(ch) != "Cf")
+    joiners = {"'": "'", "\u2019": "'", "\u02bc": "'", "-": "-", "\u2010": "-", "\u2011": "-"}
+    pieces = []
+    for i, ch in enumerate(text):
+        if ch in joiners:
+            internal = 0 < i < len(text) - 1 and text[i - 1].isalnum() and text[i + 1].isalnum()
+            pieces.append(joiners[ch] if internal else " ")
+        else:
+            pieces.append(" " if unicodedata.category(ch).startswith("P") else ch)
+    return " ".join("".join(pieces).split())
+
+
 def _read_csv(path: str | Path) -> list[dict]:
     path = Path(path)
     if not path.is_file() or not path.stat().st_size:
         return []
     with path.open(encoding="utf-8-sig", newline="") as handle:
         return list(csv.DictReader(handle))
+
+
+def annotation_history_keys(annotation_roots: Iterable[Path]) -> tuple[set[int], set[str]]:
+    """Collect every reviewed or queued source, regardless of review status."""
+    paths = set()
+    for root in annotation_roots:
+        paths.add((root / "gold_annotations.csv").resolve())
+        paths.update(path.resolve() for path in (root / "splits").glob("gold_*.csv"))
+        paths.update(path.resolve() for path in (root / "campaigns").glob("*/gold_annotations.csv"))
+        paths.update(path.resolve() for path in (root / "campaigns").glob("*/oolel_candidates.csv"))
+    ids, keys = set(), set()
+    for path in sorted(paths):
+        for row in _read_csv(path):
+            source_index = row.get("source_index")
+            if source_index:
+                ids.add(int(source_index))
+            key = comment_dedup_key(row.get("comment"))
+            if key:
+                keys.add(key)
+    return ids, keys
 
 
 def append_rows(path: str | Path, rows: Iterable[Mapping], fields: tuple[str, ...]) -> None:
@@ -111,19 +148,23 @@ def select_new_candidates(
     annotated_ids: set[int],
     existing_candidate_ids: set[int],
     limit: int,
+    excluded_comment_keys: Iterable[str] = (),
 ) -> list[dict]:
     """Select the next deterministic, video-interleaved unreviewed rows."""
     if limit < 1:
         raise ValueError("limit must be positive")
     selected: list[dict] = []
-    for row in comments.to_dict("records"):
-        source_index = int(row["source_index"])
-        if source_index in annotated_ids or source_index in existing_candidate_ids:
+    seen_ids = annotated_ids | existing_candidate_ids
+    seen_keys = set(excluded_comment_keys)
+    for row in comments.itertuples(index=False):
+        source_index = int(row.source_index)
+        if source_index in seen_ids:
             continue
-        comment = str(row["clean_comment"]).strip()
-        if not comment:
+        key = comment_dedup_key(row.clean_comment)
+        if not key or key in seen_keys:
             continue
-        video_url = str(row.get("video_url", ""))
+        comment = row.clean_comment.strip()
+        video_url = str(getattr(row, "video_url", ""))
         if video_url == "nan":
             video_url = ""
         selected.append(
@@ -135,6 +176,8 @@ def select_new_candidates(
                 "selected_utc": utc_now(),
             }
         )
+        seen_ids.add(source_index)
+        seen_keys.add(key)
         if len(selected) == limit:
             break
     return selected
@@ -146,6 +189,7 @@ def append_candidate_batch(
     *,
     annotated_ids: set[int],
     limit: int,
+    excluded_comment_keys: Iterable[str] = (),
 ) -> list[dict]:
     existing = _read_csv(path)
     existing_ids = {int(row["source_index"]) for row in existing}
@@ -154,6 +198,9 @@ def append_candidate_batch(
         annotated_ids=annotated_ids,
         existing_candidate_ids=existing_ids,
         limit=limit,
+        excluded_comment_keys=set(excluded_comment_keys) | {
+            comment_dedup_key(row.get("comment")) for row in existing
+        },
     )
     append_rows(path, selected, CANDIDATE_FIELDS)
     return selected
@@ -330,6 +377,10 @@ def generate_pending_suggestions(
 
     candidates = _read_csv(candidates_path)
     latest = _read_csv(suggestions_path)
+    if any((row.get("model_id"), row.get("requested_revision"), row.get("system_prompt_sha256"))
+           != (corrector.model_id, corrector.revision, text_sha256(corrector.system_prompt))
+           for row in latest):
+        raise ValueError("Cache model, revision or prompt mismatch; use a separate campaign/cache.")
     completed = {
         (int(row["source_index"]), row.get("comment_sha256"))
         for row in latest
@@ -376,6 +427,8 @@ def write_manifest(
     candidates_path: str | Path,
     suggestions_path: str | Path,
     system_prompt: str = BASELINE_PROMPT_V1,
+    model_id: str = OOLEL_MODEL_ID,
+    revision: str = OOLEL_REVISION,
 ) -> Path:
     candidates = _read_csv(candidates_path)
     suggestions = load_suggestion_cache(suggestions_path)
@@ -389,8 +442,8 @@ def write_manifest(
     payload = {
         "campaign": campaign,
         "created_or_updated_utc": utc_now(),
-        "model_id": OOLEL_MODEL_ID,
-        "requested_revision": OOLEL_REVISION,
+        "model_id": model_id,
+        "requested_revision": revision,
         "license": OOLEL_LICENSE,
         "task": "human-reviewed annotation assistance",
         "candidate_count": len(candidates),

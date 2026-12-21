@@ -655,6 +655,7 @@ class AnnotationService:
                 "selected_candidate": row["selected"],
                 "final_correction": row["manual"],
                 **({"sentence_target": manual_sentence} if index == 0 else {}),
+                **({"paired_choices": payload["paired_choices"]} if index == 0 and "paired_choices" in payload else {}),
             }
             for index, row in enumerate(normalized_rows)
         ]
