@@ -1,5 +1,8 @@
 # Oolel-Corrector LoRA fine-tuning (leave-one-video-out)
 
+For a fresh machine, start with [the portable setup](oolel_lora_portable_setup.md):
+focused dependencies, pinned downloads, offline preflight and safe run commands.
+
 This guide runs `scripts/finetune_oolel_lora_cv.py`, which fine-tunes
 `soynade-research/Oolel-Corrector` with a LoRA adapter on the human-reviewed
 campaign data and scores it on videos it never saw. It exists to answer one
@@ -9,10 +12,11 @@ question: **does a sentence-level model beat the MoNoise ranker on the same data
 
 - **Data:** the locked Gold-train rows plus every `keep` row of
   `data/annotations/campaigns/*/gold_annotations.csv` (479 pairs from 5 videos at the
-  time of writing; the pool grows as you annotate). Loaded by
+  time of the original draft; the current committed snapshot has **450 pairs**, and
+  the pool grows as you annotate). Loaded by
   `src/modeling/campaign_pool.py`, the same loader the MoNoise evaluation uses. The
-  frozen Gold-dev/test rows are never read, and the script stops if a pool sentence
-  matches one.
+  frozen Gold-dev/test rows are read only for overlap checks, not training or
+  selection, and the script stops if a pool input matches one.
 - **Folds:** one video is held out at a time (5 videos = 5 folds, in the same order and with
   the same training-row sampling as `scripts/run_monoise_campaign_cv.py`).
 - **Training:** a fresh LoRA adapter (rank 16, all linear layers) on the Oolel-Corrector base
@@ -41,12 +45,10 @@ question: **does a sentence-level model beat the MoNoise ranker on the same data
 - For the synthetic stage only: `data/synthetic/m4_oolel_external_pairs.csv` (gitignored). Create it with
 
   ```powershell
-  python scripts/download_external_data.py oolel
-  python scripts/generate_synthetic_datasets.py --methods m4
-  git checkout -- data/synthetic/m4_oolel_manifest.json   # the generator rewrites this tracked file
+  python scripts/prepare_oolel_lora.py --prepare-m4
   ```
 
-  (The generator reproduces the frozen M4 file byte for byte.)
+  This reproduces the frozen M4 CSV byte for byte without rewriting tracked manifests.
 
 ## Steps
 
@@ -94,7 +96,9 @@ python scripts/finetune_oolel_lora_cv.py --run-name lora_m4 --synthetic m4 --fra
 ```
 
 Add `--seeds 2026 2027` to any run to average two seeds (doubles the time). Runs are
-resumable: rerun the same command and finished jobs are skipped. Every job prints its
+resumable: rerun the same command and finished jobs are skipped. Data, recipe and
+implementation fingerprints must match; otherwise use a new run name. Interrupted
+folds restart from the beginning, not an optimizer checkpoint. Every job prints its
 training loss every 10 steps, decoding progress, and an ETA. If a job fails (for example
 out of memory), the others continue and it is retried on rerun.
 
@@ -109,7 +113,10 @@ Each run writes `results/oolel_lora_cv/<run-name>/`:
 | `job_results.jsonl` | one line per fold with predictions, raw model outputs and training losses |
 | `protocol.json` | every argument and package version used |
 
-Compare with the MoNoise runs on the same 5 videos (CER, all training rows, seed 2026):
+Earlier MoNoise reference numbers (all training rows, seed 2026) are below.
+They were documented with a 479-pair pool, whereas the currently committed pool
+has 450 pairs. **Do not treat them as a matched comparison** without recovering
+their original snapshot, or rerunning MoNoise on the identical frozen pool:
 
 | Method | CER | WER | correction F1 |
 |---|---|---|---|
@@ -125,7 +132,8 @@ Things to check besides the headline CER:
 - **Per video:** a model that wins on average but loses badly on one video is fragile.
 - **Zero-shot vs fine-tuned:** the gain from adaptation. Zero-shot should be near the quality of the
   pre-annotations you reviewed.
-- Differences below about 0.005 CER are inside seed and sampling noise at this data size.
+- Assess uncertainty with paired comparisons, multiple seeds and per-video scores;
+  there is no universal CER difference below which a result is necessarily noise.
 
 ## If something goes wrong
 

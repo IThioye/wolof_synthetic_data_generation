@@ -4,7 +4,8 @@ Pool = locked Gold-train + every ``keep`` row of the campaigns under
 ``data/annotations/campaigns`` (the same pool and fold order as
 ``scripts/run_monoise_campaign_cv.py``, so numbers are directly comparable). Each fold holds out one
 video, fine-tunes a fresh LoRA adapter on the other videos (optionally after a synthetic stage such
-as M4), decodes the held-out video greedily and scores it. The frozen Gold dev/test rows are never read.
+as M4), decodes the held-out video greedily and scores it. Frozen Gold dev/test rows are read
+only for overlap audits, never for fitting or selection.
 
 No epoch count or learning rate is selected on the held-out fold: the recipe is fixed up front.
 ``--epochs 0`` skips training and scores the unmodified Oolel-Corrector (zero-shot baseline).
@@ -17,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import gc
+import hashlib
 import json
 import math
 import os
@@ -336,11 +338,51 @@ def job_key(job) -> tuple:
     return (job["synthetic"], job["fraction"], job["seed"], job["fold"])
 
 
+def ensure_resume_protocol(run_dir, protocol, pool):
+    """Never reuse a fold trained with different data, recipe, or implementation."""
+    from scripts.prepare_oolel_lora import pool_snapshot, sha256
+
+    ignored = {"run_name", "output_root", "model_path", "started_utc", "torch", "pool_rows", "videos",
+               "local_files_only", "inspect", "aggregate_only", "max_folds", "only_videos"}
+    recipe = {k: v for k, v in protocol.items() if k not in ignored}
+    snapshot = pool_snapshot(pool)
+    # Normalize Git checkout line endings, not data/model checksums.
+    implementation = {name: hashlib.sha256((ROOT / name).read_text(encoding="utf-8").encode("utf-8")).hexdigest()
+                      for name in (
+        "scripts/finetune_oolel_lora_cv.py", "scripts/prepare_oolel_lora.py", "src/modeling/campaign_pool.py",
+        "src/modeling/benchmark_data.py", "src/modeling/metrics.py",
+        "src/annotation/oolel_assistance.py")}
+    # Check synthetic inputs as well as the human pool (without changing either).
+    from src.modeling.benchmark_data import METHOD_PATHS
+    resources = {}
+    for spec in protocol["synthetic"]:
+        if spec != "none":
+            for method in spec.split("+"):
+                resources[method] = sha256(METHOD_PATHS[method])
+    fingerprint = hashlib.sha256(json.dumps(
+        dict(recipe=recipe, pool=snapshot, implementation=implementation, synthetic=resources),
+        sort_keys=True).encode()).hexdigest()
+    path = run_dir / "protocol.json"
+    if (run_dir / RESULT_FILE).is_file():
+        previous = json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
+        if previous.get("resume_fingerprint") != fingerprint:
+            raise ValueError("Run data/configuration/implementation changed or legacy run lacks a fingerprint. "
+                             "Use a NEW --run-name; existing results have not been modified.")
+    return dict(protocol, pool_snapshot=snapshot, implementation_sha256=implementation,
+                synthetic_sha256=resources, resume_fingerprint=fingerprint)
+
+
 def aggregate(run_dir: Path, pool: pd.DataFrame) -> None:
     results = load_results(run_dir / RESULT_FILE)
     if not results:
         print("No finished jobs to aggregate.")
         return
+    from scripts.prepare_oolel_lora import pool_snapshot
+    protocol_path = run_dir / "protocol.json"
+    if protocol_path.is_file():
+        snapshot = json.loads(protocol_path.read_text(encoding="utf-8")).get("pool_snapshot")
+        if snapshot is not None and snapshot != pool_snapshot(pool):
+            raise ValueError("Pool changed since this run. Restore the original data before aggregating.")
     by_id = pool.set_index("source_id")
     seed_rows, video_rows = [], []
     groups: dict[tuple, list[dict]] = {}
@@ -409,6 +451,11 @@ def inspect(tok, pool, args) -> None:
 
 # ----------------------------------------------------------------------------- main
 def main() -> None:
+    # Windows terminals/piped logs may otherwise use cp1252, which cannot print
+    # all Wolof characters or the tokenizer's multilingual chat template.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     args = parse_args()
     run_dir = args.output_root / args.run_name
     run_dir.mkdir(parents=True, exist_ok=True)
@@ -440,6 +487,7 @@ def main() -> None:
     protocol = {k: (str(v) if isinstance(v, Path) else v) for k, v in vars(args).items()}
     protocol.update(pool_rows=len(pool), videos=videos, model_path=str(model_path),
                     started_utc=datetime.now(timezone.utc).isoformat(), torch=torch.__version__)
+    protocol = ensure_resume_protocol(run_dir, protocol, pool)
     (run_dir / "protocol.json").write_text(json.dumps(protocol, indent=2), encoding="utf-8")
 
     done = {job_key(r) for r in load_results(run_dir / RESULT_FILE)}

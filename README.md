@@ -1,6 +1,6 @@
 # Synthetic Data Generation for Robust Informal Wolof Normalization
 
-**Annotation branch — 200 prepared F5 + MoNoise comments.** From this checkout:
+**Annotation branch — 400 prepared F5 + MoNoise comments.** From this checkout:
 
 ```powershell
 python -m pip install -r requirements-oolel-annotation.txt
@@ -18,6 +18,10 @@ under `data/annotations/campaigns/f5_monoise_review_v1/`, commit, and push this
 branch. Pull before reviewing on the other computer. Use one reviewer checkout
 at a time. Generating *new* rows is a separate workflow requiring the original
 research environment and local artifacts; see [the guide](docs/oolel_batch_annotation.md).
+
+To run the new Oolel LoRA evaluation on another machine, follow
+[the portable fine-tuning setup](docs/oolel_lora_portable_setup.md). The branch
+includes the reviewed training data; the helper downloads pinned large inputs.
 
 This repository contains an independent aivancity PFE investigating whether
 synthetic formal-to-informal Wolof pairs can improve normalization of authentic,
