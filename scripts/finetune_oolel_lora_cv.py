@@ -23,6 +23,7 @@ import json
 import math
 import os
 import random
+import shutil
 import sys
 import time
 import traceback
@@ -190,13 +191,14 @@ def train_stage(model, tok, examples, *, epochs, lr, batch_size, seed, device, l
     rng = random.Random(seed)
     model.train()
     model.config.use_cache = False
-    started, step, history = time.time(), 0, []
+    started, step, history, padded_tokens = time.time(), 0, [], 0
     for epoch in range(epochs):
         order = list(range(len(examples)))
         rng.shuffle(order)
         running = []
         for start in range(0, len(order), batch_size):
             ids, mask, labels = collate([examples[i] for i in order[start:start + batch_size]], tok.pad_token_id, device)
+            padded_tokens += ids.numel()
             with torch.autocast(device_type="cuda", dtype=torch.bfloat16, enabled=device == "cuda"):
                 loss = model(input_ids=ids, attention_mask=mask, labels=labels).loss
             loss.backward()
@@ -209,7 +211,9 @@ def train_stage(model, tok, examples, *, epochs, lr, batch_size, seed, device, l
             if step % 10 == 0 or step == total:
                 elapsed = time.time() - started
                 print(f"    {label} epoch {epoch + 1}/{epochs} step {step}/{total} loss {np.mean(running[-10:]):.4f} "
-                      f"lr {scheduler.get_last_lr()[0]:.2e} elapsed {elapsed:.0f}s ETA {elapsed / step * (total - step):.0f}s",
+                      f"lr {scheduler.get_last_lr()[0]:.2e} elapsed {elapsed:.0f}s ETA {elapsed / step * (total - step):.0f}s "
+                      f"| {padded_tokens / step:.0f} padded tokens/step"
+                      + (f", peak GPU {torch.cuda.max_memory_allocated() / 2**30:.1f} GB" if device == "cuda" else ""),
                       flush=True)
         history.append(round(float(np.mean(running)), 4))
     return history
@@ -269,7 +273,7 @@ def select_training_rows(pool, job):
 
 def run_job(job, pool, tok, model_path, args, device, run_dir):
     import torch
-    from peft import LoraConfig, get_peft_model
+    from peft import LoraConfig, PeftModel, get_peft_model
 
     started = time.time()
     test = pool[pool["video_url"].eq(job["video"])].reset_index(drop=True)
@@ -281,39 +285,70 @@ def run_job(job, pool, tok, model_path, args, device, run_dir):
     np.random.seed(job["seed"])
     torch.manual_seed(job["seed"])
 
+    load_began = time.time()
     model = load_base(model_path, device)
+    load_seconds = time.time() - load_began
+    first = next(model.parameters())
+    print(f"    base model: {sum(p.numel() for p in model.parameters()) / 1e9:.2f}B parameters, dtype {first.dtype}, "
+          f"device {first.device}, attention {getattr(model.config, '_attn_implementation', '?')}"
+          + (f", GPU memory {torch.cuda.memory_allocated() / 2**30:.1f} GB" if device == "cuda" else ""), flush=True)
     log = {"gold_epoch_loss": [], "synthetic_epoch_loss": [], "skipped_long_examples": 0}
-    train_seconds = 0.0
-    if args.epochs > 0 or (synthetic is not None and args.syn_epochs > 0):
-        model = get_peft_model(model, LoraConfig(
-            r=args.lora_r, lora_alpha=args.lora_alpha, lora_dropout=args.lora_dropout,
-            target_modules="all-linear", task_type="CAUSAL_LM"))
+    train_seconds = stage1_seconds = gold_seconds = 0.0
+    use_stage1 = synthetic is not None and args.syn_epochs > 0
+    if args.epochs > 0 or use_stage1:
+        # Stage 1 sees only synthetic data, so it is identical for every fold and gold fraction of a
+        # (stage-1 spec, seed): train it once, keep the adapter, and start each fold from that copy.
+        stage_dir = run_dir / "stage1" / f"{job['synthetic']}_s{job['seed']}"
+        stage_meta = stage_dir / "stage1.json"
+        reuse_stage1 = use_stage1 and stage_meta.is_file()
+        if reuse_stage1:
+            model = PeftModel.from_pretrained(model, str(stage_dir), is_trainable=True)
+            log["synthetic_epoch_loss"] = json.loads(stage_meta.read_text(encoding="utf-8"))["synthetic_epoch_loss"]
+            log["stage1_reused"] = True
+            print(f"    stage1 adapter reused from {stage_dir}", flush=True)
+        else:
+            model = get_peft_model(model, LoraConfig(
+                r=args.lora_r, lora_alpha=args.lora_alpha, lora_dropout=args.lora_dropout,
+                target_modules="all-linear", task_type="CAUSAL_LM"))
         if args.grad_checkpointing:
             model.enable_input_require_grads()
             model.gradient_checkpointing_enable()
         trainable = sum(p.numel() for p in model.parameters() if p.requires_grad)
         log["trainable_parameters"] = trainable
         began = time.time()
-        if synthetic is not None and args.syn_epochs > 0:
+        if use_stage1 and not reuse_stage1:
             examples, skipped = build_examples(tok, synthetic, args.max_seq_len)
             log["skipped_long_examples"] += skipped
+            stage_began = time.time()
             log["synthetic_epoch_loss"] = train_stage(
                 model, tok, examples, epochs=args.syn_epochs, lr=args.syn_lr, batch_size=args.batch_size,
                 seed=job["seed"], device=device, label="stage1")
+            stage1_seconds = time.time() - stage_began
+            temporary = stage_dir.with_name(stage_dir.name + ".tmp")
+            shutil.rmtree(temporary, ignore_errors=True)
+            model.save_pretrained(str(temporary))
+            (temporary / "stage1.json").write_text(
+                json.dumps({"synthetic_epoch_loss": log["synthetic_epoch_loss"]}), encoding="utf-8")
+            shutil.rmtree(stage_dir, ignore_errors=True)
+            temporary.replace(stage_dir)
         if args.epochs > 0:
             examples, skipped = build_examples(tok, train, args.max_seq_len)
             log["skipped_long_examples"] += skipped
+            gold_began = time.time()
             log["gold_epoch_loss"] = train_stage(
                 model, tok, examples, epochs=args.epochs, lr=args.lr, batch_size=args.batch_size,
                 seed=job["seed"], device=device, label="gold")
+            gold_seconds = time.time() - gold_began
         train_seconds = time.time() - began
         if args.save_adapters:
             tag = f"{job['synthetic']}_f{job['fraction']}_s{job['seed']}_{job['video'].rsplit('=', 1)[-1]}"
             model.save_pretrained(str(run_dir / "adapters" / tag))
 
     sources = test["source_text"].tolist()
+    decode_began = time.time()
     decoded = generate(model, tok, sources, batch_size=args.eval_batch_size, max_new_tokens=args.max_new_tokens,
                        repetition_penalty=args.repetition_penalty, device=device, label="eval")
+    decode_seconds = time.time() - decode_began
     predictions, fallbacks, truncated = finish_predictions(sources, decoded)
     del model
     gc.collect()
@@ -323,6 +358,8 @@ def run_job(job, pool, tok, model_path, args, device, run_dir):
         **job, "train_rows": len(train), "synthetic_rows": 0 if synthetic is None else len(synthetic),
         "test_rows": len(test), "test_source_ids": test["source_id"].tolist(), "predictions": predictions,
         "raw_outputs": [raw for raw, _ in decoded], "fallback_rows": fallbacks, "truncated_rows": truncated,
+        "load_seconds": round(load_seconds, 1), "stage1_seconds": round(stage1_seconds, 1),
+        "gold_seconds": round(gold_seconds, 1), "decode_seconds": round(decode_seconds, 1),
         "train_seconds": round(train_seconds, 1), "total_seconds": round(time.time() - started, 1), **log,
     }
 
@@ -423,6 +460,20 @@ def aggregate(run_dir: Path, pool: pd.DataFrame) -> None:
         lines.append(f"| {r.synthetic} | {r.fraction:.2f} | {r.mean_train_rows:.0f} | {r.cer:.4f} (+/-{r.cer_seed_std:.4f}) | "
                      f"{r.wer:.4f} | {r.chrf:.1f} | {r.correction_f1:.3f} | {r.correction_precision:.3f} | "
                      f"{r.correction_recall:.3f} | {r.exact_match:.3f} | {r.fallback_rows:.0f} | {r.identity_cer:.4f} |")
+    if all("decode_seconds" in r for r in results):
+        timing = pd.DataFrame([{
+            "synthetic": r["synthetic"], "fraction": r["fraction"], "load": r["load_seconds"],
+            "stage1": r["stage1_seconds"], "gold": r["gold_seconds"], "decode": r["decode_seconds"],
+            "total": r["total_seconds"]} for r in results])
+        mean = timing.groupby(["synthetic", "fraction"]).mean().reset_index()
+        count = timing.groupby(["synthetic", "fraction"]).size().values
+        lines += ["", "## Time per job (seconds, mean)", "",
+                  "| stage 1 | fraction | jobs | load | stage 1 training | gold training | decoding | total |",
+                  "|---|---|---|---|---|---|---|---|"]
+        for (_, r), n in zip(mean.iterrows(), count):
+            lines.append(f"| {r.synthetic} | {r.fraction:.2f} | {n} | {r.load:.0f} | {r.stage1:.0f} | {r.gold:.0f} | "
+                         f"{r.decode:.0f} | {r.total:.0f} |")
+        lines.append(f"\nTotal job time: {timing['total'].sum() / 60:.1f} minutes over {len(timing)} jobs.")
     top = videos["fraction"].max()
     lines += ["", f"## Per held-out video (fraction {top:.2f}, mean over seeds)", "",
               "| stage 1 | video | train | test | CER | WER | F1 | fallbacks |", "|---|---|---|---|---|---|---|---|"]
@@ -496,8 +547,11 @@ def main() -> None:
             if (y, f, s, videos.index(v)) not in done]
     print(f"{len(jobs)} jobs to run ({len(done)} already finished)", flush=True)
     started, finished = time.time(), 0
-    for job in jobs:
-        print(f"\n[{finished + 1}/{len(jobs)}] stage1={job['synthetic']} fraction={job['fraction']} seed={job['seed']} "
+    # Job cost in "row equivalents": training rows (when training) plus a fixed share for loading and decoding.
+    cost = [(len(select_training_rows(pool, j)) if args.epochs > 0 else 0) + 100 for j in jobs]
+    done_cost = 0
+    for job_number, job in enumerate(jobs):
+        print(f"\n[{job_number + 1}/{len(jobs)}] stage1={job['synthetic']} fraction={job['fraction']} seed={job['seed']} "
               f"held-out video={job['video'].rsplit('=', 1)[-1]}", flush=True)
         try:
             result = run_job(job, pool, tok, model_path, args, device, run_dir)
@@ -507,10 +561,13 @@ def main() -> None:
         with open(run_dir / RESULT_FILE, "a", encoding="utf-8") as sink:
             sink.write(json.dumps(result, ensure_ascii=False) + "\n")
         finished += 1
+        done_cost += cost[job_number]
         elapsed = time.time() - started
-        print(f"  done in {result['total_seconds']}s (train {result['train_seconds']}s); fallbacks {result['fallback_rows']}"
-              f"/{result['test_rows']}; elapsed {elapsed / 60:.1f}m, ETA {elapsed / finished * (len(jobs) - finished) / 60:.1f}m",
-              flush=True)
+        remaining = sum(cost) - done_cost
+        print(f"  done in {result['total_seconds']}s (load {result['load_seconds']}s, stage 1 {result['stage1_seconds']}s, "
+              f"gold {result['gold_seconds']}s, decode {result['decode_seconds']}s); fallbacks {result['fallback_rows']}"
+              f"/{result['test_rows']}; elapsed {elapsed / 60:.1f}m, ETA {elapsed / done_cost * remaining / 60:.1f}m "
+              "(weighted by training rows)", flush=True)
     aggregate(run_dir, pool)
     print(f"\nDone. Results in {run_dir}", flush=True)
 

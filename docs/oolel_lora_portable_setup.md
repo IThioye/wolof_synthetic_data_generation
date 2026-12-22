@@ -13,8 +13,10 @@ base Oolel-Corrector, not F5.
 
 The committed pool currently contains **479 pairs from five videos**: 142 original
 Gold-train + 234 kept assisted reviews + 103 kept paired reviews (content hash
-`86c4e4af2a9161377fa20cc8daccfb4d0bae2385dfe0031f53b750722fb1688a`). This is the same
-size as the pool behind the earlier MoNoise results. Both machines should print the
+`9270d9cae4e5d2b79ca203adf6fbe601acd284bf6d8183a671728c67b52c83a1`, after the
+`rek`→`rekk` and `ya`→`yaa` standardization of 2026-12-22). The size matches the pool
+behind the earlier MoNoise and `gold_16gb`/`base_16gb` results, but 25 target spellings
+differ, so those earlier runs used the previous pool. Both machines should print the
 same pool hash, not merely report the same branch name.
 
 ## 1. Recover the branch and create a training environment
@@ -161,14 +163,26 @@ installing `datasets==2.20.0` fails there, it is only needed for `--prepare-m4`:
 `datasets` instead (the M4 file is checked against its frozen SHA-256 either way). Do not install
 into the project's `venv`, which has different package versions.
 
-Suggested runs for this machine (new run names, every comparison with identical settings):
+Timing on this PC (RTX 4090 laptop GPU, defaults): **plug the laptop in before any run.** On battery the GPU
+is throttled heavily: the first smoke run (one fold, 91 training rows) took 5.4 minutes, with training at
+about 5 seconds per step of batch 8. Plugged in, the zero-shot run (`--epochs 0`, five folds, 62 to 117
+decoded rows each) took 6.5 to 10 seconds per fold including model loading. Training time has not been
+measured plugged in yet: time the first `--fractions 1.0` run and extrapolate from it, instead of
+using the unplugged numbers. M4 stage 1 (3,330 rows) is trained once per seed and reused by every fold
+and fraction.
+
+Suggested order (new run names,
+every comparison with identical settings; add `--seeds 2026 2027` later only if the first results are close):
 
 ```powershell
-python scripts/finetune_oolel_lora_cv.py --run-name smoke_16gb --max-folds 1 --fractions 0.25 --local-files-only
 python scripts/finetune_oolel_lora_cv.py --run-name base_16gb --epochs 0 --local-files-only
-python scripts/finetune_oolel_lora_cv.py --run-name gold_16gb --fractions 0.25 0.5 0.75 1.0 --seeds 2026 2027 --local-files-only
-python scripts/finetune_oolel_lora_cv.py --run-name m4_gold_16gb --synthetic m4 --fractions 0.25 0.5 0.75 1.0 --seeds 2026 2027 --local-files-only
+python scripts/finetune_oolel_lora_cv.py --run-name gold_16gb --fractions 1.0 --local-files-only
+python scripts/prepare_oolel_lora.py --prepare-m4
+python scripts/finetune_oolel_lora_cv.py --run-name m4_gold_16gb --synthetic m4 --fractions 1.0 --local-files-only
 ```
 
-Time the smoke run first and multiply by the number of jobs (stage-1 options x fractions x seeds x 5
-folds) before starting the long ones.
+The M4 run trains its stage-1 adapter on the first fold and saves it under
+`results/oolel_lora_cv/<run>/stage1/` (ignored by Git); later folds print
+`stage1 adapter reused`. If you do not see that line from the second fold on, stop the run and tell me.
+Once the plugged-in timing is known, add the learning curve (`--fractions 0.25 0.5 0.75 1.0`)
+and a second seed (`--seeds 2026 2027`) under new run names if the time is acceptable.

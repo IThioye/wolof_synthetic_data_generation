@@ -43,6 +43,7 @@ artifacts/*.model.*
 /artifacts/m5_*
 /artifacts/oolel_lora_setup/
 /results/oolel_lora_cv/*/adapters/
+/results/oolel_lora_cv/*/stage1/
 
 # Optional third-party checkout/build. Eflomal is documented and pinned by
 # commit, but is not embedded as a submodule.

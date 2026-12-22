@@ -12,7 +12,7 @@ question: **does a sentence-level model beat the MoNoise ranker on the same data
 
 - **Data:** the locked Gold-train rows plus every `keep` row of
   `data/annotations/campaigns/*/gold_annotations.csv` (479 pairs from 5 videos at the
-  time of writing, content hash `86c4e4af...688a`; the pool grows as you annotate, and any
+  time of writing, content hash `9270d9ca...83a1`; the pool grows as you annotate, and any
   change needs a new run name). Loaded by
   `src/modeling/campaign_pool.py`, the same loader the MoNoise evaluation uses. The
   frozen Gold-dev/test rows are read only for overlap checks, not training or
@@ -108,7 +108,7 @@ Each run writes `results/oolel_lora_cv/<run-name>/`:
 
 | File | Content |
 |---|---|
-| `summary.md` | pooled CER, WER, chrF, correction F1, precision, recall, fallbacks, and the identity baseline per fraction; per-video table |
+| `summary.md` | pooled CER, WER, chrF, correction F1, precision, recall, fallbacks, and the identity baseline per fraction; per-video table; time per job (load, stage 1, gold training, decoding) |
 | `learning_curve.csv`, `pooled_by_seed.csv`, `per_video.csv` | the same numbers as tables |
 | `job_results.jsonl` | one line per fold with predictions, raw model outputs and training losses |
 | `protocol.json` | every argument and package version used |
