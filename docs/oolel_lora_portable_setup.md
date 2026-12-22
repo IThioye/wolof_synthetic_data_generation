@@ -11,10 +11,10 @@ You do **not** need the full YouTube corpus, F5 adapter, an old virtual environm
 lookup dictionaries, or personal absolute paths. This experiment starts from the
 base Oolel-Corrector, not F5.
 
-The committed pool currently contains **450 pairs from five videos**: 142 original
-Gold-train + 234 kept assisted reviews + 74 kept paired reviews. The earlier
-479-pair results quoted in the evaluation guide need their original data snapshot
-before they can be used as a matched comparison. Both machines should print the
+The committed pool currently contains **479 pairs from five videos**: 142 original
+Gold-train + 234 kept assisted reviews + 103 kept paired reviews (content hash
+`86c4e4af2a9161377fa20cc8daccfb4d0bae2385dfe0031f53b750722fb1688a`). This is the same
+size as the pool behind the earlier MoNoise results. Both machines should print the
 same pool hash, not merely report the same branch name.
 
 ## 1. Recover the branch and create a training environment
@@ -129,3 +129,46 @@ and pull before resuming reviews on another machine.
 No experiment outcomes are promised by this setup. Compare with a MoNoise run
 using the **same frozen pool**, and treat repeated tuning on these five videos
 as exploratory rather than a new independent test.
+
+## Larger GPU (16 GB) and a machine without the `py` launcher
+
+The commands above use batch size 1 and gradient checkpointing, chosen for an 8 GB GPU. On a
+16 GB GPU such as the RTX 4090 laptop GPU (128 GB RAM, 24 cores) the script's own defaults are
+faster and use no checkpointing: training batch size 8, decoding batch size 16. Memory use was
+not measured; if a job runs out of memory, add `--grad-checkpointing` or lower `--batch-size`.
+
+**The training batch size is part of the recipe.** A run with `--batch-size 1` and a run with
+`--batch-size 8` are different experiments and must not be compared as if only the hardware
+changed. Do all runs of one comparison on the same settings, ideally the same machine.
+
+Environment on a machine with Python 3.13 and no `py` launcher (this PC): create the environment
+with the interpreter that is on the path instead of `py -3.11`, and install a CUDA build of
+PyTorch first (the 4090 driver here supports CUDA up to 13.0, so any current CUDA build is fine;
+use the selector command from <https://pytorch.org/get-started/locally/>):
+
+```powershell
+python -m venv .venv-oolel-lora
+.\.venv-oolel-lora\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+# install torch with the CUDA command from the PyTorch selector, then:
+python -m pip install -r requirements-oolel-lora.txt
+python -m pip check
+python scripts/prepare_oolel_lora.py --check
+```
+
+`requirements-oolel-lora.txt` was pinned for Python 3.11. The pins were not tried on 3.13. If
+installing `datasets==2.20.0` fails there, it is only needed for `--prepare-m4`: install a newer
+`datasets` instead (the M4 file is checked against its frozen SHA-256 either way). Do not install
+into the project's `venv`, which has different package versions.
+
+Suggested runs for this machine (new run names, every comparison with identical settings):
+
+```powershell
+python scripts/finetune_oolel_lora_cv.py --run-name smoke_16gb --max-folds 1 --fractions 0.25 --local-files-only
+python scripts/finetune_oolel_lora_cv.py --run-name base_16gb --epochs 0 --local-files-only
+python scripts/finetune_oolel_lora_cv.py --run-name gold_16gb --fractions 0.25 0.5 0.75 1.0 --seeds 2026 2027 --local-files-only
+python scripts/finetune_oolel_lora_cv.py --run-name m4_gold_16gb --synthetic m4 --fractions 0.25 0.5 0.75 1.0 --seeds 2026 2027 --local-files-only
+```
+
+Time the smoke run first and multiply by the number of jobs (stage-1 options x fractions x seeds x 5
+folds) before starting the long ones.
