@@ -120,3 +120,57 @@ saved_utc,source_index,token_index,observed_token,corrected_text,sentence_contex
 2026-12-21T15:28:15+00:00,512,0,couye,kuy,couye doga sétane rek lalal j’aime,manual
 2026-12-21T15:28:15+00:00,512,1,doga,dooga,couye doga sétane rek lalal j’aime,monoise_candidate
 2026-12-21T15:28:15+00:00,513,4,yénésay,yenn saay,fatou bintou danga soff yénésay,manual
+2026-12-22T08:47:10+00:00,3773,0,sadehk,sadehk,sadehk aka bague papam,restored_input
+2026-12-22T08:47:10+00:00,3773,1,aka,aka,sadehk aka bague papam,memory_confirmed
+2026-12-22T08:47:10+00:00,3773,2,bague,bëgg,sadehk aka bague papam,manual
+2026-12-22T08:47:10+00:00,3773,3,papam,pàppam,sadehk aka bague papam,manual
+2026-12-22T08:47:10+00:00,3774,0,chauffeur,chauffeur,chauffeur bi beuri na wakh,restored_input
+2026-12-22T08:47:10+00:00,6096,1,barkir,barkir,wa barkir thiam nak,restored_input
+2026-12-22T08:47:10+00:00,6096,2,thiam,thiam,wa barkir thiam nak,restored_input
+2026-12-22T08:47:10+00:00,3777,1,gueuneu,gëna,nanou gueuneu fonkate sounou yaye yi,manual
+2026-12-22T08:47:10+00:00,3777,2,fonkate,fonkaat,nanou gueuneu fonkate sounou yaye yi,manual
+2026-12-22T08:47:11+00:00,6099,1,awa,awa,merci awa cheikh nila rek,restored_input
+2026-12-22T08:47:11+00:00,6100,0,kou,ku,kou contane comme mane,memory_confirmed
+2026-12-22T08:47:11+00:00,6100,2,comme,comme,kou contane comme mane,restored_input
+2026-12-22T08:47:11+00:00,6101,1,nénaa,nee na,omar nénaa niarii batt ngay niane,manual
+2026-12-22T08:47:11+00:00,6101,2,niarii,ñaari,omar nénaa niarii batt ngay niane,monoise_candidate
+2026-12-22T08:47:11+00:00,6101,3,batt,baat,omar nénaa niarii batt ngay niane,monoise_candidate
+2026-12-22T08:47:11+00:00,521,3,ndidiaye,nijaay,bébé mariem wouy ndidiaye mor,monoise_candidate
+2026-12-22T08:47:11+00:00,3780,5,dialika,dialika,gathié biléne nara dale si sokhna dialika wouyaaay,memory_confirmed
+2026-12-22T08:47:11+00:00,3780,3,dale,dal,gathié biléne nara dale si sokhna dialika wouyaaay,monoise_candidate
+2026-12-22T08:47:11+00:00,3780,4,si sokhna,si sokhna,gathié biléne nara dale si sokhna dialika wouyaaay,restored_input
+2026-12-22T09:06:26+00:00,522,4,ni,ni,wa goor bou galant ni xaliiil môme on en parle,memory_confirmed
+2026-12-22T09:06:26+00:00,522,3,galant,galant,wa goor bou galant ni xaliiil môme on en parle,restored_input
+2026-12-22T09:06:26+00:00,3781,3,taxi,taxi,ku dièppi borom taxi bi rk,restored_input
+2026-12-22T09:06:26+00:00,6103,4,thiam,thiam,guiss géne dioyou bakir thiam yii woyyyy,memory_confirmed
+2026-12-22T09:06:26+00:00,6103,1,géne,jooyu,guiss géne dioyou bakir thiam yii woyyyy,manual
+2026-12-22T09:06:26+00:00,3785,3,dialika,dialika,ndeysan omar kharitou dialika la nk,memory_confirmed
+2026-12-22T09:06:26+00:00,3785,1,omar,omar,ndeysan omar kharitou dialika la nk,restored_input
+2026-12-22T09:06:26+00:00,3785,5,nk,nak,ndeysan omar kharitou dialika la nk,monoise_candidate
+2026-12-22T09:06:26+00:00,6104,1,invisivoir,invisivoir,louy invisivoir nabou moko wax,restored_input
+2026-12-22T09:06:26+00:00,524,3,diépié,ko jéppe,yaye khalil noumako diépié,manual
+2026-12-22T09:06:26+00:00,6105,5,nak,nak,maman oumi mo meune comedy nak warounaa man,memory_confirmed
+2026-12-22T09:06:26+00:00,6105,4,comedy,comedy,maman oumi mo meune comedy nak warounaa man,restored_input
+2026-12-22T09:06:26+00:00,6105,6,warounaa,waaru naa,maman oumi mo meune comedy nak warounaa man,manual
+2026-12-22T09:06:27+00:00,525,0,kou,ku,kou remarqué k ni keur niomm cheikh tidiane dafa changer du jours au lendemain t wakhou wanei wouniou fou niou amé ba changer décor et tout,memory_confirmed
+2026-12-22T09:06:27+00:00,525,1,remarqué k,remarqué que ni,kou remarqué k ni keur niomm cheikh tidiane dafa changer du jours au lendemain t wakhou wanei wouniou fou niou amé ba changer décor et tout,manual
+2026-12-22T09:06:27+00:00,525,9,du,du,kou remarqué k ni keur niomm cheikh tidiane dafa changer du jours au lendemain t wakhou wanei wouniou fou niou amé ba changer décor et tout,restored_input
+2026-12-22T09:06:27+00:00,525,14,wanei,wone,kou remarqué k ni keur niomm cheikh tidiane dafa changer du jours au lendemain t wakhou wanei wouniou fou niou amé ba changer décor et tout,manual
+2026-12-22T09:06:27+00:00,525,19,changer,changer,kou remarqué k ni keur niomm cheikh tidiane dafa changer du jours au lendemain t wakhou wanei wouniou fou niou amé ba changer décor et tout,restored_input
+2026-12-22T09:06:27+00:00,6107,0,wendeule,wëndéelu,wendeule bakir tamit douniousi wakh reynama,manual
+2026-12-22T09:06:27+00:00,6107,5,reynama,na ma,wendeule bakir tamit douniousi wakh reynama,manual
+2026-12-22T09:06:27+00:00,527,0,tidiane,tidiane,tidiane yow bogene keurgi ma bayila,memory_confirmed
+2026-12-22T09:06:27+00:00,527,2,bogene,bo genne,tidiane yow bogene keurgi ma bayila,manual
+2026-12-22T09:06:27+00:00,527,5,bayila,bàyyi la,tidiane yow bogene keurgi ma bayila,manual
+2026-12-22T09:06:27+00:00,3791,0,kone,kon,kone bakir bayiwo pdg ba légui amo diom,monoise_candidate
+2026-12-22T09:06:27+00:00,3791,2,bayiwo,bàyyiwoo,kone bakir bayiwo pdg ba légui amo diom,manual
+2026-12-22T09:06:27+00:00,3791,3,pdg,pdg,kone bakir bayiwo pdg ba légui amo diom,restored_input
+2026-12-22T09:06:27+00:00,3791,5,légui,léegi,kone bakir bayiwo pdg ba légui amo diom,monoise_candidate
+2026-12-22T09:06:27+00:00,6108,8,r,reew,wouy nabou dinama ray je t’adore mais danga r w thi mak,manual
+2026-12-22T09:06:27+00:00,6108,11,mak,mag,wouy nabou dinama ray je t’adore mais danga r w thi mak,monoise_candidate
+2026-12-22T09:06:27+00:00,528,3,bloqué,bloqué,wa ascenseur bi bloqué diakhaloulen gnom dougagougn si mou bloque,restored_input
+2026-12-22T09:06:27+00:00,528,4,diakhaloulen gnom,jaaxalu leen ñoom,wa ascenseur bi bloqué diakhaloulen gnom dougagougn si mou bloque,manual
+2026-12-22T09:06:27+00:00,528,5,dougagougn,duggagu ñu,wa ascenseur bi bloqué diakhaloulen gnom dougagougn si mou bloque,manual
+2026-12-22T09:06:27+00:00,528,8,bloque,bloque,wa ascenseur bi bloqué diakhaloulen gnom dougagougn si mou bloque,restored_input
+2026-12-22T09:06:27+00:00,3792,1,kernnn,kenn,yaye kernnn amoull fayamm,monoise_candidate
+2026-12-22T09:06:27+00:00,3792,3,fayamm,feyam,yaye kernnn amoull fayamm,manual

@@ -337,3 +337,104 @@ source_index,informal_token,formal_token,category,comment
 513,danga,da nga soof,learned_correction,fatou. bintou danga soff yénésay
 513,soff,yenn,learned_correction,fatou. bintou danga soff yénésay
 513,yénésay,saay,unresolved,fatou. bintou danga soff yénésay
+3773,bague,bëgg,french_exact,sadehk aka bague papam
+3773,papam,pàppam,unresolved,sadehk aka bague papam
+3774,beuri,bari,learned_correction,chauffeur bi beuri na wakh
+3774,wakh,wax,learned_correction,chauffeur bi beuri na wakh
+6096,wa,waa,learned_correction,wa barkir thiam nak
+6097,kou,ku,learned_correction,sokhna kou bakh la
+6097,bakh,baax,learned_correction,sokhna kou bakh la
+516,niou,ñu,learned_correction,niou toudé ko soxna may
+516,toudé,tudde,unresolved,niou toudé ko soxna may
+3777,nanou,nanu,ambiguous_wolof,nanou gueuneu fonkate sounou yaye yi
+3777,gueuneu,gëna,unresolved,nanou gueuneu fonkate sounou yaye yi
+3777,fonkate,fonkaat,unresolved,nanou gueuneu fonkate sounou yaye yi
+3777,sounou,sunu,learned_correction,nanou gueuneu fonkate sounou yaye yi
+3777,yaye,yaay,protected,nanou gueuneu fonkate sounou yaye yi
+6099,nila,ni la,learned_correction,merci awa cheikh nila rek
+6099,rek,rekk,learned_correction,merci awa cheikh nila rek
+6100,kou,ku,learned_correction,kou contane comme mane
+6100,contane,kontaan,learned_correction,kou contane comme mane
+6100,mane,man,protected,kou contane comme mane
+3779,mouni,mu ni,learned_correction,"1,2,3 mouni kham nga lan la beug nga dimbali ma"
+3779,kham,xam,learned_correction,"1,2,3 mouni kham nga lan la beug nga dimbali ma"
+3779,beug,bëgg,learned_correction,"1,2,3 mouni kham nga lan la beug nga dimbali ma"
+6101,nénaa,nee na,unresolved,omar nénaa niarii batt ngay niane
+6101,niarii,ñaari,unresolved,omar nénaa niarii batt ngay niane
+6101,batt,baat,unresolved,omar nénaa niarii batt ngay niane
+6101,niane,ñaan,unresolved,omar nénaa niarii batt ngay niane
+521,wouy,wuy,ambiguous_learned,bébé mariem wouy ndidiaye mor
+521,ndidiaye,nijaay,learned_correction,bébé mariem wouy ndidiaye mor
+3780,gathié,gàcce bi,unresolved,gathié biléne nara dale si sokhna dialika wouyaaay
+3780,biléne,leen,unresolved,gathié biléne nara dale si sokhna dialika wouyaaay
+3780,dale,dal,french_exact,gathié biléne nara dale si sokhna dialika wouyaaay
+3780,wouyaaay,wuy yaay,unresolved,gathié biléne nara dale si sokhna dialika wouyaaay
+522,wa,waa,learned_correction,wa goor bou galant ni xaliiil môme on en parle
+522,goor,góor,wolof_formal,wa goor bou galant ni xaliiil môme on en parle
+522,bou,bu,french_exact,wa goor bou galant ni xaliiil môme on en parle
+522,xaliiil,xalil,unresolved,wa goor bou galant ni xaliiil môme on en parle
+522,môme,moom,french_exact,wa goor bou galant ni xaliiil môme on en parle
+3781,dièppi,jéppi,unresolved,ku dièppi borom taxi bi rk
+3781,borom,boroom,learned_correction,ku dièppi borom taxi bi rk
+3781,rk,rek,ambiguous_learned,ku dièppi borom taxi bi rk
+6103,guiss,gis,learned_correction,guiss géne dioyou bakir thiam yii woyyyy
+6103,géne,ngeen,unresolved,guiss géne dioyou bakir thiam yii woyyyy
+6103,dioyou,jooyu,learned_correction,guiss géne dioyou bakir thiam yii woyyyy
+6103,woyyyy,woy,unresolved,guiss géne dioyou bakir thiam yii woyyyy
+3785,ndeysan,ndeysaan,learned_correction,ndeysan omar kharitou dialika la nk
+3785,kharitou,xaritu,unresolved,ndeysan omar kharitou dialika la nk
+3785,nk,nak,ambiguous_learned,ndeysan omar kharitou dialika la nk
+6104,louy,luy,informal_wolof,louy invisivoir nabou moko wax
+6104,moko,moo ko,french_exact,louy invisivoir nabou moko wax
+524,noumako,nu ma ko,unresolved,yaye khalil noumako diépié
+524,diépié,jéppe,unresolved,yaye khalil noumako diépié
+3786,louniou,lu ñu,unresolved,wa mais j'aime yi louniou koy doyé sakh
+3786,doyé,doye,informal_wolof,wa mais j'aime yi louniou koy doyé sakh
+3786,sakh,sax,learned_correction,wa mais j'aime yi louniou koy doyé sakh
+6105,mo,moo,ambiguous_learned,maman oumi mo meune comedy nak warounaa man
+6105,meune,mën,informal_wolof,maman oumi mo meune comedy nak warounaa man
+6105,warounaa,waaru naa,unresolved,maman oumi mo meune comedy nak warounaa man
+525,kou,ku,learned_correction,kou remarqué k ni keur niomm cheikh tidiane dafa changer du jours au lendemain t wakhou wanei wouniou fou niou amé ba changer décor et tout
+525,k,que,french_exact,kou remarqué k ni keur niomm cheikh tidiane dafa changer du jours au lendemain t wakhou wanei wouniou fou niou amé ba changer décor et tout
+525,keur,kër,ambiguous_learned,kou remarqué k ni keur niomm cheikh tidiane dafa changer du jours au lendemain t wakhou wanei wouniou fou niou amé ba changer décor et tout
+525,niomm,ñoom,unresolved,kou remarqué k ni keur niomm cheikh tidiane dafa changer du jours au lendemain t wakhou wanei wouniou fou niou amé ba changer décor et tout
+525,t,te,french_exact,kou remarqué k ni keur niomm cheikh tidiane dafa changer du jours au lendemain t wakhou wanei wouniou fou niou amé ba changer décor et tout
+525,wakhou,waxu,informal_wolof,kou remarqué k ni keur niomm cheikh tidiane dafa changer du jours au lendemain t wakhou wanei wouniou fou niou amé ba changer décor et tout
+525,wanei,wone,unresolved,kou remarqué k ni keur niomm cheikh tidiane dafa changer du jours au lendemain t wakhou wanei wouniou fou niou amé ba changer décor et tout
+525,wouniou,wuñu,unresolved,kou remarqué k ni keur niomm cheikh tidiane dafa changer du jours au lendemain t wakhou wanei wouniou fou niou amé ba changer décor et tout
+525,fou,fu,french_exact,kou remarqué k ni keur niomm cheikh tidiane dafa changer du jours au lendemain t wakhou wanei wouniou fou niou amé ba changer décor et tout
+525,niou,ñu,learned_correction,kou remarqué k ni keur niomm cheikh tidiane dafa changer du jours au lendemain t wakhou wanei wouniou fou niou amé ba changer décor et tout
+525,amé,amee,french_exact,kou remarqué k ni keur niomm cheikh tidiane dafa changer du jours au lendemain t wakhou wanei wouniou fou niou amé ba changer décor et tout
+3789,dou,du,learned_correction,sokhna dou gnibi
+3789,gnibi,ñibbi,unresolved,sokhna dou gnibi
+6107,wendeule,wëndéelu,unresolved,wendeule bakir tamit douniousi wakh reynama
+6107,douniousi,duñu ci wax rey,unresolved,wendeule bakir tamit douniousi wakh reynama
+6107,wakh,na,learned_correction,wendeule bakir tamit douniousi wakh reynama
+6107,reynama,ma,learned_correction,wendeule bakir tamit douniousi wakh reynama
+527,bogene,bo genne kër,unresolved,tidiane yow bogene keurgi ma bayila
+527,keurgi,gi,unresolved,tidiane yow bogene keurgi ma bayila
+527,bayila,bàyyi la,learned_correction,tidiane yow bogene keurgi ma bayila
+3791,kone,kon,unresolved,kone bakir bayiwo pdg ba légui amo diom
+3791,bayiwo,bàyyiwoo,unresolved,kone bakir bayiwo pdg ba légui amo diom
+3791,légui,léegi,learned_correction,kone bakir bayiwo pdg ba légui amo diom
+3791,amo,amoo,french_exact,kone bakir bayiwo pdg ba légui amo diom
+3791,diom,jom,learned_correction,kone bakir bayiwo pdg ba légui amo diom
+6108,wouy,wuy,ambiguous_learned,wouy nabou dinama ray je t’adore mais danga r…w thi mak
+6108,dinama,dina ma,learned_correction,wouy nabou dinama ray je t’adore mais danga r…w thi mak
+6108,ray,rey,french_exact,wouy nabou dinama ray je t’adore mais danga r…w thi mak
+6108,danga,da,ambiguous_learned,wouy nabou dinama ray je t’adore mais danga r…w thi mak
+6108,r,nga,french_exact,wouy nabou dinama ray je t’adore mais danga r…w thi mak
+6108,w,reew,french_exact,wouy nabou dinama ray je t’adore mais danga r…w thi mak
+6108,thi,ci,learned_correction,wouy nabou dinama ray je t’adore mais danga r…w thi mak
+6108,mak,mag,french_exact,wouy nabou dinama ray je t’adore mais danga r…w thi mak
+528,wa,waa,learned_correction,wa ascenseur bi bloqué diakhaloulen gnom dougagougn si mou bloque
+528,diakhaloulen,jaaxalu leen ñoom,unresolved,wa ascenseur bi bloqué diakhaloulen gnom dougagougn si mou bloque
+528,gnom,duggagu,unresolved,wa ascenseur bi bloqué diakhaloulen gnom dougagougn si mou bloque
+528,dougagougn,ñu,unresolved,wa ascenseur bi bloqué diakhaloulen gnom dougagougn si mou bloque
+528,si,ci,ambiguous_exact,wa ascenseur bi bloqué diakhaloulen gnom dougagougn si mou bloque
+528,mou,mu,french_exact,wa ascenseur bi bloqué diakhaloulen gnom dougagougn si mou bloque
+3792,kernnn,kenn,unresolved,yaye kernnn amoull fayamm
+3792,amoull,amul,unresolved,yaye kernnn amoull fayamm
+3792,fayamm,feyam,unresolved,yaye kernnn amoull fayamm
+6109,raye,rey na,french_exact,nabou raye nama
+6109,nama,ma,french_exact,nabou raye nama
