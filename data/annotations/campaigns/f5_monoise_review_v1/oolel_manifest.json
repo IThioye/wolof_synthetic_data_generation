@@ -1,12 +1,12 @@
 {
   "campaign": "f5_monoise_review_v1",
-  "created_or_updated_utc": "2026-12-20T00:14:43+00:00",
+  "created_or_updated_utc": "2026-12-22T06:57:18+00:00",
   "model_id": "soynade-research/Oolel-Corrector+F5-step192",
   "requested_revision": "787f7a9a3f76cc6d9b06e535daa21e9e8cd49f05e944954ee445d08ddc632531",
   "license": "AGPL-3.0",
   "task": "human-reviewed annotation assistance",
-  "candidate_count": 200,
-  "successful_suggestion_count": 200,
+  "candidate_count": 400,
+  "successful_suggestion_count": 400,
   "system_prompt": "Fix the orthography of this Wolof social media text. Apply standard rules: correct vowels with diacritics, restore geminates, fix French-influenced spellings. Keep mixed French/English as-is. Reply only with <CORRECTION>corrected text</CORRECTION>.",
   "system_prompt_sha256": "5ad9bf70106f29fc82359cee6b91b2ac52e7c580c149b1616b2491f981730669",
   "decoding": {
