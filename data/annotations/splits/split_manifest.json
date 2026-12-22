@@ -1,9 +1,9 @@
 {
-  "created_utc": "2026-08-24T18:46:20.636246+00:00",
+  "created_utc": "2026-12-22T14:35:56.258185+00:00",
   "revision_reason": "Post-annotation corrections approved by project owner",
-  "previous_manifest_sha256": "ab4dc2f1ad693e151f112903b7501bbb0c8a146c231925558922594c6e7ff8a3",
-  "source": "C:\\Users\\thioy\\Desktop\\School\\PFE\\data\\annotations\\gold_annotations.csv",
-  "source_sha256": "1338fc606181aba0d4ae8aadd0116e79c3c4173b3fd89e8aeb396c08bff493ec",
+  "previous_manifest_sha256": "b5af28fe306c1794ee4a9161c380cee97c84ac8a443d335a14771e39b0327dc2",
+  "source": "C:\\Users\\ibthio\\Downloads\\Nouveau dossier\\wolof_synthetic_data_generation\\data\\annotations\\gold_annotations.csv",
+  "source_sha256": "02fd06324bda9be3adf489e59294b5616c79c2f89686210658e7e1afba202aaf",
   "seed": 2026,
   "ratios": {
     "train": 0.7,
@@ -18,21 +18,21 @@
         "https://www.youtube.com/watch?v=Myd-Gg4Mhck",
         "https://www.youtube.com/watch?v=wMOsSBNV-iI"
       ],
-      "sha256": "5ef420b2d2b4fd29d643fb7d6c1c0bb368b7f6f186c23ab8b03c2c6bac44e955"
+      "sha256": "01783218f0a931d343188ffa66c958c4bb5771e45ef7250722f5e1f51ed285d0"
     },
     "dev": {
       "rows": 30,
       "videos": [
         "https://www.youtube.com/watch?v=qTmXYJn3bTk"
       ],
-      "sha256": "6cbf86886dba9dc7fa6398526dafc6b69acb8dec80b8564d704ba3f590c3fc92"
+      "sha256": "6632c5f85490e1b5d4b11077030fcdf6c6d67c2a50d434b4a855f066c28249e4"
     },
     "test": {
       "rows": 29,
       "videos": [
         "https://www.youtube.com/watch?v=l6b5aJIqeNo"
       ],
-      "sha256": "433df4091577b6fa2364b60fa35ab4e8f0176678dbb946d46c4c359d559e336c"
+      "sha256": "d000df3ea4191a499b913911762a70f066175cea973630d4bb6af5c416330a57"
     }
   }
 }
