@@ -82,6 +82,42 @@ The raw `oolel_suggestions.csv` file is retained unchanged. The derived
 Unicode punctuation. Internal apostrophes and hyphens are retained when they
 join alphanumeric characters. This cleanup is deterministic and reproducible.
 
+## Choosing the comments: balanced across videos
+
+`--add N` fills each batch so that videos are represented as equally as possible,
+for any batch size (20, 60, 100, 200...):
+
+1. The pool is every classified informal comment that is not yet reviewed or queued
+   in any campaign, not text-duplicate, and (for the paired campaign) not from a
+   frozen Gold-dev/test video.
+2. Every slot goes to the video with the **fewest rows so far**: rows already
+   reviewed or queued in `gold_*.csv`, the campaigns' `oolel_candidates.csv` and the
+   splits, plus rows already taken in this batch. Videos with no annotations yet fill
+   first, so the cumulative dataset stays balanced from one batch to the next. This
+   replaces a fixed "minimum per video": any video with fewer rows than the others is
+   served first, and a video can only pull ahead once the others are exhausted.
+3. Inside a video, comments are taken in a seeded pseudo-random order, not
+   the first N of the video (`--selection-seed`, default 2026). The same seed and
+   history always give the same batch.
+4. `--per-video-cap K` limits one video to K rows per batch if you want a hard limit
+   (for example `--add 100 --per-video-cap 5` guarantees at least 20 videos).
+
+Check what the pool looks like before preparing a batch:
+
+```powershell
+python scripts/prepare_oolel_assisted_annotation.py --pool-report
+python scripts/prepare_oolel_assisted_annotation.py --add 100 --generate --local-files-only
+```
+
+`--pool-report` lists, per video, how many comments are still eligible and how many
+rows are already used, and warns when fewer than 10 videos remain. After `--add` the
+script prints how many rows each video received in the batch. **Balancing only helps
+if the pool has many videos.** The earlier campaigns drew from only 5 videos in total,
+so if the report shows a handful of videos, the limit is the classified pool, not the
+selection: run `src/pipelines/classify_wolof.py` (the resumable Ollama classifier, which
+works through comments in a video-diverse order) on more of the scraped comments before
+adding more rows.
+
 ## Start the prepared twenty-sentence batch
 
 The interface loads up to twenty pending sentences in each batch. Launch the

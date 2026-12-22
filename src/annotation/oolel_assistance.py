@@ -13,6 +13,7 @@ import hashlib
 import json
 import re
 import unicodedata
+from collections import Counter
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
@@ -110,16 +111,20 @@ def _read_csv(path: str | Path) -> list[dict]:
         return list(csv.DictReader(handle))
 
 
-def annotation_history_keys(annotation_roots: Iterable[Path]) -> tuple[set[int], set[str]]:
-    """Collect every reviewed or queued source, regardless of review status."""
+def _history_paths(annotation_roots: Iterable[Path]) -> list[Path]:
     paths = set()
     for root in annotation_roots:
         paths.add((root / "gold_annotations.csv").resolve())
         paths.update(path.resolve() for path in (root / "splits").glob("gold_*.csv"))
         paths.update(path.resolve() for path in (root / "campaigns").glob("*/gold_annotations.csv"))
         paths.update(path.resolve() for path in (root / "campaigns").glob("*/oolel_candidates.csv"))
+    return sorted(paths)
+
+
+def annotation_history_keys(annotation_roots: Iterable[Path]) -> tuple[set[int], set[str]]:
+    """Collect every reviewed or queued source, regardless of review status."""
     ids, keys = set(), set()
-    for path in sorted(paths):
+    for path in _history_paths(annotation_roots):
         for row in _read_csv(path):
             source_index = row.get("source_index")
             if source_index:
@@ -128,6 +133,25 @@ def annotation_history_keys(annotation_roots: Iterable[Path]) -> tuple[set[int],
             if key:
                 keys.add(key)
     return ids, keys
+
+
+def _video_key(value: object) -> str:
+    text = "" if value is None else str(value).strip()
+    return "" if text.lower() == "nan" else text
+
+
+def annotation_history_video_counts(annotation_roots: Iterable[Path]) -> Counter:
+    """Rows already reviewed or queued per video (each source_index counted once)."""
+    counts: Counter = Counter()
+    seen: set[str] = set()
+    for path in _history_paths(annotation_roots):
+        for row in _read_csv(path):
+            source_index = row.get("source_index")
+            if not source_index or source_index in seen:
+                continue
+            seen.add(source_index)
+            counts[_video_key(row.get("video_url"))] += 1
+    return counts
 
 
 def append_rows(path: str | Path, rows: Iterable[Mapping], fields: tuple[str, ...]) -> None:
@@ -142,20 +166,15 @@ def append_rows(path: str | Path, rows: Iterable[Mapping], fields: tuple[str, ..
             writer.writerow({field: row.get(field, "") for field in fields})
 
 
-def select_new_candidates(
+def _eligible_by_video(
     comments,
     *,
-    annotated_ids: set[int],
-    existing_candidate_ids: set[int],
-    limit: int,
-    excluded_comment_keys: Iterable[str] = (),
-) -> list[dict]:
-    """Select the next deterministic, video-interleaved unreviewed rows."""
-    if limit < 1:
-        raise ValueError("limit must be positive")
-    selected: list[dict] = []
-    seen_ids = annotated_ids | existing_candidate_ids
-    seen_keys = set(excluded_comment_keys)
+    seen_ids: set[int],
+    seen_keys: set[str],
+    seed: int,
+) -> dict[str, list[dict]]:
+    """Unreviewed, text-unique comments per video, in a seeded pseudo-random order."""
+    pools: dict[str, list[dict]] = {}
     for row in comments.itertuples(index=False):
         source_index = int(row.source_index)
         if source_index in seen_ids:
@@ -163,24 +182,98 @@ def select_new_candidates(
         key = comment_dedup_key(row.clean_comment)
         if not key or key in seen_keys:
             continue
+        seen_keys.add(key)
         comment = row.clean_comment.strip()
-        video_url = str(getattr(row, "video_url", ""))
-        if video_url == "nan":
-            video_url = ""
-        selected.append(
+        video = _video_key(getattr(row, "video_url", ""))
+        pools.setdefault(video, []).append(
             {
                 "source_index": source_index,
                 "comment": comment,
-                "video_url": video_url,
+                "video_url": video,
                 "comment_sha256": text_sha256(comment),
-                "selected_utc": utc_now(),
+                "_order": hashlib.sha256(f"{seed}:{source_index}".encode()).hexdigest(),
             }
         )
-        seen_ids.add(source_index)
-        seen_keys.add(key)
-        if len(selected) == limit:
+    for rows in pools.values():
+        rows.sort(key=lambda item: item["_order"])
+    return pools
+
+
+def select_new_candidates(
+    comments,
+    *,
+    annotated_ids: set[int],
+    existing_candidate_ids: set[int],
+    limit: int,
+    excluded_comment_keys: Iterable[str] = (),
+    video_history_counts: Mapping[str, int] | None = None,
+    per_video_cap: int | None = None,
+    seed: int = 2026,
+) -> list[dict]:
+    """Select unreviewed rows so that videos are represented as equally as possible.
+
+    Every slot goes to the video with the fewest rows so far (already reviewed or
+    queued, from ``video_history_counts``, plus rows taken in this batch). Any batch
+    size therefore keeps the *cumulative* dataset balanced: new videos fill first,
+    and a video can only exceed the others once they are exhausted. Within a video
+    rows are taken in a seeded pseudo-random order, so a batch is not just the
+    first comments of each video. ``per_video_cap`` limits one video's share of a
+    single batch.
+    """
+    if limit < 1:
+        raise ValueError("limit must be positive")
+    if per_video_cap is not None and per_video_cap < 1:
+        raise ValueError("per_video_cap must be positive")
+    pools = _eligible_by_video(
+        comments,
+        seen_ids=annotated_ids | existing_candidate_ids,
+        seen_keys=set(excluded_comment_keys),
+        seed=seed,
+    )
+    totals = {video: int((video_history_counts or {}).get(video, 0)) for video in pools}
+    first_seen = {video: position for position, video in enumerate(pools)}
+    cursor = dict.fromkeys(pools, 0)
+    selected: list[dict] = []
+    while len(selected) < limit:
+        open_videos = [
+            video for video, rows in pools.items()
+            if cursor[video] < len(rows)
+            and (per_video_cap is None or cursor[video] < per_video_cap)
+        ]
+        if not open_videos:
             break
+        video = min(open_videos, key=lambda name: (totals[name], first_seen[name]))
+        row = dict(pools[video][cursor[video]])
+        row.pop("_order")
+        row["selected_utc"] = utc_now()
+        selected.append(row)
+        cursor[video] += 1
+        totals[video] += 1
     return selected
+
+
+def pool_video_report(
+    comments,
+    candidates_path: str | Path,
+    *,
+    annotated_ids: set[int],
+    excluded_comment_keys: Iterable[str] = (),
+    video_history_counts: Mapping[str, int] | None = None,
+) -> list[dict]:
+    """Per-video eligible and already-used counts, fewest-used videos first."""
+    existing = _read_csv(candidates_path)
+    pools = _eligible_by_video(
+        comments,
+        seen_ids=annotated_ids | {int(row["source_index"]) for row in existing},
+        seen_keys=set(excluded_comment_keys) | {comment_dedup_key(row.get("comment")) for row in existing},
+        seed=0,
+    )
+    history = video_history_counts or {}
+    rows = [
+        {"video_url": video, "eligible": len(rows), "already_used": int(history.get(video, 0))}
+        for video, rows in pools.items()
+    ]
+    return sorted(rows, key=lambda item: (item["already_used"], -item["eligible"], item["video_url"]))
 
 
 def append_candidate_batch(
@@ -190,6 +283,9 @@ def append_candidate_batch(
     annotated_ids: set[int],
     limit: int,
     excluded_comment_keys: Iterable[str] = (),
+    video_history_counts: Mapping[str, int] | None = None,
+    per_video_cap: int | None = None,
+    seed: int = 2026,
 ) -> list[dict]:
     existing = _read_csv(path)
     existing_ids = {int(row["source_index"]) for row in existing}
@@ -201,6 +297,9 @@ def append_candidate_batch(
         excluded_comment_keys=set(excluded_comment_keys) | {
             comment_dedup_key(row.get("comment")) for row in existing
         },
+        video_history_counts=video_history_counts,
+        per_video_cap=per_video_cap,
+        seed=seed,
     )
     append_rows(path, selected, CANDIDATE_FIELDS)
     return selected

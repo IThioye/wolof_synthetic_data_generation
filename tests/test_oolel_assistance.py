@@ -15,6 +15,8 @@ from src.annotation.oolel_assistance import (
     generate_pending_suggestions,
     load_suggestion_cache,
     parse_oolel_output,
+    annotation_history_video_counts,
+    pool_video_report,
     select_new_candidates,
     text_sha256,
     validate_suggestion_for_comment,
@@ -50,6 +52,78 @@ def test_candidate_selection_excludes_reviewed_and_existing_rows():
     )
     assert [row["source_index"] for row in rows] == [12, 13]
     assert rows[0]["comment_sha256"] == text_sha256("c")
+
+
+def _video_pool(sizes):
+    rows, index = [], 0
+    for video, size in sizes.items():
+        for number in range(size):
+            rows.append({"source_index": index, "clean_comment": f"{video} comment {number}",
+                         "video_url": video})
+            index += 1
+    return pd.DataFrame(rows)
+
+
+def _select(comments, limit, **kwargs):
+    return select_new_candidates(comments, annotated_ids=set(), existing_candidate_ids=set(),
+                                 limit=limit, **kwargs)
+
+
+def test_selection_is_equal_across_videos_for_any_batch_size():
+    comments = _video_pool({"a": 50, "b": 50, "c": 50, "d": 50, "e": 50})
+    for limit in (60, 100, 101):
+        counts = pd.Series([row["video_url"] for row in _select(comments, limit)]).value_counts()
+        assert counts.max() - counts.min() <= 1
+        assert len(counts) == 5
+
+
+def test_selection_fills_underused_videos_first_using_history():
+    comments = _video_pool({"old1": 50, "old2": 50, "new1": 50, "new2": 50})
+    history = {"old1": 30, "old2": 30}
+    picked = pd.Series([r["video_url"] for r in _select(comments, 60, video_history_counts=history)])
+    counts = picked.value_counts()
+    assert counts["new1"] == counts["new2"] == 30
+    assert "old1" not in counts and "old2" not in counts
+    second = pd.Series([r["video_url"] for r in _select(comments, 100, video_history_counts=history)]).value_counts()
+    assert second["new1"] == second["new2"] == 40
+    assert second["old1"] == second["old2"] == 10
+
+
+def test_selection_spills_over_when_a_video_runs_out_and_respects_cap():
+    comments = _video_pool({"small": 3, "big": 50})
+    counts = pd.Series([r["video_url"] for r in _select(comments, 20)]).value_counts()
+    assert counts["small"] == 3 and counts["big"] == 17
+    capped = pd.Series([r["video_url"] for r in _select(comments, 20, per_video_cap=5)]).value_counts()
+    assert capped["small"] == 3 and capped["big"] == 5
+
+
+def test_selection_is_deterministic_seeded_and_not_the_first_rows():
+    comments = _video_pool({"a": 100, "b": 100})
+    first = [r["source_index"] for r in _select(comments, 20, seed=1)]
+    assert first == [r["source_index"] for r in _select(comments, 20, seed=1)]
+    assert first != [r["source_index"] for r in _select(comments, 20, seed=2)]
+    assert sorted(first)[:10] != [0, 1, 2, 3, 4, 100, 101, 102, 103, 104]
+
+
+def test_history_video_counts_and_pool_report(tmp_path):
+    root = tmp_path / "annotations"
+    campaign = root / "campaigns" / "c1"
+    campaign.mkdir(parents=True)
+    pd.DataFrame([
+        {"source_index": 1, "comment": "x", "video_url": "a", "status": "keep"},
+        {"source_index": 1, "comment": "x", "video_url": "a", "status": "keep"},
+        {"source_index": 2, "comment": "y", "video_url": "b", "status": "keep"},
+    ]).to_csv(campaign / "gold_annotations.csv", index=False)
+    pd.DataFrame([{"source_index": 3, "comment": "z", "video_url": "a"}]).to_csv(
+        campaign / "oolel_candidates.csv", index=False)
+    counts = annotation_history_video_counts([root])
+    assert counts == {"a": 2, "b": 1}
+    comments = _video_pool({"a": 4, "b": 4, "c": 4})
+    report = pool_video_report(comments, campaign / "oolel_candidates.csv", annotated_ids=set(),
+                               video_history_counts=counts)
+    assert [row["video_url"] for row in report] == ["c", "b", "a"]
+    # source_index 3 is already queued as a candidate, so video "a" has one fewer eligible row.
+    assert {row["video_url"]: row["eligible"] for row in report} == {"a": 3, "b": 4, "c": 4}
 
 
 def test_cache_rejects_comment_mismatch(tmp_path):

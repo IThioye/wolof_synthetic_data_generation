@@ -53,6 +53,19 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--export-gate", action="store_true", help="Export latest kept human sentences and labelled disagreements.")
     parser.add_argument("--add", type=int, default=0, metavar="N")
     parser.add_argument(
+        "--per-video-cap", type=int, default=None, metavar="K",
+        help="At most K new rows from any one video in this batch (default: no cap; "
+             "balancing already gives each video an equal share).",
+    )
+    parser.add_argument(
+        "--selection-seed", type=int, default=2026,
+        help="Seed for the within-video order of candidates (default 2026).",
+    )
+    parser.add_argument(
+        "--pool-report", action="store_true",
+        help="Print eligible and already-used rows per video, then stop unless --add is also given.",
+    )
+    parser.add_argument(
         "--history-root", action="append", type=Path, default=[],
         help="An additional data/annotations directory to exclude from future batches (repeatable).",
     )
@@ -80,8 +93,8 @@ def main() -> None:
     args = parse_args()
     if args.add < 0:
         raise SystemExit("--add cannot be negative")
-    if not args.add and not args.generate and not args.refresh_cleaned_cache and not args.export_gate:
-        raise SystemExit("Choose --add N, --generate, --refresh-cleaned-cache, or a combination")
+    if not (args.add or args.generate or args.refresh_cleaned_cache or args.export_gate or args.pool_report):
+        raise SystemExit("Choose --add N, --generate, --refresh-cleaned-cache, --pool-report, or a combination")
     paths = campaign_paths(args.campaign)
     dual = args.campaign == "f5_monoise_review_v1"
     f5 = dual or args.campaign == "oolel_f5_step192"
@@ -100,9 +113,11 @@ def main() -> None:
         OolelCorrector,
         PROMPT_PROFILES,
         annotation_history_keys,
+        annotation_history_video_counts,
         append_candidate_batch,
         build_cleaned_suggestion_cache,
         generate_pending_suggestions,
+        pool_video_report,
         write_manifest,
     )
 
@@ -112,7 +127,7 @@ def main() -> None:
         print("Exported kept sentences and single-word disagreements:", export_reviews(paths["root"]))
         return
     paths["root"].mkdir(parents=True, exist_ok=True)
-    if args.add:
+    if args.add or args.pool_report:
         # A portable Git checkout can use the full local pool via PFE_DATA_DIR.
         # Check both roots so revisions saved in either checkout stay excluded.
         roots = {
@@ -120,22 +135,50 @@ def main() -> None:
             PROJECT_ROOT / "local_archive/oolel_annotation_sync/data/annotations",
         }
         annotated_ids, excluded_keys = annotation_history_keys(roots)
+        video_counts = annotation_history_video_counts(roots)
         comments = load_comments()
         if dual:
             import json
             splits = json.loads(GOLD_SPLIT_MANIFEST_PATH.read_text(encoding="utf-8"))["splits"]
             heldout = set(splits["dev"]["videos"]) | set(splits["test"]["videos"])
             comments = comments.loc[~comments.video_url.isin(heldout)]
+    if args.pool_report:
+        report = pool_video_report(
+            comments, paths["candidates"], annotated_ids=annotated_ids,
+            excluded_comment_keys=excluded_keys, video_history_counts=video_counts,
+        )
+        print(f"{len(report)} videos still have unreviewed, text-unique comments "
+              f"({sum(row['eligible'] for row in report)} rows).")
+        print(f"{'already used':>12}  {'eligible':>8}  video")
+        for row in report[:40]:
+            print(f"{row['already_used']:>12}  {row['eligible']:>8}  {row['video_url'] or '(no video)'}")
+        if len(report) > 40:
+            print(f"... {len(report) - 40} more videos")
+        if len(report) < 10:
+            print("WARNING: fewer than 10 videos can still be sampled, so balancing cannot make "
+                  "the dataset diverse. Classify or scrape more videos (see docs/oolel_batch_annotation.md).")
+        if not (args.add or args.generate or args.refresh_cleaned_cache or args.export_gate):
+            return
+    if args.add:
         selected = append_candidate_batch(
             paths["candidates"],
             comments,
             annotated_ids=annotated_ids,
             limit=args.add,
             excluded_comment_keys=excluded_keys,
+            video_history_counts=video_counts,
+            per_video_cap=args.per_video_cap,
+            seed=args.selection_seed,
         )
         print(f"Added {len(selected)} new unannotated, text-unique candidates.")
         if len(selected) < args.add:
             print("The available unique, unannotated pool was smaller than requested.")
+        per_video: dict[str, int] = {}
+        for row in selected:
+            per_video[row["video_url"]] = per_video.get(row["video_url"], 0) + 1
+        print(f"Batch spans {len(per_video)} videos (rows per video, cumulative incl. history):")
+        for video, count in sorted(per_video.items(), key=lambda item: (-item[1], item[0])):
+            print(f"  +{count:<4} (total {count + video_counts.get(video, 0):<5}) {video or '(no video)'}")
 
     if args.generate:
         if not paths["candidates"].is_file():
