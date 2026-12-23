@@ -1,5 +1,10 @@
 # Oolel batch annotation workflow
 
+The default source is now [the expanded annotation pool](annotation_source_pool.md):
+225,512 rows across 193 videos, shipped at `data/filtered_data.csv`. The old
+5,498-row classified subset is preserved as the file prefix. Appended rows
+require human language/usability review; no new LLM language filter is required.
+
 This workflow accelerates the extension of the human-reviewed Wolof
 normalization corpus. Oolel remains an annotation assistant: its output is
 never accepted as gold without the final human sentence review.

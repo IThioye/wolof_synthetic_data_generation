@@ -1,5 +1,11 @@
 # Data registry
 
+On the annotation branch, `filtered_data.csv` is the expanded, ID-preserving
+annotation pool, not just classifier-positive comments. It has 225,512 rows
+from 193 videos. See [the pool guide](../docs/annotation_source_pool.md) and
+`filtered_data_manifest.json`. Review histories and frozen splits are separate
+and unchanged by pool expansion.
+
 The project distinguishes canonical benchmark data from raw, external, and
 historical material. Paths are registered in `src/config.py`; detailed
 provenance is recorded in `docs/Data_lineage.md`.

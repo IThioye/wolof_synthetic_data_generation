@@ -61,6 +61,11 @@ artifacts/*.model.*
 # configured paths but are reconstructed on demand.
 /data/**
 !/data/README.md
+!/data/filtered_data.csv
+!/data/filtered_data_manifest.json
+!/data/annotation_sources/
+/data/annotation_sources/*
+!/data/annotation_sources/filtered_classified_v1.csv
 !/data/external_sources.json
 !/data/senegalese_surnames.txt
 !/data/annotations/
@@ -124,3 +129,13 @@ artifacts/*.model.*
 !/data/annotations/campaigns/f5_monoise_review_v1/token_corrections.csv
 !/data/annotations/campaigns/f5_monoise_review_v1/oolel_token_correction_memory.csv
 *.toc
+
+# Portable LoRA review campaigns: inputs and human progress, not event logs.
+!/data/annotations/campaigns/oolel_lora_*/
+/data/annotations/campaigns/oolel_lora_*/*
+!/data/annotations/campaigns/oolel_lora_*/oolel_candidates.csv
+!/data/annotations/campaigns/oolel_lora_*/oolel_manifest.json
+!/data/annotations/campaigns/oolel_lora_*/*suggestions*.csv
+!/data/annotations/campaigns/oolel_lora_*/gold_annotations.csv
+!/data/annotations/campaigns/oolel_lora_*/token_corrections.csv
+!/data/annotations/campaigns/oolel_lora_*/oolel_token_correction_memory.csv

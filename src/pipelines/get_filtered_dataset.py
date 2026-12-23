@@ -66,6 +66,11 @@ def build_filtered_dataset(
 
 
 def main() -> None:
+    if FILTERED_COMMENTS_PATH.with_name("filtered_data_manifest.json").is_file():
+        raise RuntimeError(
+            "filtered_data.csv is now the expanded annotation pool. Refusing to overwrite it "
+            "with the historical classifier-positive subset; use scripts/build_annotation_source_pool.py."
+        )
     clean_comments = pd.read_csv(CLEAN_COMMENTS_PATH)
     checkpoint_data = pd.read_csv(CHECKPOINT_DATA_PATH)
     filtered = build_filtered_dataset(clean_comments, checkpoint_data)

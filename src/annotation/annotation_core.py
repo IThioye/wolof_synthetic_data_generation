@@ -124,6 +124,19 @@ def load_comments():
             candidates.rename(columns={"comment": "clean_comment"})
         )
 
+    # The explicitly prepared annotation pool is authoritative, even on a
+    # research machine which still has the old five-video classifier inputs.
+    if DEFAULT_COMMENTS_PATH.exists():
+        df = pd.read_csv(DEFAULT_COMMENTS_PATH, keep_default_na=False)
+        if "source_index" not in df.columns:
+            raise ValueError("Annotation source pool must preserve explicit source_index values")
+        df["source_index"] = pd.to_numeric(df["source_index"], errors="raise").astype(int)
+        if df["source_index"].duplicated().any():
+            raise ValueError("Duplicate source_index in the annotation source pool")
+        if "video_url" not in df.columns:
+            df["video_url"] = ""
+        return interleave_comments_by_video(df[["source_index", "clean_comment", "video_url"]])
+
     if CHECKPOINT_PATH.exists() and CLEAN_COMMENTS_PATH.exists():
         clean_df = pd.read_csv(CLEAN_COMMENTS_PATH).reset_index()
         checkpoint_df = pd.read_csv(CHECKPOINT_PATH)

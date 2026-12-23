@@ -23,6 +23,10 @@ To run the new Oolel LoRA evaluation on another machine, follow
 [the portable fine-tuning setup](docs/oolel_lora_portable_setup.md). The branch
 includes the reviewed training data; the helper downloads pinned large inputs.
 
+To **generate new annotation batches**, this branch now ships the expanded
+[source pool and instructions](docs/annotation_source_pool.md): 225,512 rows
+from 193 videos, with historical IDs preserved. No full cleaned-corpus copy is needed.
+
 This repository contains an independent aivancity PFE investigating whether
 synthetic formal-to-informal Wolof pairs can improve normalization of authentic,
 informal, and French-Wolof code-switched YouTube comments.
