@@ -77,6 +77,11 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument("--max-new-tokens", type=int, default=None)
     parser.add_argument(
+        "--lora-adapter", type=Path, default=None, metavar="DIR",
+        help="Adapter folder from scripts/train_oolel_lora_pool.py (required to --generate in an "
+             "oolel_lora_* campaign).",
+    )
+    parser.add_argument(
         "--local-files-only",
         action="store_true",
         help="Require the pinned model snapshot to already exist in the Hugging Face cache.",
@@ -100,8 +105,13 @@ def main() -> None:
     f5 = dual or args.campaign == "oolel_f5_step192"
     if args.export_gate and not dual:
         raise SystemExit("--export-gate requires the paired campaign")
+    lora = args.campaign.startswith("oolel_lora_")
     if f5 and (args.prompt_profile != "baseline_v1" or args.max_new_tokens not in (None, 512)):
         raise SystemExit("The F5 campaign uses its evaluated baseline_v1 prompt and 512-token budget.")
+    if lora and (args.prompt_profile != "baseline_v1" or args.max_new_tokens not in (None, 256)):
+        raise SystemExit("LoRA campaigns use the training prompt (baseline_v1) and a 256-token budget.")
+    if lora and args.generate and args.lora_adapter is None:
+        raise SystemExit("Pass --lora-adapter <folder from train_oolel_lora_pool.py> to generate in a LoRA campaign.")
     configure_campaign(paths)
     sys.path.insert(0, str(PROJECT_ROOT))
 
@@ -117,6 +127,7 @@ def main() -> None:
         append_candidate_batch,
         build_cleaned_suggestion_cache,
         generate_pending_suggestions,
+        load_suggestion_cache,
         pool_video_report,
         write_manifest,
     )
@@ -137,7 +148,7 @@ def main() -> None:
         annotated_ids, excluded_keys = annotation_history_keys(roots)
         video_counts = annotation_history_video_counts(roots)
         comments = load_comments()
-        if dual:
+        if dual or lora:
             import json
             splits = json.loads(GOLD_SPLIT_MANIFEST_PATH.read_text(encoding="utf-8"))["splits"]
             heldout = set(splits["dev"]["videos"]) | set(splits["test"]["videos"])
@@ -180,17 +191,25 @@ def main() -> None:
         for video, count in sorted(per_video.items(), key=lambda item: (-item[1], item[0])):
             print(f"  +{count:<4} (total {count + video_counts.get(video, 0):<5}) {video or '(no video)'}")
 
+    lora_model: dict[str, str] = {}
     if args.generate:
         if not paths["candidates"].is_file():
             raise SystemExit("No candidate file. Run with --add N first.")
-        print("Loading local F5 checkpoint-192." if f5 else "Loading pinned native Oolel-Corrector.")
+        print("Loading local F5 checkpoint-192." if f5 else
+              f"Loading Oolel-Corrector with the pool LoRA {args.lora_adapter}." if lora else
+              "Loading pinned native Oolel-Corrector.")
         print("Generation is greedy and each completed sentence is saved immediately.")
         prompt = PROMPT_PROFILES[args.prompt_profile]
-        corrector = F5Corrector() if f5 else OolelCorrector(
-            max_new_tokens=args.max_new_tokens or 256,
-            system_prompt=prompt,
-            local_files_only=args.local_files_only,
-        )
+        if lora:
+            from src.annotation.lora_assistant import LoraCorrector
+            corrector = LoraCorrector(args.lora_adapter, local_files_only=args.local_files_only)
+            lora_model = {"model_id": corrector.model_id, "revision": corrector.revision}
+        else:
+            corrector = F5Corrector() if f5 else OolelCorrector(
+                max_new_tokens=args.max_new_tokens or 256,
+                system_prompt=prompt,
+                local_files_only=args.local_files_only,
+            )
         suggestions_path = (
             paths["suggestions"]
             if args.prompt_profile == "baseline_v1"
@@ -231,13 +250,18 @@ def main() -> None:
         if args.prompt_profile == "baseline_v1"
         else paths["root"] / f"oolel_manifest_{args.prompt_profile}.json"
     )
+    if lora and not lora_model and paths["suggestions"].is_file():
+        # No generation in this call: take the model identity from the cache itself.
+        first = next(iter(load_suggestion_cache(paths["suggestions"]).values()), None)
+        if first:
+            lora_model = {"model_id": first["model_id"], "revision": first["requested_revision"]}
     manifest = write_manifest(
         manifest_path,
         campaign=args.campaign,
         candidates_path=paths["candidates"],
         suggestions_path=suggestions_path,
         system_prompt=prompt,
-        **({"model_id": F5Corrector.model_id, "revision": F5Corrector.revision} if f5 else {}),
+        **({"model_id": F5Corrector.model_id, "revision": F5Corrector.revision} if f5 else lora_model),
     )
     print(f"Campaign directory: {paths['root'].resolve()}")
     print(f"Manifest: {manifest.resolve()}")

@@ -259,3 +259,28 @@ python scripts/prepare_oolel_assisted_annotation.py --refresh-cleaned-cache
 The original twenty-row assisted pilot and historical benchmark splits remain
 unchanged. This workflow appends review history and does not silently rewrite
 them.
+
+## Pre-annotating with a LoRA trained on the reviewed pool
+
+The `oolel_lora_*` campaigns use Oolel-Corrector with a LoRA adapter trained on every human-reviewed
+pair (gold-only recipe of `docs/oolel_lora_finetuning.md`, no synthetic stage). They show one editable
+draft, like the native Oolel campaign: no F5 and no MoNoise. Leave-one-video-out CER on unseen
+videos was about 0.085, against 0.130 for the best MoNoise setup.
+
+```powershell
+python scripts/train_oolel_lora_pool.py --name pool_v1 --local-files-only
+python scripts/prepare_oolel_assisted_annotation.py --campaign oolel_lora_pool_v1 --pool-report
+python scripts/prepare_oolel_assisted_annotation.py --campaign oolel_lora_pool_v1 --add 60 --generate --lora-adapter checkpoints/annotation_lora/pool_v1 --local-files-only
+python scripts/run_oolel_batch_annotation.py --campaign oolel_lora_pool_v1
+```
+
+The adapter manifest
+pins the pool hash, base revision and adapter checksums; the checksum is stored with every cached
+suggestion, so a campaign refuses suggestions from a different adapter. After annotating a batch the
+pool has grown: train a new adapter under a new `--name` and open a new campaign
+(`oolel_lora_pool_v2`). Rows already reviewed in any campaign are excluded automatically, and Gold
+dev/test videos are never offered.
+
+Keep the review rule unchanged: check every token yourself, keep a draft word only if it is correct.
+The share of drafts you accept unchanged is a useful drift signal; expect it to be near the
+leave-one-video-out exact-match rate (about 20% of sentences) and compare it between campaigns.
